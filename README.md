@@ -79,6 +79,3 @@ Semua SKILL.md plain markdown — pola pemasangannya sama di framework mana pun:
 4. Kalau agent lu support "skills" native (folder + frontmatter), tinggal copy folder skill-nya.
 
 Tips: jangan pasang SEMUA skill sekaligus di system prompt (makan token) — pasang yang relevan dengan task, atau gabung max 3-4 skill.
-
-## Disclaimer
-Untuk security testing yang sah (bug bounty in-scope, lab sendiri, CTF) dan edukasi. Penulis tidak bertanggung jawab atas penyalahgunaan.
