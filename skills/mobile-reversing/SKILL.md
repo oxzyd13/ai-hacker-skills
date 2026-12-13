@@ -40,3 +40,8 @@ metadata:
 - Obfuscated apps (R8/ProGuard): endpoint strings survive; class names won't — anchor notes on string constants, not class names.
 - Flutter apps: Dart code compiles to native lib (`libapp.so`), not jadx-able — grep the snapshot for strings and hook at the network/socket layer instead.
 - Frida vs emulator mismatch (x86 vs arm) breaks native hooks — use an arm64 emulator image or a physical device.
+
+## Handoff
+- Extracted endpoints/secrets → `api-hacking` on the backend.
+- Bypassed checks (root/pinning) → proxy traffic into `burp-automation` workflow.
+- Secrets found → `cloud-sec` if they are cloud keys.

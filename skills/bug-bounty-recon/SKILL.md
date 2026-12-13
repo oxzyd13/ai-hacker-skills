@@ -30,3 +30,7 @@ description: Use when hunting a bug bounty program. Passive recon.
 - web.archive.org rate-limits the workenv's IP (429 on CDX and snapshots even with sleeps) — do NOT retry from curl; instead pass the CDX query or snapshot URL itself through web_extract, whose fetcher has a different IP. Keep the query broad (`url=<domain>&matchType=domain&collapse=urlkey`); the plain URL list returns every asset, so filter for .js/.json/api/admin/upload paths.
 - Don't burn rounds on generic fetch proxies: r.jina.ai needs an API key (401), and allorigins/codetabs get 5xx through the target's own bot protection. If curl, the browser, and web_extract all fail for a path, note it and move to the next source — repeat attempts cost time and change nothing.
 - web_extract passes content pages, but a target may still 403 its `/api/*` JSON endpoints from any server-side fetcher (bot rule keyed to API paths). Unauthenticated API probing on such targets must wait for the logged-in browser session — which is also the legitimate way to test.
+
+## Handoff
+- Scope confirmed + candidates gathered → `web-exploitation` (start with IDOR) and `api-hacking` for the API surface.
+- Confirmed findings → `bug-bounty-reporting` for the write-up and severity negotiation.

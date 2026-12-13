@@ -37,3 +37,12 @@ Every claim must pass this loop before it goes in the report:
 2. Check the finding against the scope list again (domain AND finding type both in scope).
 3. Cross-check with a second independent source (cert vs DNS vs archive) when possible.
 4. Mark each claim in notes as `verified` (source + output quoted) or `unverified`. Only `verified` items may feed into active testing or reports.
+
+## Handoff → exploitation phase
+When recon produces a `verified` candidate list, hand off DIRECTLY — no gap, no re-planning:
+- **Web app found** → load `web-exploitation`, feed it the endpoint/parameter candidates from JS mining. Start with IDOR/authz on every object ID found.
+- **API endpoints found** → load `api-hacking`; JWTs/entitlement tokens found in step 3 are its first targets.
+- **Mobile app is part of the target** → load `mobile-reversing` for the APK, whose output endpoints feed `api-hacking`.
+- **Infra hosts/ports found** → load `infra-pentest` on the service table.
+- **Cloud storage/URLs found** → load `cloud-sec` on the bucket candidates.
+The verified-notes file IS the contract between phases: exploitation starts from it, never from scratch.

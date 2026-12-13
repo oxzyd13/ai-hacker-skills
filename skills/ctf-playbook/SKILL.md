@@ -59,3 +59,8 @@ metadata:
 - A flag is confirmed ONLY when it passes the event's checker or matches the format after being re-derived by an independent path (e.g. found via strings AND reproduced by the intended exploit).
 - Before submitting, re-run the winning script/command once from scratch in a fresh terminal. First-try successes that can't be repeated are usually artifacts.
 - Record in notes: final flag, the exact reproduction command, and one-line root cause per solved challenge.
+
+## Handoff
+- Web challenges deep-dive → `web-exploitation` playbooks apply directly.
+- Binary exploitation beyond the basics → ROP/heap detail belongs in dedicated pwn study; the playbook here covers the standard ret2win/ret2libc path.
+- Crypto math → implement in Python; no external tool dependency.

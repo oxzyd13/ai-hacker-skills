@@ -45,3 +45,7 @@ metadata:
 - GPU-less workenv: hashcat falls back to CPU and is slow — budget accordingly or prefer wordlist sizes ≤ 15M entries.
 - Some hashes have 1M+ iterations (BitLocker, KeePass with high KDF) — cracking may be infeasible; pivot to the intended vector.
 - RockYou path varies by distro (`/usr/share/wordlists/rockyou.txt.gz` needs gunzip) — check before blaming hashcat.
+
+## Handoff
+- Cracked creds → replay them in `infra-pentest` (SSH/SMB/WinRM) to prove access, then `network-pivot`.
+- Hashes from AD → domain attack paths before brute force.

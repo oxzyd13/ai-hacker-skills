@@ -40,3 +40,8 @@ metadata:
 - nmap SYN scan (-sS) can't proxy — use -sT through proxychains always.
 - Chisel/binary detection: some lab boxes lack internet; plan transfer path BEFORE starting the pivot, not after.
 - Nested pivots (foothold → second foothold): chain socks with a second chisel listener on the first foothold; document the chain in notes or you will lose track.
+
+## Handoff
+- Internal services reached → back to `infra-pentest` deep-dives through the tunnel.
+- Credentials found during pivot → `password-attacks`.
+- New internal web apps → `web-exploitation` via socks.

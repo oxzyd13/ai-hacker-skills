@@ -24,6 +24,9 @@ Kumpulan SKILL.md untuk AI agent — security testing end-to-end: recon → expl
 | `skills/bug-bounty-recon` | Recon khusus bug bounty: program brief, arsip JS, API mapping |
 | `skills/bug-bounty-reporting` | Menulis report bounty + CVSS scoring & severity negotiation |
 
+## Pipeline: recon → exploit nyambung
+Skill dirancang sebagai pipeline, bukan lepas-lepasan. `recon-passive` / `bug-bounty-recon` selesai → section **Handoff** di skill itu langsung nunjuk skill berikutnya (`web-exploitation` → `api-hacking` → `cloud-sec` → `network-pivot` → `password-attacks` → dst.), dengan notes file `verified` sebagai kontrak antar-fase — fase exploit mulai dari hasil verifikasi, gak mulai dari nol.
+
 ## Fitur utama: Re-Validation Loop
 Setiap skill punya section **Verification (MANDATORY)** yang memaksa AI:
 1. **Reproduksi dari nol** — ulang request/command di sesi baru, kutip raw output (output UI tool gak dihitung).

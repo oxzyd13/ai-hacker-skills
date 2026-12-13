@@ -38,3 +38,7 @@ metadata:
 - web.archive.org rate-limits the workenv IP hard — route CDX and snapshots through web_extract, keep queries broad (`matchType=domain&collapse=urlkey`).
 - Rate-limit your own probing: many OSINT APIs (hunter, SecurityTrails) need keys — check env vars before assuming 401 = service down.
 - Cloudflare/managed-challenge pages block curl AND headless browser; web_extract usually passes — 2 attempts max per page.
+
+## Handoff
+- Asset list built → `recon-passive` for surface mapping, then its handoff chain.
+- Exposed buckets/keys → `cloud-sec`. Repo secrets → verify liveness, then report.

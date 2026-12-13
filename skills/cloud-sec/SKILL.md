@@ -46,3 +46,7 @@ metadata:
 - CloudFront/Azure Front Door in front of the bucket returns 403/404 for everything — test the storage origin host directly, not only the CDN edge.
 - Some orgs have wildcards (`*.s3.amazonaws.com` with predictable names): verify the specific bucket belongs to the target (contains their app data) before reporting — random buckets are out of scope.
 - GCP metadata is unreachable without the `Metadata-Flavor: Google` header; a missing-header failure is not proof of "no SSRF".
+
+## Handoff
+- Metadata SSRF succeeded → treat as `web-exploitation` SSRF finding chain, report via `bug-bounty-reporting`.
+- Cloud keys found → single liveness test, then document (see Verification) and report.

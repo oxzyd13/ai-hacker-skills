@@ -39,3 +39,9 @@ metadata:
 - `Cannot GET /path` in a Node 404 = router live at that prefix; vary methods and params.
 - API gateways often 403 server-side fetchers on `/api/*` paths — use a real logged-in browser session to capture legitimate XHR shapes first.
 - Chunked/gzip bodies: always `curl -s --compressed`, else you grep gzip bytes.
+
+## Handoff
+- Mobile API surfaced from an APK → `mobile-reversing` first for endpoint discovery.
+- JWT/token abuse findings → `web-exploitation` for the frontend equivalents.
+- Confirmed vulns → `bug-bounty-reporting`.
+- Complex multi-step testing → `burp-automation`.
