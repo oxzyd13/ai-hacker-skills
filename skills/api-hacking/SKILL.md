@@ -2,7 +2,7 @@
 name: api-hacking
 description: "REST/GraphQL/gRPC API testing: auth flows, injection, logic abuse."
 version: 0.1.0
-author: Ahmad Zaidan (user), Hermes Agent
+author: 0xzyd
 license: MIT
 platforms: [linux, macos]
 metadata:

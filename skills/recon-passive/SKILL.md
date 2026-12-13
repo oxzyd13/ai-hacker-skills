@@ -2,7 +2,7 @@
 name: recon-passive
 description: "Passive recon and attack-surface mapping."
 version: 0.1.0
-author: Ahmad Zaidan (user), Hermes Agent
+author: 0xzyd
 license: MIT
 platforms: [linux, macos, windows]
 metadata:

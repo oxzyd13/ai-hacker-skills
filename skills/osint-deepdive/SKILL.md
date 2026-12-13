@@ -2,7 +2,7 @@
 name: osint-deepdive
 description: "Deep OSINT: people, domains, breach data correlation, social pivots."
 version: 0.1.0
-author: Ahmad Zaidan (user), Hermes Agent
+author: 0xzyd
 license: MIT
 platforms: [linux, macos, windows]
 metadata:

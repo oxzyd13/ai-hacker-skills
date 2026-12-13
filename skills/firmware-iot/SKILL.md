@@ -2,7 +2,7 @@
 name: firmware-iot
 description: "IoT/firmware analysis: binwalk extraction, UART, hardcoded creds, CVEs."
 version: 0.1.0
-author: Ahmad Zaidan (user), Hermes Agent
+author: 0xzyd
 license: MIT
 platforms: [linux]
 metadata:

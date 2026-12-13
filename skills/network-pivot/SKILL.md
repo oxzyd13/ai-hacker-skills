@@ -2,7 +2,7 @@
 name: network-pivot
 description: "Pivoting and tunneling through lab networks: SSH, chisel, socat, proxies."
 version: 0.1.0
-author: Ahmad Zaidan (user), Hermes Agent
+author: 0xzyd
 license: MIT
 platforms: [linux, macos]
 metadata:

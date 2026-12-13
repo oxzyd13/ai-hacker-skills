@@ -2,7 +2,7 @@
 name: cloud-sec
 description: "Cloud security testing: S3/Azure/GCP misconfigs, metadata SSRF, IAM."
 version: 0.1.0
-author: Ahmad Zaidan (user), Hermes Agent
+author: 0xzyd
 license: MIT
 platforms: [linux, macos]
 metadata:

@@ -2,7 +2,7 @@
 name: mobile-reversing
 description: "APK/IPA analysis: static unpacking, API endpoint extraction, tampering."
 version: 0.1.0
-author: Ahmad Zaidan (user), Hermes Agent
+author: 0xzyd
 license: MIT
 platforms: [linux]
 metadata:

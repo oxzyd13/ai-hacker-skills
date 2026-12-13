@@ -2,7 +2,7 @@
 name: ctf-playbook
 description: "Strategy playbooks for CTF challenges: web, crypto, pwn, rev, forensics."
 version: 0.1.0
-author: Ahmad Zaidan (user), Hermes Agent
+author: 0xzyd
 license: MIT
 platforms: [linux, macos, windows]
 metadata:

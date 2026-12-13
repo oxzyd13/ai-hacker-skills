@@ -2,7 +2,7 @@
 name: password-attacks
 description: "Hash cracking, wordlists, credential testing on owned lab systems."
 version: 0.1.0
-author: Ahmad Zaidan (user), Hermes Agent
+author: 0xzyd
 license: MIT
 platforms: [linux, macos]
 metadata:

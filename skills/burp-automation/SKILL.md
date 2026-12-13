@@ -2,7 +2,7 @@
 name: burp-automation
 description: "Burp Suite Pro workflows, extensions, Intruder, macros; mitmproxy scripts."
 version: 0.1.0
-author: Ahmad Zaidan (user), Hermes Agent
+author: 0xzyd
 license: MIT
 platforms: [linux]
 metadata:

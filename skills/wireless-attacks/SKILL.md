@@ -2,7 +2,7 @@
 name: wireless-attacks
 description: "WiFi lab attacks: monitor mode, handshakes, WPA cracking, evil twin."
 version: 0.1.0
-author: Ahmad Zaidan (user), Hermes Agent
+author: 0xzyd
 license: MIT
 platforms: [linux]
 metadata:
