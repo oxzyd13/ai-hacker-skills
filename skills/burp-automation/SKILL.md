@@ -18,7 +18,7 @@ metadata:
 
 ## Burp workflow
 1. **Project setup**: new project + config with upstream proxy if needed; add the target to Scope (target > scope) so passive scanner noise stays relevant. Turn on "Add items to scope" from proxy history prompt. *Done = scope list set.*
-2. **Proxy history triage**: walk the app in the browser, then filter history by file type (`css|js|png` out) and by parameters (filter "has params"). In-scope unique requests get annotated and queued for Repeater. *Done = Repeater tab list with intent labels.*
+2. **Proxy history triage**: walk the app in the browser, then filter history by file type (`css|js|png` out) and by parameters (filter "has params"). Unique requests get annotated and queued for Repeater. *Done = Repeater tab list with intent labels.*
 3. **Repeater discipline**: one test intent per tab (rename tabs — "idor-123-to-124", "sqli-orderby"). Always copy the raw request to notes before modifying, so the baseline is reproducible. *Done = baseline + modified pair per test.*
 4. **Intruder (targeted, not spray)**: use Sniper for single-param payload sets (ID ranges, payload lists), Pitchfork for paired positions. Add payload processing (match/replace prefix) instead of hand-editing lists. Grep-extract a response marker (e.g. account email) as the attack's diff column. *Check = attack table shows the marker appearing in the wrong context.*
 5. **Match/Replace rules** (proxy > options): auto-strip security headers (CSP, HSTS) during testing, auto-append test markers, or normalize tokens — but log every active rule; a forgotten match/replace poisons later findings.

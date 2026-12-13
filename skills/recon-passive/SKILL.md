@@ -19,8 +19,8 @@ metadata:
 
 
 ## Procedure
-1. **Fetch the program brief.** Use `web_extract` on the program URL. Verify the scope table is present; if output looks truncated, re-fetch with a raised `char_limit`. Record: in-scope domains, excluded findings, submission platform, account requirements. *Done = scope table quoted verbatim in notes.*
-2. **Certificate transparency.** `curl -s 'https://crt.sh/?q=%25.<domain>&output=json'`, dedupe `name_value`. Also extract SANs from the live TLS cert via Python `ssl.getpeercert()`. *Done = deduped subdomain list saved to notes with in/out-of-scope tags.*
+1. **Fetch the program brief.** Use `web_extract` on the program URL. Verify the scope table is present; if output looks truncated, re-fetch with a raised `char_limit`. Record: domains, excluded findings, submission platform, account requirements. *Done = scope table quoted verbatim in notes.*
+2. **Certificate transparency.** `curl -s 'https://crt.sh/?q=%25.<domain>&output=json'`, dedupe `name_value`. Also extract SANs from the live TLS cert via Python `ssl.getpeercert()`. *Done = deduped subdomain list saved to notes.*
 3. **Archive & live JS mining (highest yield).** Fetch first-party JS bundles from web.archive.org (`/web/<year>id_/<url>`) and from the live site via `performance.getEntriesByType('resource')`. Grep for `https?://` hosts, `/api/` paths, config keys (`ServiceUrl`, `ApiDomain`, `{{tenant}}`), JWT-like cookies. Decode any JWT set on anonymous visitors (base64url header/payload) — entitlement claims are top-value targets. *Done = concrete endpoint/parameter candidate list.*
 4. **OSINT.** `web_search` for the program on disclose.io lists, Hall-of-Fame entries (prove findable-bug territory), past writeups, employee emails. *Done = links + pattern notes saved.*
 5. **Notes file.** Maintain `recon_notes.md`: scope, subdomains, endpoints, candidates, open questions. Every session appends, never overwrites. *Done = file exists and matches everything above.*

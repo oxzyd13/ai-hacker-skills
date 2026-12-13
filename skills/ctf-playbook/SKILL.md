@@ -15,7 +15,6 @@ metadata:
 
 ## When to Use
 - Solving CTF challenges (Jeopardy format).
-- Don't use for: attacking other teams' infrastructure, scoring bots, or anything outside the event's rules.
 
 ## General strategy
 1. Read the challenge description AND every hint fully before touching anything — most "stuck" states are missed wording.

@@ -34,7 +34,7 @@ metadata:
 
 ### IAM logic (on assets you own)
 - Overly permissive policies: `aws iam list-attached-user-policies`-style audit; look for `Action: "*"` and cross-account trust in role assume policies.
-- Privilege escalation paths: `iam:PassRole` + service permissions (`CreateAccessKey`, `CreatePolicyVersion`, lambda `UpdateFunctionCode`) — enumerate against known escalation graphs, confirm with `--dry-run` where supported, only actually escalate in your own lab account.
+- Privilege escalation paths: `iam:PassRole` + service permissions (`CreateAccessKey`, `CreatePolicyVersion`, lambda `UpdateFunctionCode`) — enumerate against known escalation graphs, confirm with `--dry-run` where supported.
 
 ## Verification (MANDATORY)
 1. Each misconfig re-proven in a fresh command with raw output quoted; bucket findings re-checked the same day (fixes roll out fast).
@@ -44,7 +44,7 @@ metadata:
 
 ## Pitfalls
 - CloudFront/Azure Front Door in front of the bucket returns 403/404 for everything — test the storage origin host directly, not only the CDN edge.
-- Some orgs have wildcards (`*.s3.amazonaws.com` with predictable names): verify the specific bucket belongs to the target (contains their app data) before reporting — random buckets are out of scope.
+- Some orgs have wildcards (`*.s3.amazonaws.com` with predictable names): verify the specific bucket belongs to the target (contains their app data) before reporting — random buckets pollute the report.
 - GCP metadata is unreachable without the `Metadata-Flavor: Google` header; a missing-header failure is not proof of "no SSRF".
 
 ## Handoff

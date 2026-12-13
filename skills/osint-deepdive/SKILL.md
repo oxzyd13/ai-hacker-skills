@@ -19,7 +19,7 @@ metadata:
 ## Domain & infra OSINT
 1. **Passive DNS & history**: crt.sh (dedupe `name_value`), SecurityTrails/ViewDNS historical A-records, `web.archive.org` CDX via web_extract (rate-limited — never curl). Old DNS = forgotten assets = takeover candidates. *Done = asset list with first/last seen dates.*
 2. **Subdomain takeover candidates**: for each dead subdomain (NXDOMAIN or dangling CNAME), fingerprint the dangling service (Azure `*.cloudapp.azure.com`, S3 `*.s3.amazonaws.com`, Heroku, GitHub pages). A takeover claim requires the exact vulnerable service fingerprint + a benign canary TXT/404 proof, never an actual page takeover.
-3. **Shodan/Censys**: search org name, ASN, and `org:"<name>"` for exposed services, open databases, default creds banners, misconfigured management panels. Note ports/IPs for later (in-scope only).
+3. **Shodan/Censys**: search org name, ASN, and `org:"<name>"` for exposed services, open databases, default creds banners, misconfigured management panels. Note ports/IPs for later.
 4. **Email & people**: hunter.io patterns, LinkedIn structure (via web_search, not logged-in scraping), GitHub org members → their repos → secrets in commits (`web_search 'site:github.com <org> password'`), leaked `.env`/config in public repos. *Done = email-format hypothesis + repo/secret candidates.*
 5. **Tech stack**: Wappalyzer-style checks via response headers, favicon hash (`mmh3` of `/favicon.ico` matched on Shodan `http.favicon.hash:`), known public paths. *Done = stack profile.*
 
