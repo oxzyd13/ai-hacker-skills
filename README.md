@@ -1,6 +1,6 @@
 # AI Hacker Skills
  
-![License](https://img.shields.io/badge/license-MIT-blue)
+![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
 ![Skills](https://img.shields.io/badge/skills-17-orange)
 ![Format](https://img.shields.io/badge/format-Markdown-lightgrey)
  
@@ -106,4 +106,8 @@ Semua SKILL.md plain markdown — pola pemasangannya sama di framework mana pun:
 4. Kalau agent lu support "skills" native (folder + frontmatter), tinggal copy folder skill-nya.
  
 **Tips:** jangan pasang SEMUA skill sekaligus di system prompt (makan token) — pasang yang relevan dengan task, atau gabung max 3-4 skill.
+ 
+## License
+ 
+[CC BY-NC-SA 4.0](LICENSE.md) — bebas dipake, dimodif, dan di-share (dengan kredit), **tapi dilarang dijual atau dipakai komersial**. Lihat [LICENSE.md](LICENSE.md) buat detail lengkap.
  
