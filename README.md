@@ -1,7 +1,7 @@
 # AI Hacker Skills
  
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
-![Skills](https://img.shields.io/badge/skills-17-orange)
+![Skills](https://img.shields.io/badge/skills-26-orange)
 ![Format](https://img.shields.io/badge/format-Markdown-lightgrey)
  
 **Compatible with:**
@@ -13,7 +13,7 @@
  
 AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false positive? Ini kumpulan `SKILL.md` buat security testing end-to-end — recon → exploit → lapor — yang maksa agent lu verifikasi dulu sebelum klaim temuan. Plain markdown, prosedur bernomor, tinggal copy-paste ke agent apa pun.
  
-## Daftar Skill (17)
+## Daftar Skill (26)
  
 | Skill | Isi |
 |---|---|
@@ -34,7 +34,15 @@ AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false posi
 | `skills/burp-automation` | Burp Pro workflow: Repeater/Intruder/macros, Autorize IDOR, mitmproxy scripting |
 | `skills/bug-bounty-recon` | Recon khusus bug bounty: program brief, arsip JS, API mapping |
 | `skills/bug-bounty-reporting` | Menulis report bounty + CVSS scoring & severity negotiation |
- 
+| `skills/ssrf-cloud-deepdive` | SSRF ke cloud metadata (169.254.169.254), bypass filter, chaining ke RCE/data exfil |
+| `skills/race-condition` | TOCTOU & limit overrun: payment double-spend, coupon reuse, OTP brute |
+| `skills/deserialization` | Java/PHP/.NET insecure deserialization → RCE (ysoserial, POP chain, ViewState) |
+| `skills/graphql-deepdive` | GraphQL: introspection abuse, batching/alias overload, mutation IDOR |
+| `skills/cicd-pipeline-sec` | GitHub Actions/GitLab CI misconfig, workflow injection, secret leakage, runner abuse |
+| `skills/dependency-supply-chain` | Typosquatting, dependency confusion, malicious package detection |
+| `skills/duplicate-triage` | Cek Hacktivity & public disclosure sebelum submit biar gak kena duplicate |
+| `skills/llm-app-pentest` | Prompt injection, jailbreak, RAG leakage, tool abuse di app LLM |
+| `skills/mobile-app-api` | Intersepsi API app mobile: Frida + Burp, SSL pinning bypass, signature forging |
 ## Pipeline: recon → exploit nyambung
  
 Skill-skill ini dirancang nyambung, bukan dipake lepas-lepasan. Contoh alur nyata:
