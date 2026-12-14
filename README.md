@@ -1,7 +1,7 @@
 # AI Hacker Skills
  
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
-![Skills](https://img.shields.io/badge/skills-30-orange)
+![Skills](https://img.shields.io/badge/skills-33-orange)
 ![Format](https://img.shields.io/badge/format-Markdown-lightgrey)
  
 **Compatible with:**
@@ -13,7 +13,7 @@
  
 AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false positive? Ini kumpulan `SKILL.md` buat security testing end-to-end — recon → exploit → lapor — yang maksa agent lu verifikasi dulu sebelum klaim temuan. Plain markdown, prosedur bernomor, tinggal copy-paste ke agent apa pun.
  
-## Daftar Skill (30)
+## Daftar Skill (33)
  
 | Skill | Isi |
 |---|---|
@@ -38,6 +38,9 @@ AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false posi
 | `skills/xss-deepdive` | XSS lanjutan: DOM clobbering, CSP bypass, mXSS, sink tracing, gadget chaining ke ATO |
 | `skills/sqli-deepdive` | SQLi/NoSQL: blind boolean/time/OOB, WAF bypass encoding, second-order, xp_cmdshell ke RCE |
 | `skills/auth-bypass` | OAuth/OIDC misconfig, reset poisoning, JWT confusion, MFA bypass, SAML, pre-ATO |
+| `skills/container-escape` | Docker/K8s escape: capabilities, socket mount, service-account RBAC, kubelet 10250, runtime CVE |
+| `skills/websocket-realtime` | CSWSH, origin bypass, frame tampering, pub/sub topic abuse, SSE |
+| `skills/pdf-export-attacks` | SSRF via PDF/image converter, file:// read, headless-chrome auth reuse, ImageMagick/SVG XXE |
 | `skills/rce-anything` | RCE end-to-end: command injection, SSTI, EL, webshell upload chain, LFI/SSRF-to-RCE, CVE fingerprinting |
 | `skills/race-condition` | TOCTOU & limit overrun: payment double-spend, coupon reuse, OTP brute |
 | `skills/deserialization` | Java/PHP/.NET insecure deserialization → RCE (ysoserial, POP chain, ViewState) |
