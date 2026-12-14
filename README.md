@@ -1,7 +1,7 @@
 # AI Hacker Skills
  
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
-![Skills](https://img.shields.io/badge/skills-26-orange)
+![Skills](https://img.shields.io/badge/skills-27-orange)
 ![Format](https://img.shields.io/badge/format-Markdown-lightgrey)
  
 **Compatible with:**
@@ -13,7 +13,7 @@
  
 AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false positive? Ini kumpulan `SKILL.md` buat security testing end-to-end — recon → exploit → lapor — yang maksa agent lu verifikasi dulu sebelum klaim temuan. Plain markdown, prosedur bernomor, tinggal copy-paste ke agent apa pun.
  
-## Daftar Skill (26)
+## Daftar Skill (27)
  
 | Skill | Isi |
 |---|---|
@@ -35,6 +35,7 @@ AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false posi
 | `skills/bug-bounty-recon` | Recon khusus bug bounty: program brief, arsip JS, API mapping |
 | `skills/bug-bounty-reporting` | Menulis report bounty + CVSS scoring & severity negotiation |
 | `skills/ssrf-cloud-deepdive` | SSRF ke cloud metadata (169.254.169.254), bypass filter, chaining ke RCE/data exfil |
+| `skills/rce-anything` | RCE end-to-end: command injection, SSTI, EL, webshell upload chain, LFI/SSRF-to-RCE, CVE fingerprinting |
 | `skills/race-condition` | TOCTOU & limit overrun: payment double-spend, coupon reuse, OTP brute |
 | `skills/deserialization` | Java/PHP/.NET insecure deserialization → RCE (ysoserial, POP chain, ViewState) |
 | `skills/graphql-deepdive` | GraphQL: introspection abuse, batching/alias overload, mutation IDOR |
