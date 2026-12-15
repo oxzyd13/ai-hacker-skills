@@ -1,7 +1,7 @@
 # ROADMAP — 100 Skills (Master Plan)
 
 > Target: 100 skill di repo `oxzyd13/ai-hacker-skills`
-> Status per HEAD — **38/100 terpasang** ✅ — sisa **62**
+> Status per HEAD — **44/100 terpasang** ✅ — sisa **56**
 > Format standar setiap skill: `When to Use` + `Procedure` (4–6 langkah, tiap langkah ada *Check:*) + `Pitfalls` + `Verification (MANDATORY)` + `Handoff`. Minimum ~4KB — skill tipis = gak kepakai agent.
 
 ---
@@ -64,14 +64,14 @@
 ### Web & API (15) → jadi 48
 - [x] **subdomain-takeover** — CNAME dangling (S3/Heroku/Azure/CF/GH Pages), DNS rebinding, wildcard cert abuse.
 - [x] **xxe-deepdive** — OOB exfil via FTP/DNS, blind XXE di DOCX/XLSX upload, PHP wrapper chains, jar parsing.
-- [ ] **prototype-pollution** — Client & server-side (merge libs, Express), gadget → RCE/XSS.
-- [ ] **cors-misconfig** — Origin reflection, null origin, credentialed CORS chaining ke data theft.
+- [x] **prototype-pollution** — Client & server-side (merge libs, Express), gadget → RCE/XSS.
+- [x] **cors-misconfig** — Origin reflection, null origin, credentialed CORS chaining ke data theft.
 - [x] **http-request-smuggling** — CL.TE, TE.CL, HTTP/2 downgrade, desync → cache poisoning/RCE.
-- [ ] **host-header-attacks** — Routing bypass, reset poisoning detail, cache key confusion.
-- [ ] **cache-poisoning** — Web cache poisoning/deception (Akamai/Cloudflare behaviors), header key mismatches.
-- [ ] **file-upload-deepdive** — Per-stack bypass (nginx/IIS/Apache), polyglot, metadata, .htaccess/web.config.
+- [x] **host-header-attacks** — Routing bypass, reset poisoning detail, cache key confusion.
+- [x] **cache-poisoning** — Web cache poisoning/deception (Akamai/Cloudflare behaviors), header key mismatches.
+- [x] **file-upload-deepdive** — Per-stack bypass (nginx/IIS/Apache), polyglot, metadata, .htaccess/web.config.
 - [ ] **idor-methodology** — ID enumeration, GUID prediction, role chain, bulk testing.
-- [ ] **rate-limit-bypass** — IP rotation, X-Forwarded-For trust, endpoint tricks + cara buktiin ke triager.
+- [x] **rate-limit-bypass** — IP rotation, X-Forwarded-For trust, endpoint tricks + cara buktiin ke triager.
 - [ ] **csp-bypass-advanced** — Khusus CSP: nonce hijack, strict-dynamic abuse, trusted types gaps.
 - [ ] **waf-evasion-methodology** — General (bukan cuma SQLi): fingerprinting, payload obfuscation, chunked/unicode tricks.
 - [ ] **swagger-openapi-automation** — Parse OpenAPI docs jadi test plan otomatis, pairing dengan `api-hacking`.

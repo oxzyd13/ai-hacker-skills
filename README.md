@@ -1,7 +1,7 @@
 # AI Hacker Skills
  
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
-![Skills](https://img.shields.io/badge/skills-38-orange)
+![Skills](https://img.shields.io/badge/skills-44-orange)
 ![Format](https://img.shields.io/badge/format-Markdown-lightgrey)
  
 **Compatible with:**
@@ -13,7 +13,7 @@
  
 AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false positive? Ini kumpulan `SKILL.md` buat security testing end-to-end — recon → exploit → lapor — yang maksa agent lu verifikasi dulu sebelum klaim temuan. Plain markdown, prosedur bernomor, tinggal copy-paste ke agent apa pun.
  
-## Daftar Skill (38)
+## Daftar Skill (44)
  
 | Skill | Isi |
 |---|---|
@@ -55,6 +55,12 @@ AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false posi
 | `skills/http-request-smuggling` | CL.TE/TE.CL/TE.TE detection, H2 desync, request queue theft, cache poisoning |
 | `skills/xxe-deepdive` | OOB exfil via FTP/DNS, blind XXE di DOCX/XLSX/SVG, php wrappers, XXE-to-RCE chain |
 | `skills/subdomain-takeover` | Dangling CNAME per-provider fingerprint (S3/Heroku/Azure/CF/GH), claim proof, nuclei + manual |
+| `skills/prototype-pollution` | Client/server prototype pollution, gadget chaining ke RCE/XSS, class pollution |
+| `skills/cors-misconfig` | Origin reflection, null origin, suffix/prefix bypass, credentialed data theft chain |
+| `skills/host-header-attacks` | Reset poisoning, routing bypass, duplicate Host, cache key confusion, Host-based SSRF |
+| `skills/cache-poisoning` | Web cache poisoning/deception, Param Miner, unkeyed headers, per-CDN behavior |
+| `skills/file-upload-deepdive` | Per-stack upload bypass (nginx/Apache/IIS/PHP), polyglot, metadata, AV race |
+| `skills/rate-limit-bypass` | Header trust, keying analysis, method/content-type switch, throughput proof buat triager |
 ## Pipeline: recon → exploit nyambung
  
 Skill-skill ini dirancang nyambung, bukan dipake lepas-lepasan. Contoh alur nyata:
