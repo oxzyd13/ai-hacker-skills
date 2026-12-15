@@ -1,7 +1,7 @@
 # ROADMAP — 100 Skills (Master Plan)
 
 > Target: 100 skill di repo `oxzyd13/ai-hacker-skills`
-> Status per `976afba` — **33/100 terpasang** ✅ — sisa **67**
+> Status per HEAD — **38/100 terpasang** ✅ — sisa **62**
 > Format standar setiap skill: `When to Use` + `Procedure` (4–6 langkah, tiap langkah ada *Check:*) + `Pitfalls` + `Verification (MANDATORY)` + `Handoff`. Minimum ~4KB — skill tipis = gak kepakai agent.
 
 ---
@@ -62,11 +62,11 @@
 > ⭐ = prioritas batch pertama (paling dicari, belum ke-cover skill manapun)
 
 ### Web & API (15) → jadi 48
-- [ ] ⭐ **subdomain-takeover** — CNAME dangling (S3/Heroku/Azure/CF/GH Pages), DNS rebinding, wildcard cert abuse.
-- [ ] ⭐ **xxe-deepdive** — OOB exfil via FTP/DNS, blind XXE di DOCX/XLSX upload, PHP wrapper chains, jar parsing.
+x-x- [x] **subdomain-takeover** — CNAME dangling (S3/Heroku/Azure/CF/GH Pages), DNS rebinding, wildcard cert abuse.
+[x] **xxe-deepdive** — OOB exfil via FTP/DNS, blind XXE di DOCX/XLSX upload, PHP wrapper chains, jar parsing.
 - [ ] **prototype-pollution** — Client & server-side (merge libs, Express), gadget → RCE/XSS.
 - [ ] **cors-misconfig** — Origin reflection, null origin, credentialed CORS chaining ke data theft.
-- [ ] ⭐ **http-request-smuggling** — CL.TE, TE.CL, HTTP/2 downgrade, desync → cache poisoning/RCE.
+[x] **http-request-smuggling** — CL.TE, TE.CL, HTTP/2 downgrade, desync → cache poisoning/RCE.
 - [ ] **host-header-attacks** — Routing bypass, reset poisoning detail, cache key confusion.
 - [ ] **cache-poisoning** — Web cache poisoning/deception (Akamai/Cloudflare behaviors), header key mismatches.
 - [ ] **file-upload-deepdive** — Per-stack bypass (nginx/IIS/Apache), polyglot, metadata, .htaccess/web.config.
@@ -91,7 +91,7 @@
 - [ ] **webauthn-passkey-attacks** — Origin binding edge cases, attestation bypass (fresh area, jarang di-research).
 
 ### Infra & Privesc (12) → 70
-- [ ] ⭐ **active-directory-lab** — Kerberoasting, AS-REP roast, BloodHound, relay. *Paling laris di sisi lab.*
+[x] **active-directory-lab** — Kerberoasting, AS-REP roast, BloodHound, relay. *Paling laris di sisi lab.*
 - [ ] **linux-privesc-deepdive** — SUID, sudo misconfig, cron, capabilities, LD_PRELOAD.
 - [ ] **windows-privesc-deepdive** — Service misconfig, UAC bypass, AlwaysInstallElevated, token impersonation.
 - [ ] **kerberos-attacks** — Golden/silver ticket, delegation abuse, AS-REP details.
@@ -105,7 +105,7 @@
 - [ ] **firewall-evation-basics** — Nmap evasion, fragmentation, decoys, timing.
 
 ### Cloud (8) → 78
-- [ ] ⭐ **aws-privilege-escalation** — Policy confusion, role chaining, sts tricks.
+[x] **aws-privilege-escalation** — Policy confusion, role chaining, sts tricks.
 - [ ] **azure-privilege-escalation** — Graph API abuse, managed identity, role assignments.
 - [ ] **gcp-misconfig** — Service account impersonation, token scopes, IAM gaps.
 - [ ] **cloud-metadata-deepdive** — Metadata v2 (GCP/Azure/Alibaba), IMDSv2 bypass attempts, IAM escalate chain.

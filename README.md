@@ -1,7 +1,7 @@
 # AI Hacker Skills
  
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
-![Skills](https://img.shields.io/badge/skills-33-orange)
+![Skills](https://img.shields.io/badge/skills-38-orange)
 ![Format](https://img.shields.io/badge/format-Markdown-lightgrey)
  
 **Compatible with:**
@@ -13,7 +13,7 @@
  
 AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false positive? Ini kumpulan `SKILL.md` buat security testing end-to-end — recon → exploit → lapor — yang maksa agent lu verifikasi dulu sebelum klaim temuan. Plain markdown, prosedur bernomor, tinggal copy-paste ke agent apa pun.
  
-## Daftar Skill (33)
+## Daftar Skill (38)
  
 | Skill | Isi |
 |---|---|
@@ -50,6 +50,11 @@ AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false posi
 | `skills/duplicate-triage` | Cek Hacktivity & public disclosure sebelum submit biar gak kena duplicate |
 | `skills/llm-app-pentest` | Prompt injection, jailbreak, RAG leakage, tool abuse di app LLM |
 | `skills/mobile-app-api` | Intersepsi API app mobile: Frida + Burp, SSL pinning bypass, signature forging |
+| `skills/aws-privilege-escalation` | AWS IAM privesc: sts get-caller-identity, PassRole, AssumeRole chain, attach policy, codebuild/glue, metadata creds, S3 enum, Pacu/pmapper |
+| `skills/active-directory-lab` | AD: Kerberoasting, AS-REP, BloodHound, delegation abuse, ntlmrelayx, secretsdump |
+| `skills/http-request-smuggling` | CL.TE/TE.CL/TE.TE detection, H2 desync, request queue theft, cache poisoning |
+| `skills/xxe-deepdive` | OOB exfil via FTP/DNS, blind XXE di DOCX/XLSX/SVG, php wrappers, XXE-to-RCE chain |
+| `skills/subdomain-takeover` | Dangling CNAME per-provider fingerprint (S3/Heroku/Azure/CF/GH), claim proof, nuclei + manual |
 ## Pipeline: recon → exploit nyambung
  
 Skill-skill ini dirancang nyambung, bukan dipake lepas-lepasan. Contoh alur nyata:
