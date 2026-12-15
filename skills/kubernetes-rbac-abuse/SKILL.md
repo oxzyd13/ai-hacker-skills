@@ -74,7 +74,7 @@ curl via proxy: /runningpods/<ns>/<pod>/<container>/exec?command=id   # kubelet 
 - Dry-run objects still trigger admission; a server dry-run rejection reveals existing PSP/PSS constraints — useful, but don't leave real manifests behind.
 - Tokens bound with audiences (`kubectl create token` default audience is apiserver) won't authenticate to other services.
 
-## Verification
+## Verification (MANDATORY)
 Fresh reproduce on a disposable test cluster (kind/minikube): assign the same Role to a test SA and confirm each escalation primitive with `--as` impersonation. **Negative control:** an SA with only `get pods` must fail `can-i create pods` and fail nodes/proxy with 403. **60s artifact check:** within 60 seconds confirm the claimed privilege actually executed — e.g. privileged pod reached `id` = root, `kubectl get --raw nodes/proxy` returned node JSON, or fetched secret decodes to a valid JWT (check `iss`/`sub`). Record verdict **CONFIRMED** or **REJECTED**; delete all created pods/bindings/tokens (`kubectl delete ...` in reverse order of creation) before reporting.
 
 ## Handoff

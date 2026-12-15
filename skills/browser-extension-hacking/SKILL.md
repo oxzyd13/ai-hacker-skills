@@ -94,7 +94,7 @@ Content scripts share page DOM with full privileges. Trace:
 - Firefox: `browser.*` APIs and manifest keys differ from Chrome — don't port conclusions blindly.
 - Verify the pulled CRX version string matches the store listing — stores update listings.
 
-## Verification
+## Verification (MANDATORY)
 
 1. **Fresh reproduce**: clean Chrome profile + only the extension loaded unpacked; replay the full chain end-to-end (canary page → exfil or XSS).
 2. **Negative control**: repeat with a benign extension (uBlock Origin) — must NOT show the same behavior; rules out harness artifacts.

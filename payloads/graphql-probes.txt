@@ -1,0 +1,6 @@
+__schema{types{name}}
+{__typename}
+query IntrospectionQuery { __schema { queryType { name } } }
+{__schema{queryType{name} mutationType{name} subscriptionType{name}}}
+[{"query":"query{a}","variables":null},{"query":"query{b}","variables":null}]
+query{__schema{types{name fields{name}}}}

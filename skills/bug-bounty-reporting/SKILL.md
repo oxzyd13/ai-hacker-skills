@@ -1,6 +1,14 @@
 ---
 name: bug-bounty-reporting
-description: Use when writing, appealing, or resubmitting bounty reports.
+description: "Writing, appealing, resubmitting bounty reports; CVSS."
+version: 0.1.0
+author: 0xzyd
+license: MIT
+platforms: [linux, macos, windows]
+metadata:
+  hermes:
+    tags: [reporting, cvss, bounty, triage]
+    related_skills: [report-writing-mastery, duplicate-triage, security-contact-discovery]
 ---
 
 ## Use when
@@ -18,6 +26,12 @@ Writing, formatting, appealing, or resubmitting a bug bounty report (Bugcrowd, H
 - Replace URL template placeholders (<SID>, <TOKEN>) with the real value before recording or screenshotting a PoC; requests fired at placeholder values pollute the transcript with misleading 'accepted' responses.
 - Deliver written deliverables (appeal drafts, resubmission reports) as copy-paste-ready files with screenshot placeholders the user fills in, not as chat prose.
 
+## Procedure
+
+1. Write the report using the numbered repro + raw evidence format below. *Check:* every repro step replayed verbatim before submission.
+2. Score with the CVSS rubric in the next section. *Check:* each vector component justified in one line.
+3. Appeal rejections with evidence deltas, not opinion. *Check:* the appeal quotes new repro output the triager hasn't seen.
+
 ## CVSS scoring & severity negotiation
 - Propose your own CVSS v3.1 vector in the report (never leave it blank): pick the vector deliberately — AV:N/AC:L/PR:L/UI:N for typical IDOR/auth bugs; justify C/I/A ratings in one line each from observed impact, not potential worst case.
 - Report the vector like: `CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N` + a one-sentence rationale. Triage defaults to the lowest plausible score when the analyst has to do the work themselves.
@@ -28,3 +42,14 @@ Writing, formatting, appealing, or resubmitting a bug bounty report (Bugcrowd, H
 ## References
 
 - references/mcp-sse-hijack-poc.md — MCP SSE sessionId hijack: how the transport actually behaves vs. what to claim in a report.
+
+## Verification (MANDATORY)
+1. Reproduce from zero in a fresh session: every reproduction step in the report is replayed, raw output quoted — tool-UI summaries don't count.
+2. Negative control: the report's inert variant must fail exactly as documented, or the report is not sent.
+3. Artifact check: re-verify the finding 60s before submission and re-validate the reporting route (contact live).
+4. Classify every included finding CONFIRMED (evidence quoted) or REJECTED (reason quoted) — rejected ones never reach the report.
+
+## Handoff
+- No reporting route → `skills/security-contact-discovery` for the disclosure path.
+- Duplicate risk → `skills/duplicate-triage` before submitting.
+- Depth for severity justification → `skills/report-writing-mastery`.

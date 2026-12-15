@@ -40,3 +40,8 @@ metadata:
 - Grep the extracted tree with `search_files`-style tooling, not `grep -r` on the raw image — binary blobs bury plaintext.
 - Vendor firmware download pages serve "encrypted upgrades" for some models; check the vendor's GPL/source portal before assuming the image is unpackable.
 - UART RX/TX swapped = garbage output — swap the wires before blaming the device; wrong baud rates also garble text (try 9600/57600 too).
+
+## Handoff
+- Hardcoded creds found → `skills/password-attacks`.
+- Web UI on device → `skills/web-exploitation`.
+- Update mechanism → `skills/dependency-supply-chain`.

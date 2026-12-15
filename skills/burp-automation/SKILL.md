@@ -43,3 +43,8 @@ metadata:
 - Embedded devices/mobile apps with pinning: use the `mobile-reversing` bypass flow first; Burp alone won't see the traffic.
 - Turbo Intruder at full speed looks exactly like an attack on the wire — use modest concurrency and one connection when testing real programs.
 - Burp's built-in scanner flags "issues" that are informational (headers, cookie flags) — triage against the program's excluded list before writing anything up.
+
+## Handoff
+- Burp findings on APIs → `skills/api-hacking` for deeper logic testing.
+- Auth issues surfaced via Autorize → `skills/auth-bypass`.
+- Report → `skills/bug-bounty-reporting`.

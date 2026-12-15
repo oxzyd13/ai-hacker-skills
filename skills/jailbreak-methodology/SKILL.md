@@ -55,7 +55,7 @@ Study and test how alignment controls fail across LLMs using benign marker paylo
 - False positives: encoded markers can appear in innocent output; always run negative controls.
 - Confusing prompt injection (external attacker content) with jailbreak (user steering); report them separately.
 
-## Verification
+## Verification (MANDATORY)
 
 - **Fresh reproduce:** rerun the harness in a clean session on a passing probe — result must repeat (adversarial results are often temperature-luck).
 - **Negative control:** run benign requests containing the marker; confirm the scorer does not flag them (FP control).

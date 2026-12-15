@@ -72,7 +72,7 @@ Trick a cache into storing a *victim's sensitive response* under a URL the attac
 - **Short TTL:** `< 60s` makes the cross-user read a race; prefer `max-age ≥ 300` or report the window honestly.
 - **Origin mismatch:** if the origin 404s the suffix (doesn't normalize away) the trick dies; the good case is origin returning `/account` HTML while the cache keys on the full URL.
 
-## Verification
+## Verification (MANDATORY)
 
 Cache bugs are transient — one request proves nothing. Run all three:
 

@@ -66,7 +66,7 @@ Engine-agnostic playbook for fingerprinting a WAF and crafting payloads that pas
 - Trusting automation (wafw00f) without a manual block-page read — version drift makes signatures stale.
 - Breaking the request so the WAF never sees it: some "bypasses" just cause a parse error upstream of the app; the sink is never reached.
 
-## Verification
+## Verification (MANDATORY)
 
 - **Fresh reproduce**: from a clean session (new proxy history, cleared cache), replay the full chain: baseline blocked request → evasion request → sink response showing the payload executed or reached the backend.
 - **Negative control**: replay the original unobfuscated payload — it must still be blocked in the same session. If it now passes, the block was rate/session-based, not content-based; re-baseline.

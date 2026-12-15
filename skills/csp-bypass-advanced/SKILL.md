@@ -32,7 +32,7 @@ related_skills: [xss-deepdive, websocket-realtime, bug-bounty-reporting]
 - `default-src` inheritance: check each directive explicitly — fallbacks may look open when script-src is tight.
 - Report-only mode may apply only to some paths (staged rollout) — probe multiple routes.
 
-## Verification
+## Verification (MANDATORY)
 - Fresh reproduce: rerun the full chain in a clean incognito profile with cache disabled (nonce/cache bypasses are cache-state dependent), capture raw request/response of the final payload executing — raw output must show the injected script running or data exfil (or clickjack frame rendering with `frame-ancestors` bypass).
 - Negative control: replay the identical payload with the policy's nonces/hashes removed (or against a CSP-enforced dummy page) — it must NOT execute; this proves the bypass depends on the claimed CSP weakness, not on a missing CSP or unrelated sink.
 - 60s artifact check: within 60s of the run, inspect `ls -t ~/Downloads ~/payload_artifacts 2>/dev/null; ls -t /tmp | head -20` and the browser console log for stale artifacts from earlier sessions — anything suspicious or older-session output in frame means rerun clean before labeling.

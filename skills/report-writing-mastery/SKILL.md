@@ -55,7 +55,7 @@ Advanced layer above `bug-bounty-reporting` (which covers report format and basi
 - Re-appealing without new evidence — gets reputation-flagged after one appeal.
 - Omitting environment notes: undisclosed account tier invalidates severity when triager replays with a free account.
 
-## Verification
+## Verification (MANDATORY)
 
 - **Fresh reproduce:** re-run the report's numbered steps verbatim on a clean session/account; every step must succeed as written. If a step fails, the report is stale — fix or re-test before submitting.
 - **Negative control:** run the same steps with the vuln condition removed (patched value, wrong header, disabled flag) — must NOT reproduce. If it reproduces without the condition, the "impact" is baseline behavior and the report is wrong.

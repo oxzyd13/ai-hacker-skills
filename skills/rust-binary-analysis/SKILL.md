@@ -40,7 +40,7 @@ related_skills: [malware-analysis, ctf-playbook, firmware-iot]
 - `memcpy`/`bcmp` appear inlined everywhere in optimized Rust; do not treat their callers as crypto without confirming constants.
 - Monomorphized duplicates can make identical logic look like different algorithms.
 
-## Verification
+## Verification (MANDATORY)
 
 - **Fresh reproduce:** re-run the full analysis pipeline on the target from scratch in a clean workspace; demangle → filter → decompile → struct guess must reproduce the same conclusions.
 - **Negative control:** apply the same pipeline to a known Rust binary (e.g. `ripgrep` release build) — demangling, panic filtering, and noise-denylist must behave as expected there; failure means tooling is broken, not the target.

@@ -2,7 +2,7 @@
  "meta": {
   "repo": "ai-hacker-skills",
   "author": "0xzyd",
-  "note": "Auto-generated from Handoff sections + related_skills. Agent can chain: follow edges whose condition matches current state."
+  "note": "Auto-generated from Handoff sections + related_skills."
  },
  "nodes": [
   {
@@ -135,15 +135,27 @@
   },
   {
    "id": "bug-bounty-recon",
-   "description": "Use when hunting a bug bounty program. Passive recon.",
-   "related": [],
+   "description": "\"Hunting a bug bounty program: passive recon, surface mapping.\"",
+   "related": [
+    "recon-passive",
+    "osint-deepdive",
+    "security-contact-discovery"
+   ],
    "handoffs": []
   },
   {
    "id": "bug-bounty-reporting",
-   "description": "Use when writing, appealing, or resubmitting bounty reports.",
-   "related": [],
-   "handoffs": []
+   "description": "\"Writing, appealing, resubmitting bounty reports; CVSS.\"",
+   "related": [
+    "report-writing-mastery",
+    "duplicate-triage",
+    "security-contact-discovery"
+   ],
+   "handoffs": [
+    "duplicate-triage",
+    "report-writing-mastery",
+    "security-contact-discovery"
+   ]
   },
   {
    "id": "burp-automation",
@@ -152,7 +164,11 @@
     "web-exploitation",
     "api-hacking"
    ],
-   "handoffs": []
+   "handoffs": [
+    "api-hacking",
+    "auth-bypass",
+    "bug-bounty-reporting"
+   ]
   },
   {
    "id": "cache-poisoning",
@@ -361,7 +377,11 @@
     "infra-pentest",
     "malware-analysis"
    ],
-   "handoffs": []
+   "handoffs": [
+    "dependency-supply-chain",
+    "password-attacks",
+    "web-exploitation"
+   ]
   },
   {
    "id": "fuzzing-methodology",
@@ -541,7 +561,11 @@
     "mobile-reversing",
     "ctf-playbook"
    ],
-   "handoffs": []
+   "handoffs": [
+    "firmware-iot",
+    "osint-deepdive",
+    "patch-diffing"
+   ]
   },
   {
    "id": "mfa-bypass-advanced",
@@ -810,6 +834,21 @@
    "handoffs": []
   },
   {
+   "id": "security-contact-discovery",
+   "description": "\"Find target security contacts: security.txt, CSIRT, abuse@ reporting\"",
+   "related": [
+    "bug-bounty-reporting",
+    "recon-passive",
+    "osint-deepdive",
+    "report-writing-mastery"
+   ],
+   "handoffs": [
+    "bug-bounty-reporting",
+    "osint-deepdive",
+    "report-writing-mastery"
+   ]
+  },
+  {
    "id": "serverless-abuse",
    "description": "Serverless abuse: Lambda, event tampering, gateway flaws",
    "related": [
@@ -980,7 +1019,11 @@
     "web-exploitation",
     "ctf-playbook"
    ],
-   "handoffs": []
+   "handoffs": [
+    "api-hacking",
+    "bug-bounty-reporting",
+    "ctf-playbook"
+   ]
   },
   {
    "id": "webauthn-passkey-attacks",
@@ -1024,7 +1067,11 @@
     "password-attacks",
     "infra-pentest"
    ],
-   "handoffs": []
+   "handoffs": [
+    "bug-bounty-reporting",
+    "network-pivot",
+    "password-attacks"
+   ]
   },
   {
    "id": "xss-deepdive",
@@ -1301,14 +1348,62 @@
    "condition": "same surface / supporting skill"
   },
   {
-   "from": "burp-automation",
-   "to": "web-exploitation",
+   "from": "bug-bounty-recon",
+   "to": "recon-passive",
    "type": "related",
    "condition": "same surface / supporting skill"
   },
   {
+   "from": "bug-bounty-recon",
+   "to": "osint-deepdive",
+   "type": "related",
+   "condition": "same surface / supporting skill"
+  },
+  {
+   "from": "bug-bounty-recon",
+   "to": "security-contact-discovery",
+   "type": "related",
+   "condition": "same surface / supporting skill"
+  },
+  {
+   "from": "bug-bounty-reporting",
+   "to": "duplicate-triage",
+   "type": "handoff",
+   "condition": "after completing bug-bounty-reporting on this surface"
+  },
+  {
+   "from": "bug-bounty-reporting",
+   "to": "report-writing-mastery",
+   "type": "handoff",
+   "condition": "after completing bug-bounty-reporting on this surface"
+  },
+  {
+   "from": "bug-bounty-reporting",
+   "to": "security-contact-discovery",
+   "type": "handoff",
+   "condition": "after completing bug-bounty-reporting on this surface"
+  },
+  {
    "from": "burp-automation",
    "to": "api-hacking",
+   "type": "handoff",
+   "condition": "after completing burp-automation on this surface"
+  },
+  {
+   "from": "burp-automation",
+   "to": "auth-bypass",
+   "type": "handoff",
+   "condition": "after completing burp-automation on this surface"
+  },
+  {
+   "from": "burp-automation",
+   "to": "bug-bounty-reporting",
+   "type": "handoff",
+   "condition": "after completing burp-automation on this surface"
+  },
+  {
+   "from": "burp-automation",
+   "to": "web-exploitation",
    "type": "related",
    "condition": "same surface / supporting skill"
   },
@@ -1686,6 +1781,24 @@
   },
   {
    "from": "firmware-iot",
+   "to": "dependency-supply-chain",
+   "type": "handoff",
+   "condition": "after completing firmware-iot on this surface"
+  },
+  {
+   "from": "firmware-iot",
+   "to": "password-attacks",
+   "type": "handoff",
+   "condition": "after completing firmware-iot on this surface"
+  },
+  {
+   "from": "firmware-iot",
+   "to": "web-exploitation",
+   "type": "handoff",
+   "condition": "after completing firmware-iot on this surface"
+  },
+  {
+   "from": "firmware-iot",
    "to": "mobile-reversing",
    "type": "related",
    "condition": "same surface / supporting skill"
@@ -2013,6 +2126,24 @@
    "to": "bug-bounty-reporting",
    "type": "related",
    "condition": "same surface / supporting skill"
+  },
+  {
+   "from": "malware-analysis",
+   "to": "firmware-iot",
+   "type": "handoff",
+   "condition": "after completing malware-analysis on this surface"
+  },
+  {
+   "from": "malware-analysis",
+   "to": "osint-deepdive",
+   "type": "handoff",
+   "condition": "after completing malware-analysis on this surface"
+  },
+  {
+   "from": "malware-analysis",
+   "to": "patch-diffing",
+   "type": "handoff",
+   "condition": "after completing malware-analysis on this surface"
   },
   {
    "from": "malware-analysis",
@@ -2507,6 +2638,30 @@
    "condition": "same surface / supporting skill"
   },
   {
+   "from": "security-contact-discovery",
+   "to": "bug-bounty-reporting",
+   "type": "handoff",
+   "condition": "after completing security-contact-discovery on this surface"
+  },
+  {
+   "from": "security-contact-discovery",
+   "to": "osint-deepdive",
+   "type": "handoff",
+   "condition": "after completing security-contact-discovery on this surface"
+  },
+  {
+   "from": "security-contact-discovery",
+   "to": "report-writing-mastery",
+   "type": "handoff",
+   "condition": "after completing security-contact-discovery on this surface"
+  },
+  {
+   "from": "security-contact-discovery",
+   "to": "recon-passive",
+   "type": "related",
+   "condition": "same surface / supporting skill"
+  },
+  {
    "from": "serverless-abuse",
    "to": "ssrf-cloud-deepdive",
    "type": "related",
@@ -2808,13 +2963,25 @@
   },
   {
    "from": "web3-smart-contract",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
+   "to": "api-hacking",
+   "type": "handoff",
+   "condition": "after completing web3-smart-contract on this surface"
+  },
+  {
+   "from": "web3-smart-contract",
+   "to": "bug-bounty-reporting",
+   "type": "handoff",
+   "condition": "after completing web3-smart-contract on this surface"
   },
   {
    "from": "web3-smart-contract",
    "to": "ctf-playbook",
+   "type": "handoff",
+   "condition": "after completing web3-smart-contract on this surface"
+  },
+  {
+   "from": "web3-smart-contract",
+   "to": "web-exploitation",
    "type": "related",
    "condition": "same surface / supporting skill"
   },
@@ -2886,9 +3053,21 @@
   },
   {
    "from": "wireless-attacks",
+   "to": "bug-bounty-reporting",
+   "type": "handoff",
+   "condition": "after completing wireless-attacks on this surface"
+  },
+  {
+   "from": "wireless-attacks",
+   "to": "network-pivot",
+   "type": "handoff",
+   "condition": "after completing wireless-attacks on this surface"
+  },
+  {
+   "from": "wireless-attacks",
    "to": "password-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
+   "type": "handoff",
+   "condition": "after completing wireless-attacks on this surface"
   },
   {
    "from": "wireless-attacks",

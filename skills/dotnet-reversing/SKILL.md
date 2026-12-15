@@ -45,7 +45,7 @@ related_skills: [malware-analysis, deserialization, ctf-playbook]
 - License checks often hash machine IDs; patching the comparison beats faking inputs.
 - ClickOnce/shadow-cached binaries load from a different path than the install dir — patch the copy that actually runs.
 
-## Verification
+## Verification (MANDATORY)
 - **Fresh reproduce:** from clean state (extracted/deobfuscated output deleted), re-run extraction → deobfuscation → decompile and confirm the claimed finding (gadget chain, decrypted string, license bypass) appears again.
 - **Negative control:** apply the same procedure to a known-unprotected assembly or a build without the claimed weakness; confirm the tooling reports no such finding (guard against tool false positives).
 - **60s artifact check:** within 60s of the claim, verify on-disk artifacts: decompiled file contains the gadget/decrypted string, patched DLL has the modified IL, dumped module loads.

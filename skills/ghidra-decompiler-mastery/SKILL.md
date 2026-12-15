@@ -40,7 +40,7 @@ related_skills: [malware-analysis, firmware-iot, ctf-playbook]
 - **FID/FLIRT signatures are compiler+version specific.** Wrong signature DB gives confidently wrong names; verify a handful of matched functions before trusting the batch.
 - **Version tracker matches on stripped non-PIE builds only** if base addresses align; rebase one program first or matches will look empty.
 
-## Verification
+## Verification (MANDATORY)
 1. **Fresh reproduce:** rerun the exact pipeline (analysis command + post-scripts) in a new scratch project from the raw binary; compare exported decompiled C / renamed symbol count to the original run's numbers.
 2. **Negative control:** run the same script against a binary known NOT to contain the target pattern (e.g. wrong arch or unrelated sample); it must report zero matches, not crash and not fabricate results.
 3. **60s artifact check:** within one minute, confirm the produced artifacts exist, are non-empty, and open cleanly: decompiled `.c` parses as C (quick `gcc -fsyntax-only` or eyeball the top), FID/FIDB file present if used, project file opens headlessly with `-process ... -noanalysis`.

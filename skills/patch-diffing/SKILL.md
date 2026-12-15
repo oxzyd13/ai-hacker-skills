@@ -83,7 +83,7 @@ Exploitability window is Patch Tuesday -> deployment. "Exploited in the wild" ta
 - **Version mismatch**: wrong base version produces garbage matches — confirm file version metadata first.
 - **Open-source shortcut missed**: for Chromium/WebKit/FFmpeg/kernel, the git commit diff is faster and more precise than binary diffing.
 
-## Verification
+## Verification (MANDATORY)
 
 MANDATORY before claiming a 1-day finding:
 

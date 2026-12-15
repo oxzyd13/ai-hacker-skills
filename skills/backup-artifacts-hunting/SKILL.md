@@ -79,7 +79,7 @@ cd recovered-repo && git checkout -- .
 - `.env` values may be base64 or JSON blobs; don't treat unparseable strings as garbage.
 - Case matters on object storage: `dump.sql` and `Dump.sql` are different objects.
 
-## Verification
+## Verification (MANDATORY)
 1. Fresh reproduce: rerun the exact discovery command from a clean terminal and confirm each hit still resolves.
 2. Negative control: request a path that must not exist (`/zzz-not-a-real-backup.bak`) and confirm 404 — proves the 200s aren't a catch-all or SPA fallback.
 3. 60s artifact check: within 60 seconds of the last request, re-run the top-10 hit list and confirm responses unchanged (no soft 404 flapping).

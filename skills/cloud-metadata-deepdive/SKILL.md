@@ -52,7 +52,7 @@ Per-provider metadata exploitation manual, one level below ssrf-cloud-deepdive (
 - GCP `0.0.0.0` works in Docker, not bare VMs.
 - Valid token + 403 = scope gap, not invalid — check tokeninfo/get-caller-identity first.
 
-## Verification (mandatory)
+## Verification (MANDATORY)
 - **Fresh reproduce:** rerun the whole chain (metadata → bypass → token → validated call) scripted, nothing reused.
 - **Negative control:** same requests from non-cloud host must fail; quote it.
 - **60s artifact check:** within 60s, log must contain provider raw pairs, bypass evidence, validation output, negative control, rotation list.

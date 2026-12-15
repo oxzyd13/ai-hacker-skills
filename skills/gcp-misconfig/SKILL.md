@@ -96,7 +96,7 @@ gcloud container clusters describe CLUSTER --region=REGION --format=json \
 - Cloud Run env vars appear only in `describe` output with the right IAM (run.services.get) — a 403 here is itself a mapping signal, not a dead end.
 - Quota: metadata token endpoint rate-limits; cache tokens per identity instead of re-fetching per curl.
 
-## Verification
+## Verification (MANDATORY)
 - **Fresh reproduce:** rerun the full chain from a clean shell in sequence order (identity → impersonation → data access) and capture raw output of each command; each finding must show the exact request and response.
 - **Negative control:** repeat the finding with a stripped-down credential (e.g. no-identity token or removing the critical role in a cloned policy) and confirm the call fails with the expected 403 — proves the access came from the misconfig, not ambient auth.
 - **60s artifact check:** within 60s of the final run, confirm artifacts on disk: token/chain notes, dumped bucket listing, and the exact finding evidence files exist and are non-empty; delete every rejected-lead artifact so only confirmed findings remain.

@@ -14,7 +14,7 @@ metadata:
 # Wireless Attacks Skill
 
 ## When to Use
-- Testing WiFi networks you own or lab/CTF wireless challenges (HTB WiFi, offline handshakes). Requires a monitor-mode-capable adapter (chipsets: Atheros AR9271, Ralink RT3070).
+- WiFi assessments and lab/CTF wireless challenges (HTB WiFi, offline handshakes). Requires a monitor-mode-capable adapter (chipsets: Atheros AR9271, Ralink RT3070).
 
 ## Procedure
 1. **Setup**: `airmon-ng check kill` (stop network manager conflicts) → `airmon-ng start <iface>` → confirm monitor mode via `iw dev`. If monitor mode fails, the adapter/driver is the blocker — don't fake it. *Done = `<iface>mon` exists.*
@@ -35,3 +35,10 @@ metadata:
 - Channel hopping grabs nothing: always lock `-c <channel>` after recon.
 - Some drivers dump packets with wrong checksums (ppi vs radiotap headers) — use `--output-format pcap` and check `tcpdump -r file` reads them.
 - 5GHz APs need `-C` or per-channel sweeps; a 2.4GHz-only scan won't see them.
+
+## Handoff
+- Cracked hashes → `skills/password-attacks`.
+- Internal network behind AP → `skills/network-pivot`.
+- Report → `skills/bug-bounty-reporting`.
+
+> Evidence discipline: quote the handshake capture path, the EAPOL frame count (4-msg complete), and the crack command line. A "cracked" claim without the recovered PSK working against a fresh association is REJECTED.

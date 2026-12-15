@@ -41,3 +41,8 @@ metadata:
 - Mock tokens in tests mask real-world reverts (fee-on-transfer tokens, rebasing tokens) — fork-test before reporting.
 - In CTF platforms, the instance contract has a `isSolved()`/selector to check win conditions — call it after the exploit test rather than guessing success.
 - Slither output is ~90% noise: triage by reading, don't bulk-paste detector results into notes.
+
+## Handoff
+- Exploit PoC via Foundry → `skills/ctf-playbook` for test harness patterns.
+- Off-chain API issues → `skills/api-hacking`.
+- Report → `skills/bug-bounty-reporting`.

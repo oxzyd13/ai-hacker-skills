@@ -55,7 +55,7 @@ related_skills: [infra-pentest, kerberos-attacks, password-attacks]
 - DC machine certs from ESC8 must request the right CA template (e.g. `DomainController`-compatible); a user-template cert won't PKINIT as the DC.
 - Relaying requires SMB signing not enforced on the target; verify before burning time on a dead relay.
 
-## Verification
+## Verification (MANDATORY)
 - Fresh reproduce: on a clean session, re-run the enumeration command and confirm the vulnerable template/CA setting is still present, then re-request the certificate end-to-end.
 - Negative control: run the same enrollment as a principal NOT in enrollment rights — it must fail with access denied. If it succeeds, the rights parsing was wrong.
 - Within 60s of claim, artifact check: the `.pfx` exists on disk, `certipy auth -pfx ...` prints an NT hash, and `secretsdump` output includes `administrator:500:aad3b...:<nt>`.

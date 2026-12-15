@@ -63,7 +63,7 @@ related_skills: [dependency-supply-chain, cicd-pipeline-sec, cloud-sec]
 - Large state JSON: always extract keys via `jq` paths, don't dump full output.
 - Shared CI caches can leak state for every workspace, not just the triggering repo.
 
-## Verification
+## Verification (MANDATORY)
 
 1. **Fresh reproduce:** from a clean session, re-run the discovery command and re-download the state file; confirm it parses and yields the reported secret paths.
 2. **Negative control:** pick a properly configured backend (locked, private, least-privilege IAM) and confirm the same probing technique fails there — proves the finding is misconfiguration, not the technique.

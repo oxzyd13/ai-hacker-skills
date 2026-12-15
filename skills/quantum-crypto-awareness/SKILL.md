@@ -85,7 +85,7 @@ exposure. Observation only — flags weaknesses, no exploitation or decryption.
 - Don't conflate PQ key exchange ( Confidentiality/HNDL fix) with PQ
   signatures (authentication; separate migration track, no harvest risk).
 
-## Verification
+## Verification (MANDATORY)
 
 1. **Fresh reproduce:** On a clean shell, rerun steps 1-2 against one
    endpoint; confirm the negotiated group and cipher output match your
