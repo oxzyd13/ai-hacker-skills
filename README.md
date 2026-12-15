@@ -1,4 +1,4 @@
-# AI Hacker Skills
+# AI Hacker Skills — 101 Security Skills for AI Agents
  
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
 ![Skills](https://img.shields.io/badge/skills-100-orange)
