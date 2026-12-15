@@ -1,7 +1,7 @@
 # AI Hacker Skills
  
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
-![Skills](https://img.shields.io/badge/skills-54-orange)
+![Skills](https://img.shields.io/badge/skills-64-orange)
 ![Format](https://img.shields.io/badge/format-Markdown-lightgrey)
  
 **Compatible with:**
@@ -13,7 +13,7 @@
  
 AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false positive? Ini kumpulan `SKILL.md` buat security testing end-to-end — recon → exploit → lapor — yang maksa agent lu verifikasi dulu sebelum klaim temuan. Plain markdown, prosedur bernomor, tinggal copy-paste ke agent apa pun.
  
-## Daftar Skill (54)
+## Daftar Skill (64)
  
 | Skill | Isi |
 |---|---|
@@ -71,6 +71,16 @@ AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false posi
 | `skills/sso-token-confusion` | Cross-IdP replay, audience confusion, IdP-initiated SAML, RFC 8693 exchange abuse |
 | `skills/oauth-pre-account-takeover` | Email-merge race, pre-occupy slot, verify ordering, login CSRF chain |
 | `skills/webauthn-passkey-attacks` | RP ID binding, origin/attestation bypass, UV flag, signCount clone, downgrade |
+| `skills/linux-privesc-deepdive` | SUID/GTFOBins, sudo misconfig, cron wildcard, capabilities, kernel CVE |
+| `skills/windows-privesc-deepdive` | Service misconfig, UAC bypass, Potato family, DLL hijack, LAPS |
+| `skills/kerberos-attacks` | Golden/silver ticket, RBCD/S4U delegation, pass-the-ticket |
+| `skills/adcs-attacks` | ESC1-8, certipy, shadow credentials, relay ke certsrv, DCSync via cert |
+| `skills/database-exploitation` | Default creds per engine, UDF/xp_cmdshell/COPY RCE, Redis write, lateral creds |
+| `skills/backup-artifacts-hunting` | .git/.env/.svn/.swp/.bak, git-dumper, dump parsing, cloud storage dumps |
+| `skills/ssh-misconfig` | ssh-audit, AuthorizedKeysFile abuse, agent hijack, command= escape, key hunting |
+| `skills/vpn-pivot-advanced` | OpenVPN/WireGuard misconfig, split-tunnel route/DNS leak, cert extraction |
+| `skills/proxychains-socks-mastery` | Multi-hop socks, reverse chisel, DNS through tunnel, tool compatibility |
+| `skills/network-sniffing-lab` | Capture placement, BPF, ARP spoof, cred extraction, mitmproxy TLS |
 ## Pipeline: recon → exploit nyambung
  
 Skill-skill ini dirancang nyambung, bukan dipake lepas-lepasan. Contoh alur nyata:

@@ -1,7 +1,7 @@
 # ROADMAP — 100 Skills (Master Plan)
 
 > Target: 100 skill di repo `oxzyd13/ai-hacker-skills`
-> Status per HEAD — **54/100 terpasang** ✅ — sisa **46**
+> Status per HEAD — **64/100 terpasang** ✅ — sisa **36**
 > Format standar setiap skill: `When to Use` + `Procedure` (4–6 langkah, tiap langkah ada *Check:*) + `Pitfalls` + `Verification (MANDATORY)` + `Handoff`. Minimum ~4KB — skill tipis = gak kepakai agent.
 
 ---
@@ -92,16 +92,16 @@
 
 ### Infra & Privesc (12) → 70
 - [x] **active-directory-lab** — Kerberoasting, AS-REP roast, BloodHound, relay. *Paling laris di sisi lab.*
-- [ ] **linux-privesc-deepdive** — SUID, sudo misconfig, cron, capabilities, LD_PRELOAD.
-- [ ] **windows-privesc-deepdive** — Service misconfig, UAC bypass, AlwaysInstallElevated, token impersonation.
-- [ ] **kerberos-attacks** — Golden/silver ticket, delegation abuse, AS-REP details.
-- [ ] **adcs-attacks** — Certificate Authority: ESC1–ESC8.
-- [ ] **database-exploitation** — Default creds, UDF RCE, lateral DB → host.
-- [ ] **backup-artifacts-hunting** — .git exposure, .env, backup dumps, wordlist strategy.
-- [ ] **ssh-misconfig** — Weak algos, authorized_keys abuse, agent forwarding, tunnel tricks.
-- [ ] **vpn-pivot-advanced** — OpenVPN/WireGuard abuse, split-tunnel attacks, lanjutan `network-pivot`.
-- [ ] **proxychains-socks-mastery** — Multi-hop chains, dynamic/static/reverse socks, DNS through tunnels.
-- [ ] **network-sniffing-lab** — tcpdump/wireshark, ARP spoof, traffic analysis (lab-safe).
+- [x] **linux-privesc-deepdive** — SUID, sudo misconfig, cron, capabilities, LD_PRELOAD.
+- [x] **windows-privesc-deepdive** — Service misconfig, UAC bypass, AlwaysInstallElevated, token impersonation.
+- [x] **kerberos-attacks** — Golden/silver ticket, delegation abuse, AS-REP details.
+- [x] **adcs-attacks** — Certificate Authority: ESC1–ESC8.
+- [x] **database-exploitation** — Default creds, UDF RCE, lateral DB → host.
+- [x] **backup-artifacts-hunting** — .git exposure, .env, backup dumps, wordlist strategy.
+- [x] **ssh-misconfig** — Weak algos, authorized_keys abuse, agent forwarding, tunnel tricks.
+- [x] **vpn-pivot-advanced** — OpenVPN/WireGuard abuse, split-tunnel attacks, lanjutan `network-pivot`.
+- [x] **proxychains-socks-mastery** — Multi-hop chains, dynamic/static/reverse socks, DNS through tunnels.
+- [x] **network-sniffing-lab** — tcpdump/wireshark, ARP spoof, traffic analysis (lab-safe).
 - [ ] **firewall-evation-basics** — Nmap evasion, fragmentation, decoys, timing.
 
 ### Cloud (8) → 78
