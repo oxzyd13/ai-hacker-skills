@@ -13,7 +13,7 @@
  
 AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false positive? Ini kumpulan `SKILL.md` buat security testing end-to-end — recon → exploit → lapor — yang maksa agent lu verifikasi dulu sebelum klaim temuan. Plain markdown, prosedur bernomor, tinggal copy-paste ke agent apa pun.
  
-## Daftar Skill (100)
+## Daftar Skill (101)
  
 | Skill | Isi |
 |---|---|
@@ -110,6 +110,7 @@ AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false posi
 | `skills/quantum-crypto-awareness` | PQC migration audit, hybrid KEX probe, HNDL framing |
 | `skills/crypto-attacks` | Padding oracle, length extension, ECB/CBC bit-flip, weak PRNG |
 | `skills/threat-modeling` | STRIDE/LINDDUN, DFD, attack tree, gap analysis, prioritization |
+| `skills/security-contact-discovery` | security.txt (RFC 9116), CSIRT/PSIRT mapping, abuse@ WHOIS, route card, disclosure routing |
 | `skills/crlf-injection` | Header injection, response splitting, log poisoning, Set-Cookie fixation |
 | `skills/csp-bypass-advanced` | Nonce hijack, strict-dynamic loaders, trusted-types gaps, directive matrix |
 | `skills/idor-methodology` | ID inventory, UUID/hashid decode, two-account diffing, tenant chain |

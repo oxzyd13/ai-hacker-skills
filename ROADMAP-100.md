@@ -1,7 +1,7 @@
 # ROADMAP — 100 Skills (Master Plan)
 
 > Target: 100 skill di repo `oxzyd13/ai-hacker-skills`
-> Status per HEAD — **100/100 skill terpasang** ✅ COMPLETE — fitur non-skill masih todo
+> Status per HEAD — **101 skill terpasang** ✅ + AGENT_CONDUCT.md (conduct rules) + graph.json + scripts
 > Format standar setiap skill: `When to Use` + `Procedure` (4–6 langkah, tiap langkah ada *Check:*) + `Pitfalls` + `Verification (MANDATORY)` + `Handoff`. Minimum ~4KB — skill tipis = gak kepakai agent.
 
 ---
