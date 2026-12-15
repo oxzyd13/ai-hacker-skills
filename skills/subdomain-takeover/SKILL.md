@@ -66,3 +66,14 @@ A subdomain takeover happens when a DNS record (usually CNAME) points to a decom
 - Findings feed `cloud-sec` for the specific provider's claim mechanics.
 - Recon phase output pairs with `osint-deepdive` / `bug-bounty-recon` for hostname inventory.
 - Confirmed takeover → `bug-bounty-reporting` for severity framing (cookie scope, OAuth callback, CSP origins as impact).
+
+## Scripts
+### scripts/dangling_check.py
+Bulk dangling-CNAME / takeover-candidate checker (python3, stdlib only).
+
+- Usage: `python3 dangling_check.py sub1.com sub2.com ...` or `cat subs.txt | python3 dangling_check.py`.
+- Resolves each host via `socket.gethostbyname_ex` (CNAME chain walk, max 10 hops), then issues HTTP GET (urllib, https then http fallback, 10s timeout) against the host and its final CNAME target.
+- Fingerprint table (body match): S3 `NoSuchBucket`, Heroku `No such app`, Azure `404 Web Site not found`, CloudFront `ERROR: The request could not be satisfied`, GitHub Pages `There isn't a GitHub Pages site here`, Shopify `Sorry, this shop is currently unavailable`, Fastly `Fastly error: unknown domain`, Zendesk `Help Center Closed` / `this help center no longer exists`.
+- S3 header-aware: `Server: AmazonS3` + `NoSuchBucket` in body → match; `Server: AmazonS3` + `AccessDenied` → NO-DANGLING (bucket may exist as private; not a body signature).
+- Output per host: `[TAKEOVER-CANDIDATE]` (with provider name, status code, matching signature text), `[NO-DANGLING]` (no fingerprint match), or `[DANGLING-NXDOMAIN]` (DNS/HTTP resolution failure — graceful, no crash).
+- Verified: negative control `github.com` → NO-DANGLING (HTTP 200, no fingerprint match); `nonexistent.example.invalid` → DANGLING-NXDOMAIN; nonexistent S3 bucket endpoint → NO-DANGLING (AWS now returns AccessDenied, not NoSuchBucket, for anonymous GETs).

@@ -55,3 +55,8 @@ Adaptive cross-site-scripting playbook beyond the reflected/stored basics: sink 
 - XSS needs a victim-side interaction → `skills/bug-bounty-reporting` (self-contained PoC doc).
 - Token/creds exfiltrated via XSS → `skills/password-attacks` or `skills/api-hacking` for replay.
 - Admin panel XSS → pivot with `skills/infra-pentest` if it reaches internal users.
+
+## Scripts
+- `scripts/dom_sink_grep.py` — grep a JS bundle (local path or URL) for DOM sinks (`innerHTML`, `outerHTML`, `document.write`, `eval`, `insertAdjacentHTML`, `setAttribute`, jQuery `.html`/`.append`) and sources (`location.hash/search/href`, `postMessage`, `referrer`, `name`, `URLSearchParams`); prints per-match line numbers + snippets and a source→sink candidate table for step 2's sink tracing.
+  - `python3 scripts/dom_sink_grep.py https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.js --out report.md`
+  - Use `--ctx N` to widen the snippet window. Candidate pairs are heuristic (not dataflow) — manually verify the chain in-browser per step 2.

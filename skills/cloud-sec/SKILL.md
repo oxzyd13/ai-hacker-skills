@@ -50,3 +50,22 @@ metadata:
 ## Handoff
 - Metadata SSRF succeeded → treat as `web-exploitation` SSRF finding chain, report via `bug-bounty-reporting`.
 - Cloud keys found → single liveness test, then document (see Verification) and report.
+
+## Scripts
+
+### `scripts/bucket_probe.py`
+Anonymous misconfiguration probe for S3 / GCS / Azure blob candidates.
+
+```
+python3 bucket_probe.py [-v] <name-or-list> [...]        # probe names against all 3 providers
+python3 bucket_probe.py --names=candidates.txt           # one name per line
+```
+
+- Endpoints: `https://<name>.s3.amazonaws.com/`, `https://<name>.storage.googleapis.com/`, `https://<name>.blob.core.windows.net/?restype=container&comp=list` (urllib, 10s timeout).
+- Classification per provider: `PUBLIC_LIST` (ListBucketResult / 200 listing — strongest signal, reports parsed `<Key>` count + IsTruncated), `ACCESS_DENIED` (403/AccessDenied — bucket exists), `NO_SUCH_BUCKET` (404/NoSuchBucket — dead name), `ERROR` (network/TLS/other).
+- `-v` prints the first 200 bytes of each raw response for evidence quoting.
+- Exit 0 if at least one probe classified, 1 otherwise (scriptable).
+- REAL TESTED (2026-12-16): `gcp-public-data-sentinel-2` → GCS 200 PUBLIC_LIST (524 keys, truncated=True); `adafruit` → S3 403 ACCESS_DENIED; `gsu-gcs-probe-does-not-exist-xyz123` → S3+GCS 404 NO_SUCH_BUCKET (negative control).
+- Note: an `Error` on one provider is normal (name not valid on that host) — judge per provider. Follow up PUBLIC_LIST/ACCESS_DENIED hits with per-object reads and `?restype=container&comp=list` for Azure.
+- Exit codes: 0/1. Skips unreachable providers (e.g. Azure wildcard DNS NXDOMAIN) as ERROR without crashing.
+

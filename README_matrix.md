@@ -1,0 +1,13 @@
+
+## Skill Matrix (Phase × Skill)
+
+| Phase | Skill | |
+|---|---|---|
+| **recon** | `backup-artifacts-hunting`, `bug-bounty-recon`, `osint-deepdive`, `quantum-crypto-awareness`, `recon-passive`, `subdomain-takeover`, `swagger-openapi-automation` |
+| **web-api** | `xxe-deepdive`,  `account-recovery-abuse`, `api-hacking`, `auth-bypass`, `cache-poisoning`, `cors-misconfig`, `crlf-injection`, `csp-bypass-advanced`, `deserialization`, `file-upload-deepdive`, `graphql-deepdive`, `host-header-attacks`, `http-request-smuggling`, `idor-methodology`, `jwt-deepdive`, `mfa-bypass-advanced`, `oauth-device-flow-abuse`, `oauth-pre-account-takeover`, `password-reset-poisoning`, `pdf-export-attacks`, `prototype-pollution`, `race-condition`, `rate-limit-bypass`, `rce-anything`, `saml-oidc-deepdive`, `session-management-deepdive`, `sqli-deepdive`, `sso-token-confusion`, `ssrf-cloud-deepdive`, `waf-evasion-methodology`, `web-cache-deception`, `web-exploitation`, `webauthn-passkey-attacks`, `websocket-realtime`, `xss-deepdive` |
+| **infra** | `active-directory-lab`, `adcs-attacks`, `container-escape`, `database-exploitation`, `firewall-evation-basics`, `infra-pentest`, `kerberos-attacks`, `kubernetes-rbac-abuse`, `linux-privesc-deepdive`, `network-pivot`, `network-sniffing-lab`, `proxychains-socks-mastery`, `ssh-misconfig`, `vpn-pivot-advanced`, `windows-privesc-deepdive` |
+| **cloud** | `aws-privilege-escalation`, `azure-privilege-escalation`, `cloud-metadata-deepdive`, `cloud-sec`, `cloud-storage-exploitation`, `gcp-misconfig`, `serverless-abuse`, `terraform-state-abuse` |
+| **mobile-binary** | `android-keystore-abuse`, `browser-extension-hacking`, `dotnet-reversing`, `electron-app-hacking`, `firmware-iot`, `fuzzing-methodology`, `ghidra-decompiler-mastery`, `go-binary-analysis`, `heap-exploitation-basics`, `ios-advanced-reversing`, `malware-analysis`, `mobile-app-api`, `mobile-reversing`, `patch-diffing`, `react-native-flutter-deepdive`, `rop-techniques`, `rust-binary-analysis` |
+| **workflow** | `adversarial-ml-basics`, `agent-tool-abuse`, `bug-bounty-reporting`, `burp-automation`, `cicd-pipeline-sec`, `crypto-attacks`, `ctf-playbook`, `dependency-supply-chain`, `duplicate-triage`, `jailbreak-methodology`, `llm-app-pentest`, `password-attacks`, `rag-pipeline-attacks`, `report-writing-mastery`, `threat-modeling`, `voice-cloning-deepfake-attacks`, `web3-smart-contract`, `wireless-attacks` |
+
+Total: 100 skills. Chain order per skill lihat `graph.json` (316 edges dari Handoff sections).

@@ -34,3 +34,6 @@ description: Use when hunting a bug bounty program. Passive recon.
 ## Handoff
 - Scope confirmed + candidates gathered → `web-exploitation` (start with IDOR) and `api-hacking` for the API surface.
 - Confirmed findings → `bug-bounty-reporting` for the write-up and severity negotiation.
+
+## Scripts
+- `scripts/surface_map.py` — probe a subdomain list (one per line): DNS resolve, https/http on common web ports, TCP check on ssh/ftp/mail/DB ports, tech hints from Server/X-Powered-By headers and body signatures. Writes findings CSV (host,kind,detail,status,tech). Usage: `python3 scripts/surface_map.py subs.txt -o findings.csv` (stdlib only, threaded; `-w` for worker count). Tested live against github.com and example.com.

@@ -193,3 +193,6 @@ Semua SKILL.md plain markdown — pola pemasangannya sama di framework mana pun:
  
 [CC BY-NC-SA 4.0](LICENSE.md) — bebas dipake, dimodif, dan di-share (dengan kredit), **tapi dilarang dijual atau dipakai komersial**. Lihat [LICENSE.md](LICENSE.md) buat detail lengkap.
  
+
+
+Lihat `README_matrix.md` untuk skill matrix per attack phase, dan `graph.json` untuk skill chaining graph.

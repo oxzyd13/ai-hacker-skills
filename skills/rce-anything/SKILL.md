@@ -56,3 +56,6 @@ Adaptive remote-code-execution playbook. Goal: from whatever recon already found
 - Creds/tokens found on the box or in leaked source → `skills/password-attacks`.
 - Need to keep working through a proxy on the internal net → `skills/network-pivot`.
 - Report the chain → `skills/bug-bounty-reporting` (verified notes file is the contract).
+
+## Scripts
+- `scripts/ssti_fingerprint.py` - fingerprint the template engine from a probe response body. Matches computed outputs for Jinja2/Twig (distinguishing probe `{{7*'7'}}`: 7777 = Jinja2, 49 = Twig), JSP EL, ERB, Velocity, Freemarker, Mako, Smarty, Pebble; prints the engine verdict plus per-engine RCE payload hints. Usage: `python3 ssti_fingerprint.py --body '<response>' [--probe "{{7*'7'}}"]` (or pipe body via stdin). Exit 1 = no engine matched (negative control - static echo is not execution; confirm with `{{8*7}}` -> 56). Tested: Jinja2 (7777), Twig (49-only), ERB matched; unmatched body exits 1.

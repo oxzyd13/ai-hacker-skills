@@ -45,3 +45,10 @@ metadata:
 - JWT/token abuse findings → `web-exploitation` for the frontend equivalents.
 - Confirmed vulns → `bug-bounty-reporting`.
 - Complex multi-step testing → `burp-automation`.
+
+## Scripts
+- `scripts/jwt_analyzer.py` — stdlib-only JWT triage: `python3 scripts/jwt_analyzer.py <token>`.
+  - Decodes base64url header/payload, prints alg and claims.
+  - Risk detection: alg=none / stripped signature, HS (symmetric) vs RS/ES/PS (key-confusion downgrade), missing exp/aud/iss/jti, privileged sub values, attacker-controlled `jku`/`jwk`/`x5u` header keys, weak/path-like/SQLi-suspicious `kid`.
+  - For HS256 tokens, signs with a builtin weak-secret wordlist via hmac and reports a crack verdict (e.g. `WEAK SECRET FOUND: 'secret'`).
+  - Exit verdict line: `RISKY` when CRITICAL/HIGH findings exist, else `looks OK (review manually)`. Exit code 2 on bad usage, 1 on decode error.
