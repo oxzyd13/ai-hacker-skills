@@ -37,7 +37,7 @@ related_skills: [auth-bypass, session-management-deepdive, bug-bounty-reporting]
 - Some frameworks validate `credential.rawId` presence but not that it belongs to the authenticated user (IDOR across credentials — test another account's credential ID).
 - Don't lock users out: never delete the target's real passkey or credential during testing; use your own test account.
 
-## Verification
+## Verification (MANDATORY)
 1. **Fresh reproduce:** In a clean environment (new browser profile/incognito, fresh test account), rerun the winning assertion/symbol script end-to-end. Capture raw output — decoded authenticatorData flags/rpIdHash/signCount, the HTTP request/response pair, and server response code proving acceptance (e.g. 200 + session cookie).
 2. **Negative control:** Re-run with the tampered field reverted (correct rpIdHash, incremented signCount, UV=1, matching origin) and confirm the request is also accepted — then flip ONE field at a time to isolate which exact check is missing. A control that also fails means your harness is broken, not the server.
 3. **60s artifact check:** Screenshot/log the full evidence chain within 60s: original assertion (JSON), tampered assertion, both server responses, session state showing authenticated access to a protected resource. Store decoded authenticatorData as text, not a screenshot alone.

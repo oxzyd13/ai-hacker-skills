@@ -61,7 +61,7 @@ Tamper only the tenant routing param (`tenant=acme` → `tenant=acme2`) keeping 
 - Don't conflate audience vs scope confusion — `aud` picks the app, `scope` the rights within it.
 - Multi-tenant apps often resolve tenant from subdomain: test `acme2.target.com` with acme's session before parameter tampering.
 
-## Verification
+## Verification (MANDATORY)
 
 1. **Fresh reproduce:** redo the winning test in a clean profile with newly minted tokens/assertions — cached sessions and SAML replay windows mask real behavior.
 2. **Negative control:** identical request with a token from an unrelated email or wrong tenant must be rejected. If both succeed you found "auth not checked", not confusion — retest.

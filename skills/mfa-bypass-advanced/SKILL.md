@@ -66,7 +66,7 @@ If a "trust this browser for 30 days" checkbox exists, the device cookie is issu
 - Some MFA state lives in the IdP (SSO/OIDC), not the app — tampering app-side tokens does nothing; test the `amr`/`acr` claims and the callback validation instead.
 - Don't conflate "MFA bypassed" with "MFA reset" — a recovery-flow reset requires attacker-controlled email; scope the finding accordingly.
 
-## Verification
+## Verification (MANDATORY)
 
 1. **Fresh reproduce:** reset the target account (unenroll/re-enroll MFA or use a clean account) and rerun the winning technique end-to-end from a new session. One clean pass, not a replay of cached state.
 2. **Negative control:** rerun the identical request *without* the tamper/abuse (no modified field, no trust cookie, single push) — it must fail with the normal MFA challenge. If the control also succeeds, the MFA isn't enforced at all and this is an auth-bypass finding, not MFA-specific.

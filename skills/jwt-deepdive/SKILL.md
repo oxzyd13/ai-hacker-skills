@@ -66,7 +66,7 @@ Goes beyond the surface-level JWT checks (alg none, RS256→HS256, basic kid/jku
 - `aud` multi-value tests fail if the verifier uses strict equality on a single string; distinguish membership vs equality by which forged audience is accepted.
 - Clock-skew claims (`iat` in the future) are often accepted by dev-mode libraries only; production usually hardens `exp`.
 
-## Verification
+## Verification (MANDATORY)
 
 1. **Fresh reproduce:** re-run the winning attack chain from a clean shell/session within 60 seconds — replay the exact forged token raw HTTP request and capture full request + response verbatim.
 2. **Negative control:** replay the *unmodified original* token (must succeed normally) and a forged token with a wrong signature (must be rejected with 401). If the wrong-signature token is also accepted, the flaw is deeper than the signing key — document that instead.
