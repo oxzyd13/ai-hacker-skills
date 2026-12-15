@@ -1,7 +1,7 @@
 # ROADMAP — 100 Skills (Master Plan)
 
 > Target: 100 skill di repo `oxzyd13/ai-hacker-skills`
-> Status per HEAD — **64/100 terpasang** ✅ — sisa **36**
+> Status per HEAD — **72/100 terpasang** ✅ — sisa **28**
 > Format standar setiap skill: `When to Use` + `Procedure` (4–6 langkah, tiap langkah ada *Check:*) + `Pitfalls` + `Verification (MANDATORY)` + `Handoff`. Minimum ~4KB — skill tipis = gak kepakai agent.
 
 ---
@@ -102,17 +102,17 @@
 - [x] **vpn-pivot-advanced** — OpenVPN/WireGuard abuse, split-tunnel attacks, lanjutan `network-pivot`.
 - [x] **proxychains-socks-mastery** — Multi-hop chains, dynamic/static/reverse socks, DNS through tunnels.
 - [x] **network-sniffing-lab** — tcpdump/wireshark, ARP spoof, traffic analysis (lab-safe).
-- [ ] **firewall-evation-basics** — Nmap evasion, fragmentation, decoys, timing.
+- [x] **firewall-evation-basics** — Nmap evasion, fragmentation, decoys, timing.
 
 ### Cloud (8) → 78
 - [x] **aws-privilege-escalation** — Policy confusion, role chaining, sts tricks.
-- [ ] **azure-privilege-escalation** — Graph API abuse, managed identity, role assignments.
-- [ ] **gcp-misconfig** — Service account impersonation, token scopes, IAM gaps.
-- [ ] **cloud-metadata-deepdive** — Metadata v2 (GCP/Azure/Alibaba), IMDSv2 bypass attempts, IAM escalate chain.
-- [ ] **kubernetes-rbac-abuse** — RBAC escalation paths, node/proxy permissions, admission bypass.
-- [ ] **terraform-state-abuse** — State file secrets, remote backend misconfig, plan injection.
-- [ ] **serverless-abuse** — Lambda, SQS, API Gateway logic flaws, event source tampering.
-- [ ] **cloud-storage-exploitation** — S3/GCS/Azure bucket enumeration, policies, takeover.
+- [x] **azure-privilege-escalation** — Graph API abuse, managed identity, role assignments.
+- [x] **gcp-misconfig** — Service account impersonation, token scopes, IAM gaps.
+- [x] **cloud-metadata-deepdive** — Metadata v2 (GCP/Azure/Alibaba), IMDSv2 bypass attempts, IAM escalate chain.
+- [x] **kubernetes-rbac-abuse** — RBAC escalation paths, node/proxy permissions, admission bypass.
+- [x] **terraform-state-abuse** — State file secrets, remote backend misconfig, plan injection.
+- [x] **serverless-abuse** — Lambda, SQS, API Gateway logic flaws, event source tampering.
+- [x] **cloud-storage-exploitation** — S3/GCS/Azure bucket enumeration, policies, takeover.
 
 ### Mobile & Desktop (5) → 83
 - [ ] **ios-advanced-reversing** — Frida iOS, ObjC runtime hook, IPA repack, keychain dump.

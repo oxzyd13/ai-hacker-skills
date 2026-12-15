@@ -1,7 +1,7 @@
 # AI Hacker Skills
  
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
-![Skills](https://img.shields.io/badge/skills-64-orange)
+![Skills](https://img.shields.io/badge/skills-72-orange)
 ![Format](https://img.shields.io/badge/format-Markdown-lightgrey)
  
 **Compatible with:**
@@ -13,7 +13,7 @@
  
 AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false positive? Ini kumpulan `SKILL.md` buat security testing end-to-end — recon → exploit → lapor — yang maksa agent lu verifikasi dulu sebelum klaim temuan. Plain markdown, prosedur bernomor, tinggal copy-paste ke agent apa pun.
  
-## Daftar Skill (64)
+## Daftar Skill (72)
  
 | Skill | Isi |
 |---|---|
@@ -81,6 +81,14 @@ AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false posi
 | `skills/vpn-pivot-advanced` | OpenVPN/WireGuard misconfig, split-tunnel route/DNS leak, cert extraction |
 | `skills/proxychains-socks-mastery` | Multi-hop socks, reverse chisel, DNS through tunnel, tool compatibility |
 | `skills/network-sniffing-lab` | Capture placement, BPF, ARP spoof, cred extraction, mitmproxy TLS |
+| `skills/firewall-evation-basics` | Nmap evasion: fragmentation, decoys, source-port, idle scan, IPv6 blind spot |
+| `skills/azure-privilege-escalation` | Graph API abuse, managed identity token, role self-elevation, ROADrecon |
+| `skills/gcp-misconfig` | SA impersonation/actAs, metadata 0.0.0.0, GCS allUsers, GKE workload identity |
+| `skills/cloud-metadata-deepdive` | IMDSv2 bypass, GCP 0.0.0.0, Azure MSI chain, multi-provider wire format |
+| `skills/kubernetes-rbac-abuse` | Escalation verb matrix, nodes/proxy, admission gaps, etcd path |
+| `skills/terraform-state-abuse` | State secrets, backend misconfig, plan injection, workspace separation |
+| `skills/serverless-abuse` | Function URL/auth gaps, event tampering, cold-start leaks, cost impact |
+| `skills/cloud-storage-exploitation` | Bucket enum + policy matrix, SAS abuse, bucket takeover, object recovery |
 ## Pipeline: recon → exploit nyambung
  
 Skill-skill ini dirancang nyambung, bukan dipake lepas-lepasan. Contoh alur nyata:
