@@ -79,7 +79,7 @@
 - [ ] **crlf-injection** — Header injection, log injection, response splitting.
 
 ### Auth & Identity (10) → 58
-- [ ] ⭐ **saml-oidc-deepdive** — XML signature wrapping, XXE di SAML, SLO abuse, RelayState injection.
+- [x] **saml-oidc-deepdive** — XML signature wrapping, XXE di SAML, SLO abuse, RelayState injection.
 - [x] **jwt-deepdive** — Kid injection, jku/x5u, rotating keys, secret cracking strategy.
 - [x] **oauth-device-flow-abuse** — Device code phishing, polling races, cross-device takeovers.
 - [x] **session-management-deepdive** — Fixation, invalidation gaps, concurrent sessions, token rotation.
