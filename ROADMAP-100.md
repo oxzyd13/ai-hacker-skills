@@ -1,7 +1,7 @@
 # ROADMAP — 100 Skills (Master Plan)
 
 > Target: 100 skill di repo `oxzyd13/ai-hacker-skills`
-> Status per HEAD — **82/100 terpasang** ✅ — sisa **18**
+> Status per HEAD — **92/100 terpasang** ✅ — sisa **8**
 > Format standar setiap skill: `When to Use` + `Procedure` (4–6 langkah, tiap langkah ada *Check:*) + `Pitfalls` + `Verification (MANDATORY)` + `Handoff`. Minimum ~4KB — skill tipis = gak kepakai agent.
 
 ---
@@ -127,20 +127,20 @@
 - [x] **rust-binary-analysis** — Panics, monomorphization noise, decompiling strategy.
 - [x] **heap-exploitation-basics** — UAF, tcache poisoning (lab-safe).
 - [x] **rop-techniques** — Gadget hunting, chain building, ROPgadget workflow.
-- [ ] **fuzzing-methodology** — AFL++, libFuzzer, coverage-guided strategy general.
-- [ ] **ghidra-decompiler-mastery** — Scripting, type recovery, cross-ref workflow.
-- [ ] **patch-diffing** — 1-day hunting via bin-diff (BinDiff/Diaphora), patch analysis.
+- [x] **fuzzing-methodology** — AFL++, libFuzzer, coverage-guided strategy general.
+- [x] **ghidra-decompiler-mastery** — Scripting, type recovery, cross-ref workflow.
+- [x] **patch-diffing** — 1-day hunting via bin-diff (BinDiff/Diaphora), patch analysis.
 
 ### AI & Emerging (6) → 97
-- [ ] **agent-tool-abuse** — MCP abuse, function calling injection, memory poisoning (lanjutan `llm-app-pentest`).
-- [ ] **rag-pipeline-attacks** — Document poisoning, embedding confusion, retrieval hijack.
-- [ ] **adversarial-ml-basics** — Model extraction, data poisoning, evasion (lightweight, buat bounty ML).
-- [ ] **jailbreak-methodology** — Cross-model technique catalog, defense analysis.
-- [ ] **voice-cloning-deepfake-attacks** — Defense + lab demo.
-- [ ] **quantum-crypto-awareness** — Ringan, ke depan (post-quantum migration impact).
+- [x] **agent-tool-abuse** — MCP abuse, function calling injection, memory poisoning (lanjutan `llm-app-pentest`).
+- [x] **rag-pipeline-attacks** — Document poisoning, embedding confusion, retrieval hijack.
+- [x] **adversarial-ml-basics** — Model extraction, data poisoning, evasion (lightweight, buat bounty ML).
+- [x] **jailbreak-methodology** — Cross-model technique catalog, defense analysis.
+- [x] **voice-cloning-deepfake-attacks** — Defense + lab demo.
+- [x] **quantum-crypto-awareness** — Ringan, ke depan (post-quantum migration impact).
 
 ### Misc / Workflow (3) → 100
-- [ ] **crypto-attacks** — Padding oracle, hash length extension, chaining ke `password-attacks`.
+- [x] **crypto-attacks** — Padding oracle, hash length extension, chaining ke `password-attacks`.
 - [ ] **threat-modeling** — STRIDE/LINDDUN playbook, gap vs pentest skills.
 - [ ] **report-writing-mastery** — Severity justification, CVSS, negotiation dengan triager.
 
