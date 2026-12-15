@@ -1,7 +1,7 @@
 # AI Hacker Skills
  
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
-![Skills](https://img.shields.io/badge/skills-44-orange)
+![Skills](https://img.shields.io/badge/skills-54-orange)
 ![Format](https://img.shields.io/badge/format-Markdown-lightgrey)
  
 **Compatible with:**
@@ -13,7 +13,7 @@
  
 AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false positive? Ini kumpulan `SKILL.md` buat security testing end-to-end — recon → exploit → lapor — yang maksa agent lu verifikasi dulu sebelum klaim temuan. Plain markdown, prosedur bernomor, tinggal copy-paste ke agent apa pun.
  
-## Daftar Skill (44)
+## Daftar Skill (54)
  
 | Skill | Isi |
 |---|---|
@@ -61,6 +61,16 @@ AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false posi
 | `skills/cache-poisoning` | Web cache poisoning/deception, Param Miner, unkeyed headers, per-CDN behavior |
 | `skills/file-upload-deepdive` | Per-stack upload bypass (nginx/Apache/IIS/PHP), polyglot, metadata, AV race |
 | `skills/rate-limit-bypass` | Header trust, keying analysis, method/content-type switch, throughput proof buat triager |
+| `skills/saml-oidc-deepdive` | XSW 1-8, WS-Attacker/SAML Raider, XXE di assertion, SLO abuse, RelayState, OIDC aud/azp |
+| `skills/jwt-deepdive` | kid injection deep, jku/x5u/JWKS, cracking strategy (hashcat 16500), jti/iat claims, jwt_tool |
+| `skills/oauth-device-flow-abuse` | Device-code phishing, polling race, consent confusion, cross-device takeover |
+| `skills/session-management-deepdive` | Token entropy, invalidation matrix, cookie Domain scope, refresh token family |
+| `skills/mfa-bypass-advanced` | Backup-code math, push fatigue, OTP/TOTP replay, state machine, step-up gaps |
+| `skills/account-recovery-abuse` | OTP logic, recovery code entropy, change-then-recover race, support-assisted gaps |
+| `skills/password-reset-poisoning` | Header matrix (Host/XFP/XOU), token entropy math, reset-of-reset, mass reset |
+| `skills/sso-token-confusion` | Cross-IdP replay, audience confusion, IdP-initiated SAML, RFC 8693 exchange abuse |
+| `skills/oauth-pre-account-takeover` | Email-merge race, pre-occupy slot, verify ordering, login CSRF chain |
+| `skills/webauthn-passkey-attacks` | RP ID binding, origin/attestation bypass, UV flag, signCount clone, downgrade |
 ## Pipeline: recon → exploit nyambung
  
 Skill-skill ini dirancang nyambung, bukan dipake lepas-lepasan. Contoh alur nyata:

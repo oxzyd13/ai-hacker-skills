@@ -1,7 +1,7 @@
 # ROADMAP — 100 Skills (Master Plan)
 
 > Target: 100 skill di repo `oxzyd13/ai-hacker-skills`
-> Status per HEAD — **44/100 terpasang** ✅ — sisa **56**
+> Status per HEAD — **54/100 terpasang** ✅ — sisa **46**
 > Format standar setiap skill: `When to Use` + `Procedure` (4–6 langkah, tiap langkah ada *Check:*) + `Pitfalls` + `Verification (MANDATORY)` + `Handoff`. Minimum ~4KB — skill tipis = gak kepakai agent.
 
 ---
@@ -80,15 +80,15 @@
 
 ### Auth & Identity (10) → 58
 - [ ] ⭐ **saml-oidc-deepdive** — XML signature wrapping, XXE di SAML, SLO abuse, RelayState injection.
-- [ ] **jwt-deepdive** — Kid injection, jku/x5u, rotating keys, secret cracking strategy.
-- [ ] **oauth-device-flow-abuse** — Device code phishing, polling races, cross-device takeovers.
-- [ ] **session-management-deepdive** — Fixation, invalidation gaps, concurrent sessions, token rotation.
-- [ ] **mfa-bypass-advanced** — Backup code brute, skip params, remember-device pre-set, push fatigue.
-- [ ] **account-recovery-abuse** — Security questions, OTP logic, recovery code brute.
-- [ ] **password-reset-poisoning** — Standalone deep dive: host header, token entropy, mass reset.
-- [ ] **sso-token-confusion** — Cross-IdP token replay, audience confusion, IdP-initiated flow abuse.
-- [ ] **oauth-pre-account-takeover** — Email-verification merge races, signup/verify ordering flaws.
-- [ ] **webauthn-passkey-attacks** — Origin binding edge cases, attestation bypass (fresh area, jarang di-research).
+- [x] **jwt-deepdive** — Kid injection, jku/x5u, rotating keys, secret cracking strategy.
+- [x] **oauth-device-flow-abuse** — Device code phishing, polling races, cross-device takeovers.
+- [x] **session-management-deepdive** — Fixation, invalidation gaps, concurrent sessions, token rotation.
+- [x] **mfa-bypass-advanced** — Backup code brute, skip params, remember-device pre-set, push fatigue.
+- [x] **account-recovery-abuse** — Security questions, OTP logic, recovery code brute.
+- [x] **password-reset-poisoning** — Standalone deep dive: host header, token entropy, mass reset.
+- [x] **sso-token-confusion** — Cross-IdP token replay, audience confusion, IdP-initiated flow abuse.
+- [x] **oauth-pre-account-takeover** — Email-verification merge races, signup/verify ordering flaws.
+- [x] **webauthn-passkey-attacks** — Origin binding edge cases, attestation bypass (fresh area, jarang di-research).
 
 ### Infra & Privesc (12) → 70
 - [x] **active-directory-lab** — Kerberoasting, AS-REP roast, BloodHound, relay. *Paling laris di sisi lab.*
