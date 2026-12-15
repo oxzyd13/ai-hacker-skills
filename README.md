@@ -1,7 +1,7 @@
 # AI Hacker Skills
  
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
-![Skills](https://img.shields.io/badge/skills-72-orange)
+![Skills](https://img.shields.io/badge/skills-82-orange)
 ![Format](https://img.shields.io/badge/format-Markdown-lightgrey)
  
 **Compatible with:**
@@ -13,7 +13,7 @@
  
 AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false positive? Ini kumpulan `SKILL.md` buat security testing end-to-end — recon → exploit → lapor — yang maksa agent lu verifikasi dulu sebelum klaim temuan. Plain markdown, prosedur bernomor, tinggal copy-paste ke agent apa pun.
  
-## Daftar Skill (72)
+## Daftar Skill (82)
  
 | Skill | Isi |
 |---|---|
@@ -89,6 +89,16 @@ AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false posi
 | `skills/terraform-state-abuse` | State secrets, backend misconfig, plan injection, workspace separation |
 | `skills/serverless-abuse` | Function URL/auth gaps, event tampering, cold-start leaks, cost impact |
 | `skills/cloud-storage-exploitation` | Bucket enum + policy matrix, SAS abuse, bucket takeover, object recovery |
+| `skills/ios-advanced-reversing` | IPA unpack, Frida, ObjC hook, keychain dump, repack+re-sign, pinning bypass |
+| `skills/android-keystore-abuse` | KeyStore extraction, attestation gap, SQLCipher key, biometric bypass |
+| `skills/electron-app-hacking` | asar unpack, IPC abuse, webview config, updater hijack, fuses/CVE |
+| `skills/browser-extension-hacking` | CRX unpack, manifest review, content script exfil, message flaws, MV2/MV3 |
+| `skills/react-native-flutter-deepdive` | Hermes/JSC decompile, Dart snapshot, AsyncStorage, Flutter pinning bypass |
+| `skills/dotnet-reversing` | ILSpy/dnSpy, ConfuserEx deobf, string decrypt, serialization gadget |
+| `skills/go-binary-analysis` | pclntab symbol recovery, GoReSym, Go noise, embed.FS assets |
+| `skills/rust-binary-analysis` | v0 mangling, monomorphization noise, musl static, serde reconstruction |
+| `skills/heap-exploitation-basics` | UAF, tcache poisoning, safe-linking, house-of-* per glibc version |
+| `skills/rop-techniques` | ROPgadget, ret2libc/SROP/ret2csu, movaps alignment, seccomp chains |
 ## Pipeline: recon → exploit nyambung
  
 Skill-skill ini dirancang nyambung, bukan dipake lepas-lepasan. Contoh alur nyata:

@@ -1,7 +1,7 @@
 # ROADMAP — 100 Skills (Master Plan)
 
 > Target: 100 skill di repo `oxzyd13/ai-hacker-skills`
-> Status per HEAD — **72/100 terpasang** ✅ — sisa **28**
+> Status per HEAD — **82/100 terpasang** ✅ — sisa **18**
 > Format standar setiap skill: `When to Use` + `Procedure` (4–6 langkah, tiap langkah ada *Check:*) + `Pitfalls` + `Verification (MANDATORY)` + `Handoff`. Minimum ~4KB — skill tipis = gak kepakai agent.
 
 ---
@@ -115,18 +115,18 @@
 - [x] **cloud-storage-exploitation** — S3/GCS/Azure bucket enumeration, policies, takeover.
 
 ### Mobile & Desktop (5) → 83
-- [ ] **ios-advanced-reversing** — Frida iOS, ObjC runtime hook, IPA repack, keychain dump.
-- [ ] **android-keystore-abuse** — KeyStore extraction, attestation gaps, encrypted storage bypass.
-- [ ] **electron-app-hacking** — nodeIntegration, preload injection, asar unpacking.
-- [ ] **browser-extension-hacking** — Content script abuse, chrome.storage, permission misconfig, extension XSS.
-- [ ] **react-native-flutter-deepdive** — Hermes/JSC bundle inspection, Flutter snapshot analysis.
+- [x] **ios-advanced-reversing** — Frida iOS, ObjC runtime hook, IPA repack, keychain dump.
+- [x] **android-keystore-abuse** — KeyStore extraction, attestation gaps, encrypted storage bypass.
+- [x] **electron-app-hacking** — nodeIntegration, preload injection, asar unpacking.
+- [x] **browser-extension-hacking** — Content script abuse, chrome.storage, permission misconfig, extension XSS.
+- [x] **react-native-flutter-deepdive** — Hermes/JSC bundle inspection, Flutter snapshot analysis.
 
 ### Binary & Exploit Dev (8) → 91
-- [ ] **dotnet-reversing** — ILSpy/dnSpy, ConfuserEx deobfuscation, .NET serialization chaining ke `deserialization`.
-- [ ] **go-binary-analysis** — Struktur binary Go, IDA/Ghidra tips spesifik Go, symbol recovery.
-- [ ] **rust-binary-analysis** — Panics, monomorphization noise, decompiling strategy.
-- [ ] **heap-exploitation-basics** — UAF, tcache poisoning (lab-safe).
-- [ ] **rop-techniques** — Gadget hunting, chain building, ROPgadget workflow.
+- [x] **dotnet-reversing** — ILSpy/dnSpy, ConfuserEx deobfuscation, .NET serialization chaining ke `deserialization`.
+- [x] **go-binary-analysis** — Struktur binary Go, IDA/Ghidra tips spesifik Go, symbol recovery.
+- [x] **rust-binary-analysis** — Panics, monomorphization noise, decompiling strategy.
+- [x] **heap-exploitation-basics** — UAF, tcache poisoning (lab-safe).
+- [x] **rop-techniques** — Gadget hunting, chain building, ROPgadget workflow.
 - [ ] **fuzzing-methodology** — AFL++, libFuzzer, coverage-guided strategy general.
 - [ ] **ghidra-decompiler-mastery** — Scripting, type recovery, cross-ref workflow.
 - [ ] **patch-diffing** — 1-day hunting via bin-diff (BinDiff/Diaphora), patch analysis.
