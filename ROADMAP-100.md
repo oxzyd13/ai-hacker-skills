@@ -70,13 +70,13 @@
 - [x] **host-header-attacks** — Routing bypass, reset poisoning detail, cache key confusion.
 - [x] **cache-poisoning** — Web cache poisoning/deception (Akamai/Cloudflare behaviors), header key mismatches.
 - [x] **file-upload-deepdive** — Per-stack bypass (nginx/IIS/Apache), polyglot, metadata, .htaccess/web.config.
-- [ ] **idor-methodology** — ID enumeration, GUID prediction, role chain, bulk testing.
+- [x] **idor-methodology** — ID enumeration, GUID prediction, role chain, bulk testing.
 - [x] **rate-limit-bypass** — IP rotation, X-Forwarded-For trust, endpoint tricks + cara buktiin ke triager.
-- [ ] **csp-bypass-advanced** — Khusus CSP: nonce hijack, strict-dynamic abuse, trusted types gaps.
-- [ ] **waf-evasion-methodology** — General (bukan cuma SQLi): fingerprinting, payload obfuscation, chunked/unicode tricks.
-- [ ] **swagger-openapi-automation** — Parse OpenAPI docs jadi test plan otomatis, pairing dengan `api-hacking`.
-- [ ] **web-cache-deception** — Path confusion tricks (`.css`/`;`/url-encoded), sensitive data caching.
-- [ ] **crlf-injection** — Header injection, log injection, response splitting.
+- [x] **csp-bypass-advanced** — Khusus CSP: nonce hijack, strict-dynamic abuse, trusted types gaps.
+- [x] **waf-evasion-methodology** — General (bukan cuma SQLi): fingerprinting, payload obfuscation, chunked/unicode tricks.
+- [x] **swagger-openapi-automation** — Parse OpenAPI docs jadi test plan otomatis, pairing dengan `api-hacking`.
+- [x] **web-cache-deception** — Path confusion tricks (`.css`/`;`/url-encoded), sensitive data caching.
+- [x] **crlf-injection** — Header injection, log injection, response splitting.
 
 ### Auth & Identity (10) → 58
 - [x] **saml-oidc-deepdive** — XML signature wrapping, XXE di SAML, SLO abuse, RelayState injection.

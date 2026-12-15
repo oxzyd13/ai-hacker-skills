@@ -110,6 +110,12 @@ AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false posi
 | `skills/quantum-crypto-awareness` | PQC migration audit, hybrid KEX probe, HNDL framing |
 | `skills/crypto-attacks` | Padding oracle, length extension, ECB/CBC bit-flip, weak PRNG |
 | `skills/threat-modeling` | STRIDE/LINDDUN, DFD, attack tree, gap analysis, prioritization |
+| `skills/crlf-injection` | Header injection, response splitting, log poisoning, Set-Cookie fixation |
+| `skills/csp-bypass-advanced` | Nonce hijack, strict-dynamic loaders, trusted-types gaps, directive matrix |
+| `skills/idor-methodology` | ID inventory, UUID/hashid decode, two-account diffing, tenant chain |
+| `skills/swagger-openapi-automation` | Spec discovery, auth comparison, schema abuse, schemathesis probing |
+| `skills/waf-evasion-methodology` | Fingerprinting, parser-chain obfuscation, HTTP-layer divergence |
+| `skills/web-cache-deception` | Path confusion variants, cacheability analysis, 3-phase attack chain |
 | `skills/report-writing-mastery` | CVSS justification, triage-proof structure, appeal templates, metrics |
 ## Pipeline: recon → exploit nyambung
  
