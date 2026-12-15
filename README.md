@@ -1,7 +1,7 @@
 # AI Hacker Skills
  
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
-![Skills](https://img.shields.io/badge/skills-92-orange)
+![Skills](https://img.shields.io/badge/skills-100-orange)
 ![Format](https://img.shields.io/badge/format-Markdown-lightgrey)
  
 **Compatible with:**
@@ -13,7 +13,7 @@
  
 AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false positive? Ini kumpulan `SKILL.md` buat security testing end-to-end — recon → exploit → lapor — yang maksa agent lu verifikasi dulu sebelum klaim temuan. Plain markdown, prosedur bernomor, tinggal copy-paste ke agent apa pun.
  
-## Daftar Skill (92)
+## Daftar Skill (100)
  
 | Skill | Isi |
 |---|---|
@@ -109,6 +109,8 @@ AI agent lu asal declare vuln tanpa reproduksi? Report ketolak karena false posi
 | `skills/voice-cloning-deepfake-attacks` | Cloning pipeline, detector benchmarking, liveness gaps |
 | `skills/quantum-crypto-awareness` | PQC migration audit, hybrid KEX probe, HNDL framing |
 | `skills/crypto-attacks` | Padding oracle, length extension, ECB/CBC bit-flip, weak PRNG |
+| `skills/threat-modeling` | STRIDE/LINDDUN, DFD, attack tree, gap analysis, prioritization |
+| `skills/report-writing-mastery` | CVSS justification, triage-proof structure, appeal templates, metrics |
 ## Pipeline: recon → exploit nyambung
  
 Skill-skill ini dirancang nyambung, bukan dipake lepas-lepasan. Contoh alur nyata:

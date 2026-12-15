@@ -1,7 +1,7 @@
 # ROADMAP — 100 Skills (Master Plan)
 
 > Target: 100 skill di repo `oxzyd13/ai-hacker-skills`
-> Status per HEAD — **92/100 terpasang** ✅ — sisa **8**
+> Status per HEAD — **100/100 terpasang** ✅ — REPO LENGKAP
 > Format standar setiap skill: `When to Use` + `Procedure` (4–6 langkah, tiap langkah ada *Check:*) + `Pitfalls` + `Verification (MANDATORY)` + `Handoff`. Minimum ~4KB — skill tipis = gak kepakai agent.
 
 ---
@@ -141,8 +141,8 @@
 
 ### Misc / Workflow (3) → 100
 - [x] **crypto-attacks** — Padding oracle, hash length extension, chaining ke `password-attacks`.
-- [ ] **threat-modeling** — STRIDE/LINDDUN playbook, gap vs pentest skills.
-- [ ] **report-writing-mastery** — Severity justification, CVSS, negotiation dengan triager.
+- [x] **threat-modeling** — STRIDE/LINDDUN playbook, gap vs pentest skills.
+- [x] **report-writing-mastery** — Severity justification, CVSS, negotiation dengan triager.
 
 ---
 
