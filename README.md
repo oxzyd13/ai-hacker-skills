@@ -395,6 +395,13 @@ What makes this different from prompt collections: **negative controls are manda
 
 Fork → add `skills/<name>/SKILL.md` following the structure above → run `python3 tests/validate_skills.py` → PR. The validator is the gate.
 
+## 📫 Contact
+
+[![Telegram](https://img.shields.io/badge/Telegram-@xzyd018-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xzyd018)
+[![Instagram](https://img.shields.io/badge/Instagram-0xzyd._-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/0xzyd._)
+
+---
+
 ## 📄 License
 
 CC BY-NC-SA 4.0 — author: [0xzyd](https://github.com/oxzyd13)
