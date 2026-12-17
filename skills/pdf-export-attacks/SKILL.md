@@ -13,7 +13,7 @@ metadata:
 
 # PDF Export Attacks
 
-Adaptive playbook for document-conversion features: PDF/image/office export pipelines (WeasyPrint, wkhtmltopdf, Puppeteer/Chrome headless, LibreOffice, ImageMagick, PDF generators) as SSRF, local-file-read, XSS-in-PDF, and RCE vectors. These features exist in nearly every SaaS and are rarely in scope of generic web testing.
+Adaptive playbook for document-conversion features: PDF/image/office export pipelines (WeasyPrint, wkhtmltopdf, Puppeteer/Chrome headless, LibreOffice, ImageMagick, PDF generators) as SSRF, local-file-read, XSS-in-PDF, and RCE vectors. These features exist in nearly every SaaS and are rarely covered by generic web testing.
 
 ## When to Use
 - Any "export to PDF/print/download report/invoice", URL-to-PDF converters, image resize/upload-processing endpoints, office-file import/convert, or server-side rendering of user HTML.

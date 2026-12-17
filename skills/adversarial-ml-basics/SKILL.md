@@ -27,7 +27,7 @@ Lightweight playbook for testing ML-powered features in bounty scope: extraction
    *Check:* A written surface map listing endpoint, input schema, output fields (confidences yes/no), and query budget per account.
 
 2. **Model extraction via query-based distillation.**
-   If confidence vectors are returned, distill: collect `(input, softmax)` pairs, train a shadow model. With labels only, use hard-label attacks (e.g. ART's extraction / active-learning distillation). Budget math: a 10-class model with confidence outputs needs roughly 10^4–10^5 queries for a usable clone; labels-only needs 10x more. Respect per-query limits — throttle to stay within scope and terms.
+   If confidence vectors are returned, distill: collect `(input, softmax)` pairs, train a shadow model. With labels only, use hard-label attacks (e.g. ART's extraction / active-learning distillation). Budget math: a 10-class model with confidence outputs needs roughly 10^4–10^5 queries for a usable clone; labels-only needs 10x more. Respect per-query limits — throttle; measure limits empirically.
    *Check:* Shadow model logged accuracy vs. black-box output agreement on a held-out probe set; total queries logged.
 
 3. **Evasion — image perturbation.**

@@ -8,14 +8,13 @@ platforms: [linux, macos, windows]
 metadata:
   hermes:
     tags: [recon, bug-bounty, crt.sh, wayback, surface]
-    related_skills: [recon-passive, osint-deepdive, security-contact-discovery]
+    related_skills: [recon-passive, osint-deepdive, bug-bounty-reporting]
 ---
 
 # Bug Bounty Recon
 
 ## Standing rules
 - Recon in the user's casual register (Indonesian gw/lu ok), conclusion first, then evidence. Keep findings in a `redstorm_recon.md`-style notes file in the workspace so they survive sessions.
-- Track the program's Scope table as a data field: tag every discovered asset `listed` / `unlisted` in notes so report coverage is explicit. Unlisted subdomains are still mapped — they are often where the bugs are.
 - Passive recon first (crt.sh, DNS, OSINT, public pages); anything active waits until a registered test account exists. Never create accounts on the hunter's behalf — registration requires their real email/verification.
 - Read the Excluded Submissions list before planning anything: a target with good headers/flags makes most surface-noise findings (missing headers, clickjacking, login CSRF, username enumeration, robots.txt, scanner output) automatically invalid. Aim at access control (IDOR across roles/objects), OAuth flows, rate-limited business logic, and file uploads.
 

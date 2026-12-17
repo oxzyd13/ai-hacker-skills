@@ -2,7 +2,7 @@
  "meta": {
   "repo": "ai-hacker-skills",
   "author": "0xzyd",
-  "note": "Auto-generated from Handoff sections + related_skills."
+  "note": "Auto-generated from Handoff sections + related_skills. Agent can chain: follow edges whose condition matches current state."
  },
  "nodes": [
   {
@@ -139,7 +139,7 @@
    "related": [
     "recon-passive",
     "osint-deepdive",
-    "security-contact-discovery"
+    "bug-bounty-reporting"
    ],
    "handoffs": []
   },
@@ -149,12 +149,12 @@
    "related": [
     "report-writing-mastery",
     "duplicate-triage",
-    "security-contact-discovery"
+    "bug-bounty-reporting"
    ],
    "handoffs": [
+    "bug-bounty-reporting",
     "duplicate-triage",
-    "report-writing-mastery",
-    "security-contact-discovery"
+    "report-writing-mastery"
    ]
   },
   {
@@ -834,21 +834,6 @@
    "handoffs": []
   },
   {
-   "id": "security-contact-discovery",
-   "description": "\"Find target security contacts: security.txt, CSIRT, abuse@ reporting\"",
-   "related": [
-    "bug-bounty-reporting",
-    "recon-passive",
-    "osint-deepdive",
-    "report-writing-mastery"
-   ],
-   "handoffs": [
-    "bug-bounty-reporting",
-    "osint-deepdive",
-    "report-writing-mastery"
-   ]
-  },
-  {
    "id": "serverless-abuse",
    "description": "Serverless abuse: Lambda, event tampering, gateway flaws",
    "related": [
@@ -1361,9 +1346,15 @@
   },
   {
    "from": "bug-bounty-recon",
-   "to": "security-contact-discovery",
+   "to": "bug-bounty-reporting",
    "type": "related",
    "condition": "same surface / supporting skill"
+  },
+  {
+   "from": "bug-bounty-reporting",
+   "to": "bug-bounty-reporting",
+   "type": "handoff",
+   "condition": "after completing bug-bounty-reporting on this surface"
   },
   {
    "from": "bug-bounty-reporting",
@@ -1374,12 +1365,6 @@
   {
    "from": "bug-bounty-reporting",
    "to": "report-writing-mastery",
-   "type": "handoff",
-   "condition": "after completing bug-bounty-reporting on this surface"
-  },
-  {
-   "from": "bug-bounty-reporting",
-   "to": "security-contact-discovery",
    "type": "handoff",
    "condition": "after completing bug-bounty-reporting on this surface"
   },
@@ -2634,30 +2619,6 @@
   {
    "from": "saml-oidc-deepdive",
    "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "security-contact-discovery",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing security-contact-discovery on this surface"
-  },
-  {
-   "from": "security-contact-discovery",
-   "to": "osint-deepdive",
-   "type": "handoff",
-   "condition": "after completing security-contact-discovery on this surface"
-  },
-  {
-   "from": "security-contact-discovery",
-   "to": "report-writing-mastery",
-   "type": "handoff",
-   "condition": "after completing security-contact-discovery on this surface"
-  },
-  {
-   "from": "security-contact-discovery",
-   "to": "recon-passive",
    "type": "related",
    "condition": "same surface / supporting skill"
   },

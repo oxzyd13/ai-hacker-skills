@@ -8,7 +8,7 @@ platforms: [linux, macos, windows]
 metadata:
   hermes:
     tags: [reporting, cvss, bounty, triage]
-    related_skills: [report-writing-mastery, duplicate-triage, security-contact-discovery]
+    related_skills: [report-writing-mastery, duplicate-triage, bug-bounty-reporting]
 ---
 
 ## Use when
@@ -50,6 +50,6 @@ Writing, formatting, appealing, or resubmitting a bug bounty report (Bugcrowd, H
 4. Classify every included finding CONFIRMED (evidence quoted) or REJECTED (reason quoted) — rejected ones never reach the report.
 
 ## Handoff
-- No reporting route → `skills/security-contact-discovery` for the disclosure path.
+- No reporting route → `skills/bug-bounty-reporting` for the disclosure path.
 - Duplicate risk → `skills/duplicate-triage` before submitting.
 - Depth for severity justification → `skills/report-writing-mastery`.

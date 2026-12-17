@@ -16,7 +16,7 @@ related_skills: [llm-app-pentest, dependency-supply-chain, bug-bounty-reporting]
 ## When to Use
 
 - Testing an AI agent app: copilots, MCP clients, tool-calling agents, RAG bots with memory.
-- Bug bounty on LLM-integrated products where tool/agent abuse is in scope.
+- Bug bounty on LLM-integrated products where tool/agent abuse is the target feature.
 - Assessing MCP server configs, agent memory/RAG backends, multi-agent pipelines.
 - Basic prompt injection found; proving real impact via the toolchain.
 

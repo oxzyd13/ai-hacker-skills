@@ -14,8 +14,3 @@
 ## Unresolved leads
 | Lead | Next skill | Blocked by |
 |---|---|---|
-
-## Reporting routes discovered
-- security.txt: <path/raw>
-- CSIRT/PSIRT: <entity, contact, PGP fp>
-- Program: <platform, scope page>
