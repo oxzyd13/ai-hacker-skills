@@ -2,7 +2,7 @@
  "meta": {
   "repo": "ai-hacker-skills",
   "author": "0xzyd",
-  "note": "Auto-generated from Handoff sections + related_skills. Agent can chain: follow edges whose condition matches current state."
+  "note": "Auto-generated from Handoff sections + related_skills."
  },
  "nodes": [
   {
@@ -180,6 +180,22 @@
     "bug-bounty-reporting"
    ],
    "handoffs": []
+  },
+  {
+   "id": "captcha-bypass",
+   "description": "\"Captcha bypass: reCAPTCHA, hCaptcha, Turnstile, Arkose, image OCR\"",
+   "related": [
+    "rate-limit-bypass",
+    "waf-evasion-methodology",
+    "auth-bypass",
+    "llm-app-pentest"
+   ],
+   "handoffs": [
+    "auth-bypass",
+    "bug-bounty-reporting",
+    "mfa-bypass-advanced",
+    "rate-limit-bypass"
+   ]
   },
   {
    "id": "cicd-pipeline-sec",
@@ -1413,6 +1429,42 @@
   {
    "from": "cache-poisoning",
    "to": "bug-bounty-reporting",
+   "type": "related",
+   "condition": "same surface / supporting skill"
+  },
+  {
+   "from": "captcha-bypass",
+   "to": "auth-bypass",
+   "type": "handoff",
+   "condition": "after completing captcha-bypass on this surface"
+  },
+  {
+   "from": "captcha-bypass",
+   "to": "bug-bounty-reporting",
+   "type": "handoff",
+   "condition": "after completing captcha-bypass on this surface"
+  },
+  {
+   "from": "captcha-bypass",
+   "to": "mfa-bypass-advanced",
+   "type": "handoff",
+   "condition": "after completing captcha-bypass on this surface"
+  },
+  {
+   "from": "captcha-bypass",
+   "to": "rate-limit-bypass",
+   "type": "handoff",
+   "condition": "after completing captcha-bypass on this surface"
+  },
+  {
+   "from": "captcha-bypass",
+   "to": "waf-evasion-methodology",
+   "type": "related",
+   "condition": "same surface / supporting skill"
+  },
+  {
+   "from": "captcha-bypass",
+   "to": "llm-app-pentest",
    "type": "related",
    "condition": "same surface / supporting skill"
   },
