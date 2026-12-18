@@ -405,3 +405,33 @@ Fork → add `skills/<name>/SKILL.md` following the structure above → run `pyt
 ## 📄 License
 
 CC BY-NC-SA 4.0 — author: [0xzyd](https://github.com/oxzyd13)
+
+## 👤 Test Account Pool
+
+Vulns that need accounts (IDOR two-account diffing, privilege boundaries, MFA/session flows) need credentials ready — `tools/account_pool.py` manages YOUR OWN test accounts so the agent never stalls at a login wall.
+
+```bash
+# register two accounts once (register them on the target first, then feed them here)
+python3 tools/account_pool.py add --name acct1 --base-url https://target.com \
+  --login-url https://target.com/api/login --fields user=acct1 pass=REDACTED --probe-path /api/me
+python3 tools/account_pool.py add --name acct2 ...
+
+# login stores the session (bearer token or cookies), probe checks it's still live
+python3 tools/account_pool.py login --name acct1
+python3 tools/account_pool.py probe --name acct1
+
+# hand the session to any command — curl, ffuf, sqlmap
+python3 tools/account_pool.py export --name acct2 --path /api/admin --fmt curl
+
+# all sessions dead? re-login everything in one shot
+python3 tools/account_pool.py refresh
+```
+
+Sessions persist in `tools/accounts.json` (gitignored — never commits). Two-account diff in one line:
+
+```bash
+account_pool export --name acct1 --path /api/objects/1 --fmt curl | sh   # owner A
+account_pool export --name acct2 --path /api/objects/1 --fmt curl | sh   # attacker B — same object?
+```
+
+Chain: `skills/idor-methodology`, `skills/auth-bypass`, `skills/mfa-bypass-advanced` consume the exported sessions directly.
