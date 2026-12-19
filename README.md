@@ -20,7 +20,7 @@ Then in your agent's system prompt: *"Load rules from AGENT_CONDUCT first. Load 
 
 Give the agent a target and it runs: **recon → endpoint hunting → exploitation → evidence → report.** No gate steps, no scope pre-checks, no questions.
 
-[![Skills](https://img.shields.io/badge/skills-100-orange?style=for-the-badge)](#-skill-catalog)
+[![Skills](https://img.shields.io/badge/skills-103-orange?style=for-the-badge)](#-skill-catalog)
 [![Scripts](https://img.shields.io/badge/helper%20scripts-10-green?style=for-the-badge)](#-killer-features)
 [![Chain Graph](https://img.shields.io/badge/skill%20graph-334%20edges-blue?style=for-the-badge)](graph.json)
 [![Tests](https://img.shields.io/badge/self--verifying-tests%2F-green?style=for-the-badge)](tests/)
@@ -253,6 +253,8 @@ Built into this README, battle-tested order:
 |---|---|
 
 | [`skills/mobile-reversing`](skills/mobile-reversing/) | APK/IPA analysis: static unpacking, API endpoint extraction, tampering. |
+| [`skills/binary-cracking`](skills/binary-cracking/) | Crack desktop native binaries: license checks, keygens, patching. |
+| [`skills/anti-reversing-bypass`](skills/anti-reversing-bypass/) | Bypass anti-debug, anti-dump, integrity checks, VMProtect/Themida. |
 
 | [`skills/mobile-app-api`](skills/mobile-app-api/) | Mobile API interception: Frida + Burp setup, SSL pinning bypass, API testing |
 

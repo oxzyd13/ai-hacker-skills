@@ -1,3146 +1,3271 @@
 {
- "meta": {
-  "repo": "ai-hacker-skills",
-  "author": "0xzyd",
-  "note": "Auto-generated from Handoff sections + related_skills."
- },
- "nodes": [
-  {
-   "id": "account-recovery-abuse",
-   "description": "\"Account recovery abuse: security questions, OTP flaws, reset races.\"",
-   "related": [
-    "auth-bypass",
-    "osint-deepdive",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "active-directory-lab",
-   "description": "AD/Kerberos pentest - Kerberoasting, AS-REP, BloodHound, secretsdump",
-   "related": [
-    "infra-pentest",
-    "password-attacks",
-    "network-pivot",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "adcs-attacks",
-   "description": "ADCS attacks: ESC1-8, certificate template abuse, relay",
-   "related": [
-    "infra-pentest",
-    "kerberos-attacks",
-    "password-attacks"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "adversarial-ml-basics",
-   "description": "'Adversarial ML: extraction, poisoning, evasion basics'",
-   "related": [
-    "llm-app-pentest",
-    "dependency-supply-chain",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "agent-tool-abuse",
-   "description": "Agent abuse: MCP injection, function calling, memory poison",
-   "related": [
-    "llm-app-pentest",
-    "dependency-supply-chain",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "android-keystore-abuse",
-   "description": "Android keystore extraction, attestation gaps, encrypted storage and biometric bypass. v0.1.0",
-   "related": [
-    "mobile-reversing",
-    "mobile-app-api",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "api-hacking",
-   "description": "\"REST/GraphQL/gRPC API testing: auth flows, injection, logic abuse.\"",
-   "related": [
-    "web-exploitation",
-    "recon-passive"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "auth-bypass",
-   "description": "\"Auth bypass: OAuth, SAML, reset poisoning, JWT confusion, session logic\"",
-   "related": [
-    "api-hacking",
-    "web-exploitation",
-    "osint-deepdive",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": [
-    "api-hacking",
-    "bug-bounty-reporting",
-    "infra-pentest",
-    "password-attacks"
-   ]
-  },
-  {
-   "id": "aws-privilege-escalation",
-   "description": "\"AWS IAM privesc: sts, PassRole, key abuse, S3\"",
-   "related": [
-    "cloud-sec",
-    "ssrf-cloud-deepdive",
-    "container-escape",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "azure-privilege-escalation",
-   "description": "Azure privesc: Graph API abuse, managed identity, RBAC",
-   "related": [
-    "cloud-sec",
-    "ssrf-cloud-deepdive",
-    "container-escape"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "backup-artifacts-hunting",
-   "description": "Backup hunting: .git exposure, .env, dumps, wordlist strategy",
-   "related": [
-    "osint-deepdive",
-    "cloud-sec",
-    "web-exploitation",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "browser-extension-hacking",
-   "description": "Browser extensions: content script abuse, storage, XSS",
-   "related": [
-    "mobile-reversing",
-    "xss-deepdive",
-    "osint-deepdive"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "bug-bounty-recon",
-   "description": "\"Hunting a bug bounty program: passive recon, surface mapping.\"",
-   "related": [
-    "recon-passive",
-    "osint-deepdive",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "bug-bounty-reporting",
-   "description": "\"Writing, appealing, resubmitting bounty reports; CVSS.\"",
-   "related": [
-    "report-writing-mastery",
-    "duplicate-triage",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": [
-    "bug-bounty-reporting",
-    "duplicate-triage",
-    "report-writing-mastery"
-   ]
-  },
-  {
-   "id": "burp-automation",
-   "description": "\"Burp Suite Pro workflows, extensions, Intruder, macros; mitmproxy scripts.\"",
-   "related": [
-    "web-exploitation",
-    "api-hacking"
-   ],
-   "handoffs": [
-    "api-hacking",
-    "auth-bypass",
-    "bug-bounty-reporting"
-   ]
-  },
-  {
-   "id": "cache-poisoning",
-   "description": "Cache poisoning: header keys, deception, CDN behaviors",
-   "related": [
-    "web-exploitation",
-    "host-header-attacks",
-    "xss-deepdive",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "captcha-bypass",
-   "description": "\"Captcha bypass: reCAPTCHA, hCaptcha, Turnstile, Arkose, image OCR\"",
-   "related": [
-    "rate-limit-bypass",
-    "waf-evasion-methodology",
-    "auth-bypass",
-    "llm-app-pentest"
-   ],
-   "handoffs": [
-    "auth-bypass",
-    "bug-bounty-reporting",
-    "mfa-bypass-advanced",
-    "rate-limit-bypass"
-   ]
-  },
-  {
-   "id": "cicd-pipeline-sec",
-   "description": "\"CI/CD attacks: GitHub Actions/GitLab CI misconfig, secrets, runner abuse\"",
-   "related": [
-    "dependency-supply-chain",
-    "cloud-sec",
-    "osint-deepdive"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "cloud-metadata-deepdive",
-   "description": "\"Metadata services: IMDSv2, GCP/Azure endpoints, IAM chains\"",
-   "related": [
-    "ssrf-cloud-deepdive",
-    "aws-privilege-escalation",
-    "cloud-sec"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "cloud-sec",
-   "description": "\"Cloud security testing: S3/Azure/GCP misconfigs, metadata SSRF, IAM.\"",
-   "related": [
-    "web-exploitation",
-    "api-hacking",
-    "osint-deepdive"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "cloud-storage-exploitation",
-   "description": "Cloud storage: S3/GCS/Azure buckets, policies, takeover",
-   "related": [
-    "cloud-sec",
-    "subdomain-takeover",
-    "osint-deepdive",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "container-escape",
-   "description": "\"Docker/K8s escape: privileged, socket mount, capabilities, kubelet, host mounts\"",
-   "related": [
-    "infra-pentest",
-    "cloud-sec",
-    "network-pivot",
-    "rce-anything"
-   ],
-   "handoffs": [
-    "bug-bounty-reporting",
-    "cloud-sec",
-    "infra-pentest",
-    "network-pivot"
-   ]
-  },
-  {
-   "id": "cors-misconfig",
-   "description": "CORS misconfig: origin reflection, null origin, credentialed theft",
-   "related": [
-    "api-hacking",
-    "xss-deepdive",
-    "web-exploitation",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "crlf-injection",
-   "description": "CRLF injection: header injection, response splitting, log injection",
-   "related": [
-    "host-header-attacks",
-    "cache-poisoning",
-    "web-exploitation"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "crypto-attacks",
-   "description": "\"Crypto attacks: padding oracle, length extension, ECB shuffle.\"",
-   "related": [
-    "password-attacks",
-    "ctf-playbook",
-    "web3-smart-contract"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "csp-bypass-advanced",
-   "description": "CSP advanced: nonce hijack, strict-dynamic, trusted types",
-   "related": [
-    "xss-deepdive",
-    "websocket-realtime",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "ctf-playbook",
-   "description": "\"Strategy playbooks for CTF challenges: web, crypto, pwn, rev, forensics.\"",
-   "related": [
-    "web-exploitation",
-    "infra-pentest"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "database-exploitation",
-   "description": "Database exploitation: default creds, UDF RCE, lateral moves",
-   "related": [
-    "infra-pentest",
-    "sqli-deepdive",
-    "rce-anything",
-    "network-pivot"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "dependency-supply-chain",
-   "description": "\"Supply-chain: typosquatting, dependency confusion, malicious package detection\"",
-   "related": [
-    "cicd-pipeline-sec",
-    "ctf-playbook"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "deserialization",
-   "description": "\"Insecure deserialization RCE: Java gadget chains, PHP POP, .NET ysoserial.net\"",
-   "related": [
-    "web-exploitation",
-    "api-hacking",
-    "ctf-playbook"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "dotnet-reversing",
-   "description": ".NET reversing: ILSpy, ConfuserEx deobf, serialization chain",
-   "related": [
-    "malware-analysis",
-    "deserialization",
-    "ctf-playbook"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "duplicate-triage",
-   "description": "\"Pre-submit triage: check Hacktivity/public disclosures to avoid duplicates\"",
-   "related": [
-    "bug-bounty-reporting",
-    "bug-bounty-recon",
-    "osint-deepdive"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "electron-app-hacking",
-   "description": "Electron apps: nodeIntegration, preload injection, asar.",
-   "related": [
-    "mobile-reversing",
-    "dependency-supply-chain",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "file-upload-deepdive",
-   "description": "\"File upload bypass: per-stack, polyglot, metadata, webshell\"",
-   "related": [
-    "rce-anything",
-    "pdf-export-attacks",
-    "web-exploitation",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "firewall-evation-basics",
-   "description": "Nmap evasion: fragmentation, decoys, timing, filter mapping",
-   "related": [
-    "infra-pentest",
-    "network-pivot",
-    "wireless-attacks"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "firmware-iot",
-   "description": "\"IoT/firmware analysis: binwalk extraction, UART, hardcoded creds, CVEs.\"",
-   "related": [
-    "mobile-reversing",
-    "infra-pentest",
-    "malware-analysis"
-   ],
-   "handoffs": [
-    "dependency-supply-chain",
-    "password-attacks",
-    "web-exploitation"
-   ]
-  },
-  {
-   "id": "fuzzing-methodology",
-   "description": "Fuzzing: AFL++, libFuzzer, coverage-guided strategy",
-   "related": [
-    "ctf-playbook",
-    "dotnet-reversing",
-    "malware-analysis"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "gcp-misconfig",
-   "description": "GCP misconfig hunting: IAM, metadata, tokens, buckets",
-   "related": [
-    "cloud-sec",
-    "ssrf-cloud-deepdive",
-    "container-escape"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "ghidra-decompiler-mastery",
-   "description": "Ghidra decompiler workflow: analysis tuning, scripting, types, headless, diffing",
-   "related": [
-    "malware-analysis",
-    "firmware-iot",
-    "ctf-playbook"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "go-binary-analysis",
-   "description": "\"Go binary analysis: pclntab, symbol recovery, IDA/Ghidra tips\"",
-   "related": [
-    "malware-analysis",
-    "ctf-playbook",
-    "firmware-iot"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "graphql-deepdive",
-   "description": "\"GraphQL attacks: introspection abuse, batching, alias overloading, IDOR\"",
-   "related": [
-    "api-hacking",
-    "web-exploitation",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "heap-exploitation-basics",
-   "description": "Heap exploitation: UAF, tcache poisoning, allocator abuse",
-   "related": [
-    "ctf-playbook",
-    "rce-anything",
-    "malware-analysis"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "host-header-attacks",
-   "description": "Host header attacks: routing, reset poisoning, cache confusion",
-   "related": [
-    "auth-bypass",
-    "web-exploitation",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "http-request-smuggling",
-   "description": "\"HTTP request smuggling: CL.TE, TE.CL, TE.TE desync, H2 downgrade, cache poisoning, queue theft\"",
-   "related": [
-    "web-exploitation",
-    "api-hacking",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "idor-methodology",
-   "description": "IDOR methodology: enumeration, GUID prediction, bulk test",
-   "related": [
-    "api-hacking",
-    "auth-bypass",
-    "websocket-realtime"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "infra-pentest",
-   "description": "\"Network/service pentest: enumeration, misconfigs, privesc, labs.\"",
-   "related": [
-    "recon-passive",
-    "web-exploitation",
-    "ctf-playbook"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "ios-advanced-reversing",
-   "description": "iOS reversing: Frida, ObjC hooks, IPA repack, keychain",
-   "related": [
-    "mobile-reversing",
-    "mobile-app-api",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "jailbreak-methodology",
-   "description": "Jailbreaks: cross-model techniques, defense analysis",
-   "related": [
-    "llm-app-pentest",
-    "rag-pipeline-attacks"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "jwt-deepdive",
-   "description": "Use when attacking JWT auth - kid, jku, cracking, claims.",
-   "related": [
-    "auth-bypass",
-    "password-attacks",
-    "api-hacking",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "kerberos-attacks",
-   "description": "Kerberos attacks - golden/silver tickets, delegation, AS-REP, PTT",
-   "related": [
-    "active-directory-lab",
-    "password-attacks",
-    "network-pivot",
-    "infra-pentest"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "kubernetes-rbac-abuse",
-   "description": "K8s RBAC abuse: escalation paths, node/proxy, admission",
-   "related": [
-    "container-escape",
-    "infra-pentest",
-    "network-pivot"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "linux-privesc-deepdive",
-   "description": "Linux privesc: SUID, sudo, cron, capabilities, LD_PRELOAD",
-   "related": [
-    "infra-pentest",
-    "rce-anything",
-    "network-pivot"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "llm-app-pentest",
-   "description": "\"LLM app pentest: prompt injection, jailbreaks, RAG leakage, tool abuse\"",
-   "related": [
-    "api-hacking",
-    "web-exploitation",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "malware-analysis",
-   "description": "\"Static/dynamic malware triage, unpacking, sandbox behavior, YARA rules.\"",
-   "related": [
-    "mobile-reversing",
-    "ctf-playbook"
-   ],
-   "handoffs": [
-    "firmware-iot",
-    "osint-deepdive",
-    "patch-diffing"
-   ]
-  },
-  {
-   "id": "mfa-bypass-advanced",
-   "description": "Deep MFA bypass testing: backup codes, push fatigue, state tampering, recovery flaws",
-   "related": [
-    "auth-bypass",
-    "api-hacking",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "mobile-app-api",
-   "description": "\"Mobile API interception: Frida + Burp setup, SSL pinning bypass, API testing\"",
-   "related": [
-    "mobile-reversing",
-    "api-hacking"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "mobile-reversing",
-   "description": "\"APK/IPA analysis: static unpacking, API endpoint extraction, tampering.\"",
-   "related": [
-    "api-hacking",
-    "ctf-playbook"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "network-pivot",
-   "description": "\"Pivoting and tunneling through lab networks: SSH, chisel, socat, proxies.\"",
-   "related": [
-    "infra-pentest",
-    "password-attacks"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "network-sniffing-lab",
-   "description": "Network sniffing: tcpdump/wireshark, ARP, traffic analysis",
-   "related": [
-    "network-pivot",
-    "infra-pentest",
-    "wireless-attacks",
-    "password-attacks"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "oauth-device-flow-abuse",
-   "description": "OAuth device flow abuse - code phishing, polling race, consent confusion",
-   "related": [
-    "auth-bypass",
-    "saml-oidc-deepdive",
-    "api-hacking",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "oauth-pre-account-takeover",
-   "description": "Pre-ATO OAuth email-merge, signup/verify ordering races, login CSRF",
-   "related": [
-    "auth-bypass",
-    "saml-oidc-deepdive",
-    "api-hacking",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "osint-deepdive",
-   "description": "\"Deep OSINT: people, domains, breach data correlation, social pivots.\"",
-   "related": [
-    "recon-passive"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "password-attacks",
-   "description": "\"Hash cracking, wordlists, credential testing on owned lab systems.\"",
-   "related": [
-    "infra-pentest",
-    "ctf-playbook"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "password-reset-poisoning",
-   "description": "\"Reset link poisoning: host header matrix, token capture, entropy, binding\"",
-   "related": [
-    "auth-bypass",
-    "host-header-attacks",
-    "api-hacking",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": [
-    "api-hacking",
-    "auth-bypass",
-    "bug-bounty-reporting",
-    "host-header-attacks"
-   ]
-  },
-  {
-   "id": "patch-diffing",
-   "description": "Patch diffing: 1-day hunting via BinDiff/Diaphora",
-   "related": [
-    "ctf-playbook",
-    "rce-anything",
-    "malware-analysis"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "pdf-export-attacks",
-   "description": "\"PDF/image/office export attacks: SSRF, HTML injection, local file read, RCE\"",
-   "related": [
-    "ssrf-cloud-deepdive",
-    "web-exploitation",
-    "rce-anything",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": [
-    "api-hacking",
-    "bug-bounty-reporting",
-    "cloud-sec",
-    "infra-pentest",
-    "password-attacks",
-    "rce-anything",
-    "ssrf-cloud-deepdive"
-   ]
-  },
-  {
-   "id": "prototype-pollution",
-   "description": "Prototype pollution: client/server, merge gadget chains to RCE",
-   "related": [
-    "xss-deepdive",
-    "rce-anything",
-    "api-hacking",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "proxychains-socks-mastery",
-   "description": "\"Socks/proxy chains: multi-hop, dynamic/reverse, DNS tunnels\"",
-   "related": [
-    "network-pivot",
-    "infra-pentest",
-    "ssh-misconfig"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "quantum-crypto-awareness",
-   "description": "Post-quantum: migration impact, harvest-now-decrypt-later",
-   "related": [
-    "ctf-playbook",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "race-condition",
-   "description": "\"Race conditions: TOCTOU, limit overrun in payments, coupons, API quotas\"",
-   "related": [
-    "api-hacking",
-    "web-exploitation",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "rag-pipeline-attacks",
-   "description": "\"Attack RAG pipelines: poisoning, retrieval hijack, tenant leakage.\"",
-   "related": [
-    "llm-app-pentest",
-    "api-hacking",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "rate-limit-bypass",
-   "description": "Rate limit bypass: headers, IP rotation, proof for triagers",
-   "related": [
-    "race-condition",
-    "api-hacking",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "rce-anything",
-   "description": "\"RCE hunting: injection, SSTI, webshell, deserialization, EL, upload chains\"",
-   "related": [
-    "web-exploitation",
-    "deserialization",
-    "ssrf-cloud-deepdive",
-    "infra-pentest"
-   ],
-   "handoffs": [
-    "bug-bounty-reporting",
-    "infra-pentest",
-    "network-pivot",
-    "password-attacks"
-   ]
-  },
-  {
-   "id": "react-native-flutter-deepdive",
-   "description": "\"RN/Flutter: Hermes/JSC bundle, snapshots, API extraction\"",
-   "related": [
-    "mobile-reversing",
-    "mobile-app-api",
-    "api-hacking"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "recon-passive",
-   "description": "\"Passive recon and attack-surface mapping.\"",
-   "related": [
-    "web-exploitation",
-    "infra-pentest"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "report-writing-mastery",
-   "description": "Severity craft, triage appeals, duplicate defense for bounty reports.",
-   "related": [
-    "bug-bounty-reporting",
-    "duplicate-triage",
-    "bug-bounty-recon"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "rop-techniques",
-   "description": "\"ROP: gadget hunting, chain building, ROPgadget workflow\"",
-   "related": [
-    "ctf-playbook",
-    "infra-pentest"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "rust-binary-analysis",
-   "description": "Rust binary analysis: monomorphization noise, decompile",
-   "related": [
-    "malware-analysis",
-    "ctf-playbook",
-    "firmware-iot"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "saml-oidc-deepdive",
-   "description": "\"SAML/OIDC attacks: signature wrapping, XXE, RelayState, SLO\"",
-   "related": [
-    "auth-bypass",
-    "api-hacking",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "serverless-abuse",
-   "description": "Serverless abuse: Lambda, event tampering, gateway flaws",
-   "related": [
-    "ssrf-cloud-deepdive",
-    "api-hacking",
-    "cloud-sec"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "session-management-deepdive",
-   "description": "\"Session security deepdive: token entropy, fixation, invalidation, rotation, cookies\"",
-   "related": [
-    "auth-bypass",
-    "api-hacking",
-    "web-exploitation",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": [
-    "api-hacking",
-    "auth-bypass",
-    "bug-bounty-reporting",
-    "password-attacks",
-    "web-exploitation"
-   ]
-  },
-  {
-   "id": "sqli-deepdive",
-   "description": "\"SQLi deep dive: blind/OOB, WAF bypass, second-order, NoSQL, sqlmap tamers\"",
-   "related": [
-    "web-exploitation",
-    "api-hacking",
-    "password-attacks",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": [
-    "api-hacking",
-    "bug-bounty-reporting",
-    "infra-pentest",
-    "password-attacks",
-    "rce-anything"
-   ]
-  },
-  {
-   "id": "ssh-misconfig",
-   "description": "\"SSH misconfig: weak algos, authorized_keys abuse, agent fwd\"",
-   "related": [
-    "infra-pentest",
-    "network-pivot",
-    "password-attacks"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "sso-token-confusion",
-   "description": "Cross-IdP SSO token confusion: replay, audience, SAML",
-   "related": [
-    "auth-bypass",
-    "saml-oidc-deepdive",
-    "api-hacking",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "ssrf-cloud-deepdive",
-   "description": "\"Deep SSRF: cloud metadata (169.254.169.254), filter bypass, RCE chaining\"",
-   "related": [
-    "web-exploitation",
-    "cloud-sec",
-    "api-hacking"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "subdomain-takeover",
-   "description": "\"Dangling CNAME/subdomain takeover: dig, fingerprints, nuclei, proof\"",
-   "related": [
-    "osint-deepdive",
-    "cloud-sec",
-    "bug-bounty-recon",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "swagger-openapi-automation",
-   "description": "OpenAPI automation: doc-driven test plans, schema fuzz",
-   "related": [
-    "api-hacking",
-    "graphql-deepdive",
-    "burp-automation"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "terraform-state-abuse",
-   "description": "Terraform abuse: state secrets, backend misconfig, plan injection",
-   "related": [
-    "dependency-supply-chain",
-    "cicd-pipeline-sec",
-    "cloud-sec"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "threat-modeling",
-   "description": "Threat modeling: STRIDE/LINDDUN, attack trees, gap analysis playbook",
-   "related": [
-    "bug-bounty-recon",
-    "bug-bounty-reporting",
-    "llm-app-pentest"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "voice-cloning-deepfake-attacks",
-   "description": "\"Voice/deepfake: cloning pipeline, detection, defense demo\"",
-   "related": [
-    "llm-app-pentest",
-    "malware-analysis"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "vpn-pivot-advanced",
-   "description": "VPN abuse: OpenVPN/WireGuard, split-tunnel, deeper pivoting",
-   "related": [
-    "network-pivot",
-    "infra-pentest",
-    "ssh-misconfig"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "waf-evasion-methodology",
-   "description": "General WAF/IPS evasion methodology fingerprint, obfuscation, parser abuse",
-   "related": [
-    "web-exploitation",
-    "sqli-deepdive",
-    "xss-deepdive"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "web-cache-deception",
-   "description": "Cache deception: path confusion, sensitive data caching",
-   "related": [
-    "cache-poisoning",
-    "host-header-attacks",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "web-exploitation",
-   "description": "\"Hands-on web vuln testing (XSS/SQLi/IDOR/SSRF) on target apps.\"",
-   "related": [
-    "recon-passive",
-    "infra-pentest"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "web3-smart-contract",
-   "description": "\"EVM smart contract auditing: reentrancy, overflow, access control, flash loans.\"",
-   "related": [
-    "web-exploitation",
-    "ctf-playbook"
-   ],
-   "handoffs": [
-    "api-hacking",
-    "bug-bounty-reporting",
-    "ctf-playbook"
-   ]
-  },
-  {
-   "id": "webauthn-passkey-attacks",
-   "description": "WebAuthn/passkey edge cases: origin binding, attestation, RP ID",
-   "related": [
-    "auth-bypass",
-    "session-management-deepdive",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "websocket-realtime",
-   "description": "\"WebSocket security: CSWSH, origin bypass, message tampering, pub/sub abuse\"",
-   "related": [
-    "api-hacking",
-    "web-exploitation",
-    "burp-automation",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": [
-    "api-hacking",
-    "bug-bounty-reporting",
-    "xss-deepdive"
-   ]
-  },
-  {
-   "id": "windows-privesc-deepdive",
-   "description": "Windows privilege escalation enumeration, service/UAC/token/DLL attacks",
-   "related": [
-    "infra-pentest",
-    "network-pivot",
-    "password-attacks"
-   ],
-   "handoffs": []
-  },
-  {
-   "id": "wireless-attacks",
-   "description": "\"WiFi lab attacks: monitor mode, handshakes, WPA cracking, evil twin.\"",
-   "related": [
-    "password-attacks",
-    "infra-pentest"
-   ],
-   "handoffs": [
-    "bug-bounty-reporting",
-    "network-pivot",
-    "password-attacks"
-   ]
-  },
-  {
-   "id": "xss-deepdive",
-   "description": "\"XSS deep dive: DOM clobbering, CSP bypass, mXSS, gadget hunting, sink tracing\"",
-   "related": [
-    "web-exploitation",
-    "api-hacking",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": [
-    "api-hacking",
-    "bug-bounty-reporting",
-    "infra-pentest",
-    "password-attacks"
-   ]
-  },
-  {
-   "id": "xxe-deepdive",
-   "description": "XXE exploitation: OOB exfil, blind, file read, php wrappers, DOCX/SVG",
-   "related": [
-    "ssrf-cloud-deepdive",
-    "pdf-export-attacks",
-    "rce-anything",
-    "bug-bounty-reporting"
-   ],
-   "handoffs": []
-  }
- ],
- "edges": [
-  {
-   "from": "account-recovery-abuse",
-   "to": "auth-bypass",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "account-recovery-abuse",
-   "to": "osint-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "account-recovery-abuse",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "active-directory-lab",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "active-directory-lab",
-   "to": "password-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "active-directory-lab",
-   "to": "network-pivot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "active-directory-lab",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "adcs-attacks",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "adcs-attacks",
-   "to": "kerberos-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "adcs-attacks",
-   "to": "password-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "adversarial-ml-basics",
-   "to": "llm-app-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "adversarial-ml-basics",
-   "to": "dependency-supply-chain",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "adversarial-ml-basics",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "agent-tool-abuse",
-   "to": "llm-app-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "agent-tool-abuse",
-   "to": "dependency-supply-chain",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "agent-tool-abuse",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "android-keystore-abuse",
-   "to": "mobile-reversing",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "android-keystore-abuse",
-   "to": "mobile-app-api",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "android-keystore-abuse",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "api-hacking",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "api-hacking",
-   "to": "recon-passive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "auth-bypass",
-   "to": "api-hacking",
-   "type": "handoff",
-   "condition": "after completing auth-bypass on this surface"
-  },
-  {
-   "from": "auth-bypass",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing auth-bypass on this surface"
-  },
-  {
-   "from": "auth-bypass",
-   "to": "infra-pentest",
-   "type": "handoff",
-   "condition": "after completing auth-bypass on this surface"
-  },
-  {
-   "from": "auth-bypass",
-   "to": "password-attacks",
-   "type": "handoff",
-   "condition": "after completing auth-bypass on this surface"
-  },
-  {
-   "from": "auth-bypass",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "auth-bypass",
-   "to": "osint-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "aws-privilege-escalation",
-   "to": "cloud-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "aws-privilege-escalation",
-   "to": "ssrf-cloud-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "aws-privilege-escalation",
-   "to": "container-escape",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "aws-privilege-escalation",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "azure-privilege-escalation",
-   "to": "cloud-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "azure-privilege-escalation",
-   "to": "ssrf-cloud-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "azure-privilege-escalation",
-   "to": "container-escape",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "backup-artifacts-hunting",
-   "to": "osint-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "backup-artifacts-hunting",
-   "to": "cloud-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "backup-artifacts-hunting",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "backup-artifacts-hunting",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "browser-extension-hacking",
-   "to": "mobile-reversing",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "browser-extension-hacking",
-   "to": "xss-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "browser-extension-hacking",
-   "to": "osint-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "bug-bounty-recon",
-   "to": "recon-passive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "bug-bounty-recon",
-   "to": "osint-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "bug-bounty-recon",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "bug-bounty-reporting",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing bug-bounty-reporting on this surface"
-  },
-  {
-   "from": "bug-bounty-reporting",
-   "to": "duplicate-triage",
-   "type": "handoff",
-   "condition": "after completing bug-bounty-reporting on this surface"
-  },
-  {
-   "from": "bug-bounty-reporting",
-   "to": "report-writing-mastery",
-   "type": "handoff",
-   "condition": "after completing bug-bounty-reporting on this surface"
-  },
-  {
-   "from": "burp-automation",
-   "to": "api-hacking",
-   "type": "handoff",
-   "condition": "after completing burp-automation on this surface"
-  },
-  {
-   "from": "burp-automation",
-   "to": "auth-bypass",
-   "type": "handoff",
-   "condition": "after completing burp-automation on this surface"
-  },
-  {
-   "from": "burp-automation",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing burp-automation on this surface"
-  },
-  {
-   "from": "burp-automation",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cache-poisoning",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cache-poisoning",
-   "to": "host-header-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cache-poisoning",
-   "to": "xss-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cache-poisoning",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "captcha-bypass",
-   "to": "auth-bypass",
-   "type": "handoff",
-   "condition": "after completing captcha-bypass on this surface"
-  },
-  {
-   "from": "captcha-bypass",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing captcha-bypass on this surface"
-  },
-  {
-   "from": "captcha-bypass",
-   "to": "mfa-bypass-advanced",
-   "type": "handoff",
-   "condition": "after completing captcha-bypass on this surface"
-  },
-  {
-   "from": "captcha-bypass",
-   "to": "rate-limit-bypass",
-   "type": "handoff",
-   "condition": "after completing captcha-bypass on this surface"
-  },
-  {
-   "from": "captcha-bypass",
-   "to": "waf-evasion-methodology",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "captcha-bypass",
-   "to": "llm-app-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cicd-pipeline-sec",
-   "to": "dependency-supply-chain",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cicd-pipeline-sec",
-   "to": "cloud-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cicd-pipeline-sec",
-   "to": "osint-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cloud-metadata-deepdive",
-   "to": "ssrf-cloud-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cloud-metadata-deepdive",
-   "to": "aws-privilege-escalation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cloud-metadata-deepdive",
-   "to": "cloud-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cloud-sec",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cloud-sec",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cloud-sec",
-   "to": "osint-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cloud-storage-exploitation",
-   "to": "cloud-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cloud-storage-exploitation",
-   "to": "subdomain-takeover",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cloud-storage-exploitation",
-   "to": "osint-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cloud-storage-exploitation",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "container-escape",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing container-escape on this surface"
-  },
-  {
-   "from": "container-escape",
-   "to": "cloud-sec",
-   "type": "handoff",
-   "condition": "after completing container-escape on this surface"
-  },
-  {
-   "from": "container-escape",
-   "to": "infra-pentest",
-   "type": "handoff",
-   "condition": "after completing container-escape on this surface"
-  },
-  {
-   "from": "container-escape",
-   "to": "network-pivot",
-   "type": "handoff",
-   "condition": "after completing container-escape on this surface"
-  },
-  {
-   "from": "container-escape",
-   "to": "rce-anything",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cors-misconfig",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cors-misconfig",
-   "to": "xss-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cors-misconfig",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "cors-misconfig",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "crlf-injection",
-   "to": "host-header-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "crlf-injection",
-   "to": "cache-poisoning",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "crlf-injection",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "crypto-attacks",
-   "to": "password-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "crypto-attacks",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "crypto-attacks",
-   "to": "web3-smart-contract",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "csp-bypass-advanced",
-   "to": "xss-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "csp-bypass-advanced",
-   "to": "websocket-realtime",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "csp-bypass-advanced",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ctf-playbook",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ctf-playbook",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "database-exploitation",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "database-exploitation",
-   "to": "sqli-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "database-exploitation",
-   "to": "rce-anything",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "database-exploitation",
-   "to": "network-pivot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "dependency-supply-chain",
-   "to": "cicd-pipeline-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "dependency-supply-chain",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "deserialization",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "deserialization",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "deserialization",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "dotnet-reversing",
-   "to": "malware-analysis",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "dotnet-reversing",
-   "to": "deserialization",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "dotnet-reversing",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "duplicate-triage",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "duplicate-triage",
-   "to": "bug-bounty-recon",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "duplicate-triage",
-   "to": "osint-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "electron-app-hacking",
-   "to": "mobile-reversing",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "electron-app-hacking",
-   "to": "dependency-supply-chain",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "electron-app-hacking",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "file-upload-deepdive",
-   "to": "rce-anything",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "file-upload-deepdive",
-   "to": "pdf-export-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "file-upload-deepdive",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "file-upload-deepdive",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "firewall-evation-basics",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "firewall-evation-basics",
-   "to": "network-pivot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "firewall-evation-basics",
-   "to": "wireless-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "firmware-iot",
-   "to": "dependency-supply-chain",
-   "type": "handoff",
-   "condition": "after completing firmware-iot on this surface"
-  },
-  {
-   "from": "firmware-iot",
-   "to": "password-attacks",
-   "type": "handoff",
-   "condition": "after completing firmware-iot on this surface"
-  },
-  {
-   "from": "firmware-iot",
-   "to": "web-exploitation",
-   "type": "handoff",
-   "condition": "after completing firmware-iot on this surface"
-  },
-  {
-   "from": "firmware-iot",
-   "to": "mobile-reversing",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "firmware-iot",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "firmware-iot",
-   "to": "malware-analysis",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "fuzzing-methodology",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "fuzzing-methodology",
-   "to": "dotnet-reversing",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "fuzzing-methodology",
-   "to": "malware-analysis",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "gcp-misconfig",
-   "to": "cloud-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "gcp-misconfig",
-   "to": "ssrf-cloud-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "gcp-misconfig",
-   "to": "container-escape",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ghidra-decompiler-mastery",
-   "to": "malware-analysis",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ghidra-decompiler-mastery",
-   "to": "firmware-iot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ghidra-decompiler-mastery",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "go-binary-analysis",
-   "to": "malware-analysis",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "go-binary-analysis",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "go-binary-analysis",
-   "to": "firmware-iot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "graphql-deepdive",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "graphql-deepdive",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "graphql-deepdive",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "heap-exploitation-basics",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "heap-exploitation-basics",
-   "to": "rce-anything",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "heap-exploitation-basics",
-   "to": "malware-analysis",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "host-header-attacks",
-   "to": "auth-bypass",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "host-header-attacks",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "host-header-attacks",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "http-request-smuggling",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "http-request-smuggling",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "http-request-smuggling",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "idor-methodology",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "idor-methodology",
-   "to": "auth-bypass",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "idor-methodology",
-   "to": "websocket-realtime",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "infra-pentest",
-   "to": "recon-passive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "infra-pentest",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "infra-pentest",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ios-advanced-reversing",
-   "to": "mobile-reversing",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ios-advanced-reversing",
-   "to": "mobile-app-api",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ios-advanced-reversing",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "jailbreak-methodology",
-   "to": "llm-app-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "jailbreak-methodology",
-   "to": "rag-pipeline-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "jwt-deepdive",
-   "to": "auth-bypass",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "jwt-deepdive",
-   "to": "password-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "jwt-deepdive",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "jwt-deepdive",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "kerberos-attacks",
-   "to": "active-directory-lab",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "kerberos-attacks",
-   "to": "password-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "kerberos-attacks",
-   "to": "network-pivot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "kerberos-attacks",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "kubernetes-rbac-abuse",
-   "to": "container-escape",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "kubernetes-rbac-abuse",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "kubernetes-rbac-abuse",
-   "to": "network-pivot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "linux-privesc-deepdive",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "linux-privesc-deepdive",
-   "to": "rce-anything",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "linux-privesc-deepdive",
-   "to": "network-pivot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "llm-app-pentest",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "llm-app-pentest",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "llm-app-pentest",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "malware-analysis",
-   "to": "firmware-iot",
-   "type": "handoff",
-   "condition": "after completing malware-analysis on this surface"
-  },
-  {
-   "from": "malware-analysis",
-   "to": "osint-deepdive",
-   "type": "handoff",
-   "condition": "after completing malware-analysis on this surface"
-  },
-  {
-   "from": "malware-analysis",
-   "to": "patch-diffing",
-   "type": "handoff",
-   "condition": "after completing malware-analysis on this surface"
-  },
-  {
-   "from": "malware-analysis",
-   "to": "mobile-reversing",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "malware-analysis",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "mfa-bypass-advanced",
-   "to": "auth-bypass",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "mfa-bypass-advanced",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "mfa-bypass-advanced",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "mobile-app-api",
-   "to": "mobile-reversing",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "mobile-app-api",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "mobile-reversing",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "mobile-reversing",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "network-pivot",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "network-pivot",
-   "to": "password-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "network-sniffing-lab",
-   "to": "network-pivot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "network-sniffing-lab",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "network-sniffing-lab",
-   "to": "wireless-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "network-sniffing-lab",
-   "to": "password-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "oauth-device-flow-abuse",
-   "to": "auth-bypass",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "oauth-device-flow-abuse",
-   "to": "saml-oidc-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "oauth-device-flow-abuse",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "oauth-device-flow-abuse",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "oauth-pre-account-takeover",
-   "to": "auth-bypass",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "oauth-pre-account-takeover",
-   "to": "saml-oidc-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "oauth-pre-account-takeover",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "oauth-pre-account-takeover",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "osint-deepdive",
-   "to": "recon-passive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "password-attacks",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "password-attacks",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "password-reset-poisoning",
-   "to": "api-hacking",
-   "type": "handoff",
-   "condition": "after completing password-reset-poisoning on this surface"
-  },
-  {
-   "from": "password-reset-poisoning",
-   "to": "auth-bypass",
-   "type": "handoff",
-   "condition": "after completing password-reset-poisoning on this surface"
-  },
-  {
-   "from": "password-reset-poisoning",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing password-reset-poisoning on this surface"
-  },
-  {
-   "from": "password-reset-poisoning",
-   "to": "host-header-attacks",
-   "type": "handoff",
-   "condition": "after completing password-reset-poisoning on this surface"
-  },
-  {
-   "from": "patch-diffing",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "patch-diffing",
-   "to": "rce-anything",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "patch-diffing",
-   "to": "malware-analysis",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "pdf-export-attacks",
-   "to": "api-hacking",
-   "type": "handoff",
-   "condition": "after completing pdf-export-attacks on this surface"
-  },
-  {
-   "from": "pdf-export-attacks",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing pdf-export-attacks on this surface"
-  },
-  {
-   "from": "pdf-export-attacks",
-   "to": "cloud-sec",
-   "type": "handoff",
-   "condition": "after completing pdf-export-attacks on this surface"
-  },
-  {
-   "from": "pdf-export-attacks",
-   "to": "infra-pentest",
-   "type": "handoff",
-   "condition": "after completing pdf-export-attacks on this surface"
-  },
-  {
-   "from": "pdf-export-attacks",
-   "to": "password-attacks",
-   "type": "handoff",
-   "condition": "after completing pdf-export-attacks on this surface"
-  },
-  {
-   "from": "pdf-export-attacks",
-   "to": "rce-anything",
-   "type": "handoff",
-   "condition": "after completing pdf-export-attacks on this surface"
-  },
-  {
-   "from": "pdf-export-attacks",
-   "to": "ssrf-cloud-deepdive",
-   "type": "handoff",
-   "condition": "after completing pdf-export-attacks on this surface"
-  },
-  {
-   "from": "pdf-export-attacks",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "prototype-pollution",
-   "to": "xss-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "prototype-pollution",
-   "to": "rce-anything",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "prototype-pollution",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "prototype-pollution",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "proxychains-socks-mastery",
-   "to": "network-pivot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "proxychains-socks-mastery",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "proxychains-socks-mastery",
-   "to": "ssh-misconfig",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "quantum-crypto-awareness",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "quantum-crypto-awareness",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "race-condition",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "race-condition",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "race-condition",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rag-pipeline-attacks",
-   "to": "llm-app-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rag-pipeline-attacks",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rag-pipeline-attacks",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rate-limit-bypass",
-   "to": "race-condition",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rate-limit-bypass",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rate-limit-bypass",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rce-anything",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing rce-anything on this surface"
-  },
-  {
-   "from": "rce-anything",
-   "to": "infra-pentest",
-   "type": "handoff",
-   "condition": "after completing rce-anything on this surface"
-  },
-  {
-   "from": "rce-anything",
-   "to": "network-pivot",
-   "type": "handoff",
-   "condition": "after completing rce-anything on this surface"
-  },
-  {
-   "from": "rce-anything",
-   "to": "password-attacks",
-   "type": "handoff",
-   "condition": "after completing rce-anything on this surface"
-  },
-  {
-   "from": "rce-anything",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rce-anything",
-   "to": "deserialization",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rce-anything",
-   "to": "ssrf-cloud-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "react-native-flutter-deepdive",
-   "to": "mobile-reversing",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "react-native-flutter-deepdive",
-   "to": "mobile-app-api",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "react-native-flutter-deepdive",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "recon-passive",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "recon-passive",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "report-writing-mastery",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "report-writing-mastery",
-   "to": "duplicate-triage",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "report-writing-mastery",
-   "to": "bug-bounty-recon",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rop-techniques",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rop-techniques",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rust-binary-analysis",
-   "to": "malware-analysis",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rust-binary-analysis",
-   "to": "ctf-playbook",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "rust-binary-analysis",
-   "to": "firmware-iot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "saml-oidc-deepdive",
-   "to": "auth-bypass",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "saml-oidc-deepdive",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "saml-oidc-deepdive",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "serverless-abuse",
-   "to": "ssrf-cloud-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "serverless-abuse",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "serverless-abuse",
-   "to": "cloud-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "session-management-deepdive",
-   "to": "api-hacking",
-   "type": "handoff",
-   "condition": "after completing session-management-deepdive on this surface"
-  },
-  {
-   "from": "session-management-deepdive",
-   "to": "auth-bypass",
-   "type": "handoff",
-   "condition": "after completing session-management-deepdive on this surface"
-  },
-  {
-   "from": "session-management-deepdive",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing session-management-deepdive on this surface"
-  },
-  {
-   "from": "session-management-deepdive",
-   "to": "password-attacks",
-   "type": "handoff",
-   "condition": "after completing session-management-deepdive on this surface"
-  },
-  {
-   "from": "session-management-deepdive",
-   "to": "web-exploitation",
-   "type": "handoff",
-   "condition": "after completing session-management-deepdive on this surface"
-  },
-  {
-   "from": "sqli-deepdive",
-   "to": "api-hacking",
-   "type": "handoff",
-   "condition": "after completing sqli-deepdive on this surface"
-  },
-  {
-   "from": "sqli-deepdive",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing sqli-deepdive on this surface"
-  },
-  {
-   "from": "sqli-deepdive",
-   "to": "infra-pentest",
-   "type": "handoff",
-   "condition": "after completing sqli-deepdive on this surface"
-  },
-  {
-   "from": "sqli-deepdive",
-   "to": "password-attacks",
-   "type": "handoff",
-   "condition": "after completing sqli-deepdive on this surface"
-  },
-  {
-   "from": "sqli-deepdive",
-   "to": "rce-anything",
-   "type": "handoff",
-   "condition": "after completing sqli-deepdive on this surface"
-  },
-  {
-   "from": "sqli-deepdive",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ssh-misconfig",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ssh-misconfig",
-   "to": "network-pivot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ssh-misconfig",
-   "to": "password-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "sso-token-confusion",
-   "to": "auth-bypass",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "sso-token-confusion",
-   "to": "saml-oidc-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "sso-token-confusion",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "sso-token-confusion",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ssrf-cloud-deepdive",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ssrf-cloud-deepdive",
-   "to": "cloud-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "ssrf-cloud-deepdive",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "subdomain-takeover",
-   "to": "osint-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "subdomain-takeover",
-   "to": "cloud-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "subdomain-takeover",
-   "to": "bug-bounty-recon",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "subdomain-takeover",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "swagger-openapi-automation",
-   "to": "api-hacking",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "swagger-openapi-automation",
-   "to": "graphql-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "swagger-openapi-automation",
-   "to": "burp-automation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "terraform-state-abuse",
-   "to": "dependency-supply-chain",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "terraform-state-abuse",
-   "to": "cicd-pipeline-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "terraform-state-abuse",
-   "to": "cloud-sec",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "threat-modeling",
-   "to": "bug-bounty-recon",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "threat-modeling",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "threat-modeling",
-   "to": "llm-app-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "voice-cloning-deepfake-attacks",
-   "to": "llm-app-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "voice-cloning-deepfake-attacks",
-   "to": "malware-analysis",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "vpn-pivot-advanced",
-   "to": "network-pivot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "vpn-pivot-advanced",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "vpn-pivot-advanced",
-   "to": "ssh-misconfig",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "waf-evasion-methodology",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "waf-evasion-methodology",
-   "to": "sqli-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "waf-evasion-methodology",
-   "to": "xss-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "web-cache-deception",
-   "to": "cache-poisoning",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "web-cache-deception",
-   "to": "host-header-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "web-cache-deception",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "web-exploitation",
-   "to": "recon-passive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "web-exploitation",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "web3-smart-contract",
-   "to": "api-hacking",
-   "type": "handoff",
-   "condition": "after completing web3-smart-contract on this surface"
-  },
-  {
-   "from": "web3-smart-contract",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing web3-smart-contract on this surface"
-  },
-  {
-   "from": "web3-smart-contract",
-   "to": "ctf-playbook",
-   "type": "handoff",
-   "condition": "after completing web3-smart-contract on this surface"
-  },
-  {
-   "from": "web3-smart-contract",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "webauthn-passkey-attacks",
-   "to": "auth-bypass",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "webauthn-passkey-attacks",
-   "to": "session-management-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "webauthn-passkey-attacks",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "websocket-realtime",
-   "to": "api-hacking",
-   "type": "handoff",
-   "condition": "after completing websocket-realtime on this surface"
-  },
-  {
-   "from": "websocket-realtime",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing websocket-realtime on this surface"
-  },
-  {
-   "from": "websocket-realtime",
-   "to": "xss-deepdive",
-   "type": "handoff",
-   "condition": "after completing websocket-realtime on this surface"
-  },
-  {
-   "from": "websocket-realtime",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "websocket-realtime",
-   "to": "burp-automation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "windows-privesc-deepdive",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "windows-privesc-deepdive",
-   "to": "network-pivot",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "windows-privesc-deepdive",
-   "to": "password-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "wireless-attacks",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing wireless-attacks on this surface"
-  },
-  {
-   "from": "wireless-attacks",
-   "to": "network-pivot",
-   "type": "handoff",
-   "condition": "after completing wireless-attacks on this surface"
-  },
-  {
-   "from": "wireless-attacks",
-   "to": "password-attacks",
-   "type": "handoff",
-   "condition": "after completing wireless-attacks on this surface"
-  },
-  {
-   "from": "wireless-attacks",
-   "to": "infra-pentest",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "xss-deepdive",
-   "to": "api-hacking",
-   "type": "handoff",
-   "condition": "after completing xss-deepdive on this surface"
-  },
-  {
-   "from": "xss-deepdive",
-   "to": "bug-bounty-reporting",
-   "type": "handoff",
-   "condition": "after completing xss-deepdive on this surface"
-  },
-  {
-   "from": "xss-deepdive",
-   "to": "infra-pentest",
-   "type": "handoff",
-   "condition": "after completing xss-deepdive on this surface"
-  },
-  {
-   "from": "xss-deepdive",
-   "to": "password-attacks",
-   "type": "handoff",
-   "condition": "after completing xss-deepdive on this surface"
-  },
-  {
-   "from": "xss-deepdive",
-   "to": "web-exploitation",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "xxe-deepdive",
-   "to": "ssrf-cloud-deepdive",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "xxe-deepdive",
-   "to": "pdf-export-attacks",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "xxe-deepdive",
-   "to": "rce-anything",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  },
-  {
-   "from": "xxe-deepdive",
-   "to": "bug-bounty-reporting",
-   "type": "related",
-   "condition": "same surface / supporting skill"
-  }
- ]
+  "meta": {
+    "repo": "ai-hacker-skills",
+    "author": "0xzyd",
+    "note": "Auto-generated from Handoff sections + related_skills.",
+    "node_count": 103,
+    "edge_count": 349
+  },
+  "nodes": [
+    {
+      "id": "account-recovery-abuse",
+      "description": "\"Account recovery abuse: security questions, OTP flaws, reset races.\"",
+      "related": [
+        "auth-bypass",
+        "osint-deepdive",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "active-directory-lab",
+      "description": "AD/Kerberos pentest - Kerberoasting, AS-REP, BloodHound, secretsdump",
+      "related": [
+        "infra-pentest",
+        "password-attacks",
+        "network-pivot",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "adcs-attacks",
+      "description": "ADCS attacks: ESC1-8, certificate template abuse, relay",
+      "related": [
+        "infra-pentest",
+        "kerberos-attacks",
+        "password-attacks"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "adversarial-ml-basics",
+      "description": "'Adversarial ML: extraction, poisoning, evasion basics'",
+      "related": [
+        "llm-app-pentest",
+        "dependency-supply-chain",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "agent-tool-abuse",
+      "description": "Agent abuse: MCP injection, function calling, memory poison",
+      "related": [
+        "llm-app-pentest",
+        "dependency-supply-chain",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "android-keystore-abuse",
+      "description": "Android keystore extraction, attestation gaps, encrypted storage and biometric bypass. v0.1.0",
+      "related": [
+        "mobile-reversing",
+        "mobile-app-api",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "api-hacking",
+      "description": "\"REST/GraphQL/gRPC API testing: auth flows, injection, logic abuse.\"",
+      "related": [
+        "web-exploitation",
+        "recon-passive"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "auth-bypass",
+      "description": "\"Auth bypass: OAuth, SAML, reset poisoning, JWT confusion, session logic\"",
+      "related": [
+        "api-hacking",
+        "web-exploitation",
+        "osint-deepdive",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": [
+        "api-hacking",
+        "bug-bounty-reporting",
+        "infra-pentest",
+        "password-attacks"
+      ]
+    },
+    {
+      "id": "aws-privilege-escalation",
+      "description": "\"AWS IAM privesc: sts, PassRole, key abuse, S3\"",
+      "related": [
+        "cloud-sec",
+        "ssrf-cloud-deepdive",
+        "container-escape",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "azure-privilege-escalation",
+      "description": "Azure privesc: Graph API abuse, managed identity, RBAC",
+      "related": [
+        "cloud-sec",
+        "ssrf-cloud-deepdive",
+        "container-escape"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "backup-artifacts-hunting",
+      "description": "Backup hunting: .git exposure, .env, dumps, wordlist strategy",
+      "related": [
+        "osint-deepdive",
+        "cloud-sec",
+        "web-exploitation",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "browser-extension-hacking",
+      "description": "Browser extensions: content script abuse, storage, XSS",
+      "related": [
+        "mobile-reversing",
+        "xss-deepdive",
+        "osint-deepdive"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "bug-bounty-recon",
+      "description": "\"Hunting a bug bounty program: passive recon, surface mapping.\"",
+      "related": [
+        "recon-passive",
+        "osint-deepdive",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "bug-bounty-reporting",
+      "description": "\"Writing, appealing, resubmitting bounty reports; CVSS.\"",
+      "related": [
+        "report-writing-mastery",
+        "duplicate-triage",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": [
+        "bug-bounty-reporting",
+        "duplicate-triage",
+        "report-writing-mastery"
+      ]
+    },
+    {
+      "id": "burp-automation",
+      "description": "\"Burp Suite Pro workflows, extensions, Intruder, macros; mitmproxy scripts.\"",
+      "related": [
+        "web-exploitation",
+        "api-hacking"
+      ],
+      "handoffs": [
+        "api-hacking",
+        "auth-bypass",
+        "bug-bounty-reporting"
+      ]
+    },
+    {
+      "id": "cache-poisoning",
+      "description": "Cache poisoning: header keys, deception, CDN behaviors",
+      "related": [
+        "web-exploitation",
+        "host-header-attacks",
+        "xss-deepdive",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "captcha-bypass",
+      "description": "\"Captcha bypass: reCAPTCHA, hCaptcha, Turnstile, Arkose, image OCR\"",
+      "related": [
+        "rate-limit-bypass",
+        "waf-evasion-methodology",
+        "auth-bypass",
+        "llm-app-pentest"
+      ],
+      "handoffs": [
+        "auth-bypass",
+        "bug-bounty-reporting",
+        "mfa-bypass-advanced",
+        "rate-limit-bypass"
+      ]
+    },
+    {
+      "id": "cicd-pipeline-sec",
+      "description": "\"CI/CD attacks: GitHub Actions/GitLab CI misconfig, secrets, runner abuse\"",
+      "related": [
+        "dependency-supply-chain",
+        "cloud-sec",
+        "osint-deepdive"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "cloud-metadata-deepdive",
+      "description": "\"Metadata services: IMDSv2, GCP/Azure endpoints, IAM chains\"",
+      "related": [
+        "ssrf-cloud-deepdive",
+        "aws-privilege-escalation",
+        "cloud-sec"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "cloud-sec",
+      "description": "\"Cloud security testing: S3/Azure/GCP misconfigs, metadata SSRF, IAM.\"",
+      "related": [
+        "web-exploitation",
+        "api-hacking",
+        "osint-deepdive"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "cloud-storage-exploitation",
+      "description": "Cloud storage: S3/GCS/Azure buckets, policies, takeover",
+      "related": [
+        "cloud-sec",
+        "subdomain-takeover",
+        "osint-deepdive",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "container-escape",
+      "description": "\"Docker/K8s escape: privileged, socket mount, capabilities, kubelet, host mounts\"",
+      "related": [
+        "infra-pentest",
+        "cloud-sec",
+        "network-pivot",
+        "rce-anything"
+      ],
+      "handoffs": [
+        "bug-bounty-reporting",
+        "cloud-sec",
+        "infra-pentest",
+        "network-pivot"
+      ]
+    },
+    {
+      "id": "cors-misconfig",
+      "description": "CORS misconfig: origin reflection, null origin, credentialed theft",
+      "related": [
+        "api-hacking",
+        "xss-deepdive",
+        "web-exploitation",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "crlf-injection",
+      "description": "CRLF injection: header injection, response splitting, log injection",
+      "related": [
+        "host-header-attacks",
+        "cache-poisoning",
+        "web-exploitation"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "crypto-attacks",
+      "description": "\"Crypto attacks: padding oracle, length extension, ECB shuffle.\"",
+      "related": [
+        "password-attacks",
+        "ctf-playbook",
+        "web3-smart-contract"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "csp-bypass-advanced",
+      "description": "CSP advanced: nonce hijack, strict-dynamic, trusted types",
+      "related": [
+        "xss-deepdive",
+        "websocket-realtime",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "ctf-playbook",
+      "description": "\"Strategy playbooks for CTF challenges: web, crypto, pwn, rev, forensics.\"",
+      "related": [
+        "web-exploitation",
+        "infra-pentest"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "database-exploitation",
+      "description": "Database exploitation: default creds, UDF RCE, lateral moves",
+      "related": [
+        "infra-pentest",
+        "sqli-deepdive",
+        "rce-anything",
+        "network-pivot"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "dependency-supply-chain",
+      "description": "\"Supply-chain: typosquatting, dependency confusion, malicious package detection\"",
+      "related": [
+        "cicd-pipeline-sec",
+        "ctf-playbook"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "deserialization",
+      "description": "\"Insecure deserialization RCE: Java gadget chains, PHP POP, .NET ysoserial.net\"",
+      "related": [
+        "web-exploitation",
+        "api-hacking",
+        "ctf-playbook"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "dotnet-reversing",
+      "description": ".NET reversing: ILSpy, ConfuserEx deobf, serialization chain",
+      "related": [
+        "malware-analysis",
+        "deserialization",
+        "ctf-playbook"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "duplicate-triage",
+      "description": "\"Pre-submit triage: check Hacktivity/public disclosures to avoid duplicates\"",
+      "related": [
+        "bug-bounty-reporting",
+        "bug-bounty-recon",
+        "osint-deepdive"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "electron-app-hacking",
+      "description": "Electron apps: nodeIntegration, preload injection, asar.",
+      "related": [
+        "mobile-reversing",
+        "dependency-supply-chain",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "file-upload-deepdive",
+      "description": "\"File upload bypass: per-stack, polyglot, metadata, webshell\"",
+      "related": [
+        "rce-anything",
+        "pdf-export-attacks",
+        "web-exploitation",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "firewall-evation-basics",
+      "description": "Nmap evasion: fragmentation, decoys, timing, filter mapping",
+      "related": [
+        "infra-pentest",
+        "network-pivot",
+        "wireless-attacks"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "firmware-iot",
+      "description": "\"IoT/firmware analysis: binwalk extraction, UART, hardcoded creds, CVEs.\"",
+      "related": [
+        "mobile-reversing",
+        "infra-pentest",
+        "malware-analysis"
+      ],
+      "handoffs": [
+        "dependency-supply-chain",
+        "password-attacks",
+        "web-exploitation"
+      ]
+    },
+    {
+      "id": "fuzzing-methodology",
+      "description": "Fuzzing: AFL++, libFuzzer, coverage-guided strategy",
+      "related": [
+        "ctf-playbook",
+        "dotnet-reversing",
+        "malware-analysis"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "gcp-misconfig",
+      "description": "GCP misconfig hunting: IAM, metadata, tokens, buckets",
+      "related": [
+        "cloud-sec",
+        "ssrf-cloud-deepdive",
+        "container-escape"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "ghidra-decompiler-mastery",
+      "description": "Ghidra decompiler workflow: analysis tuning, scripting, types, headless, diffing",
+      "related": [
+        "malware-analysis",
+        "firmware-iot",
+        "ctf-playbook"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "go-binary-analysis",
+      "description": "\"Go binary analysis: pclntab, symbol recovery, IDA/Ghidra tips\"",
+      "related": [
+        "malware-analysis",
+        "ctf-playbook",
+        "firmware-iot"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "graphql-deepdive",
+      "description": "\"GraphQL attacks: introspection abuse, batching, alias overloading, IDOR\"",
+      "related": [
+        "api-hacking",
+        "web-exploitation",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "heap-exploitation-basics",
+      "description": "Heap exploitation: UAF, tcache poisoning, allocator abuse",
+      "related": [
+        "ctf-playbook",
+        "rce-anything",
+        "malware-analysis"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "host-header-attacks",
+      "description": "Host header attacks: routing, reset poisoning, cache confusion",
+      "related": [
+        "auth-bypass",
+        "web-exploitation",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "http-request-smuggling",
+      "description": "\"HTTP request smuggling: CL.TE, TE.CL, TE.TE desync, H2 downgrade, cache poisoning, queue theft\"",
+      "related": [
+        "web-exploitation",
+        "api-hacking",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "idor-methodology",
+      "description": "IDOR methodology: enumeration, GUID prediction, bulk test",
+      "related": [
+        "api-hacking",
+        "auth-bypass",
+        "websocket-realtime"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "infra-pentest",
+      "description": "\"Network/service pentest: enumeration, misconfigs, privesc, labs.\"",
+      "related": [
+        "recon-passive",
+        "web-exploitation",
+        "ctf-playbook"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "ios-advanced-reversing",
+      "description": "iOS reversing: Frida, ObjC hooks, IPA repack, keychain",
+      "related": [
+        "mobile-reversing",
+        "mobile-app-api",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "jailbreak-methodology",
+      "description": "Jailbreaks: cross-model techniques, defense analysis",
+      "related": [
+        "llm-app-pentest",
+        "rag-pipeline-attacks"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "jwt-deepdive",
+      "description": "Use when attacking JWT auth - kid, jku, cracking, claims.",
+      "related": [
+        "auth-bypass",
+        "password-attacks",
+        "api-hacking",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "kerberos-attacks",
+      "description": "Kerberos attacks - golden/silver tickets, delegation, AS-REP, PTT",
+      "related": [
+        "active-directory-lab",
+        "password-attacks",
+        "network-pivot",
+        "infra-pentest"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "kubernetes-rbac-abuse",
+      "description": "K8s RBAC abuse: escalation paths, node/proxy, admission",
+      "related": [
+        "container-escape",
+        "infra-pentest",
+        "network-pivot"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "linux-privesc-deepdive",
+      "description": "Linux privesc: SUID, sudo, cron, capabilities, LD_PRELOAD",
+      "related": [
+        "infra-pentest",
+        "rce-anything",
+        "network-pivot"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "llm-app-pentest",
+      "description": "\"LLM app pentest: prompt injection, jailbreaks, RAG leakage, tool abuse\"",
+      "related": [
+        "api-hacking",
+        "web-exploitation",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "malware-analysis",
+      "description": "\"Static/dynamic malware triage, unpacking, sandbox behavior, YARA rules.\"",
+      "related": [
+        "mobile-reversing",
+        "ctf-playbook"
+      ],
+      "handoffs": [
+        "firmware-iot",
+        "osint-deepdive",
+        "patch-diffing"
+      ]
+    },
+    {
+      "id": "mfa-bypass-advanced",
+      "description": "Deep MFA bypass testing: backup codes, push fatigue, state tampering, recovery flaws",
+      "related": [
+        "auth-bypass",
+        "api-hacking",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "mobile-app-api",
+      "description": "\"Mobile API interception: Frida + Burp setup, SSL pinning bypass, API testing\"",
+      "related": [
+        "mobile-reversing",
+        "api-hacking"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "mobile-reversing",
+      "description": "\"APK/IPA analysis: static unpacking, API endpoint extraction, tampering.\"",
+      "related": [
+        "api-hacking",
+        "ctf-playbook"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "network-pivot",
+      "description": "\"Pivoting and tunneling through lab networks: SSH, chisel, socat, proxies.\"",
+      "related": [
+        "infra-pentest",
+        "password-attacks"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "network-sniffing-lab",
+      "description": "Network sniffing: tcpdump/wireshark, ARP, traffic analysis",
+      "related": [
+        "network-pivot",
+        "infra-pentest",
+        "wireless-attacks",
+        "password-attacks"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "oauth-device-flow-abuse",
+      "description": "OAuth device flow abuse - code phishing, polling race, consent confusion",
+      "related": [
+        "auth-bypass",
+        "saml-oidc-deepdive",
+        "api-hacking",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "oauth-pre-account-takeover",
+      "description": "Pre-ATO OAuth email-merge, signup/verify ordering races, login CSRF",
+      "related": [
+        "auth-bypass",
+        "saml-oidc-deepdive",
+        "api-hacking",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "osint-deepdive",
+      "description": "\"Deep OSINT: people, domains, breach data correlation, social pivots.\"",
+      "related": [
+        "recon-passive"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "password-attacks",
+      "description": "\"Hash cracking, wordlists, credential testing on owned lab systems.\"",
+      "related": [
+        "infra-pentest",
+        "ctf-playbook"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "password-reset-poisoning",
+      "description": "\"Reset link poisoning: host header matrix, token capture, entropy, binding\"",
+      "related": [
+        "auth-bypass",
+        "host-header-attacks",
+        "api-hacking",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": [
+        "api-hacking",
+        "auth-bypass",
+        "bug-bounty-reporting",
+        "host-header-attacks"
+      ]
+    },
+    {
+      "id": "patch-diffing",
+      "description": "Patch diffing: 1-day hunting via BinDiff/Diaphora",
+      "related": [
+        "ctf-playbook",
+        "rce-anything",
+        "malware-analysis"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "pdf-export-attacks",
+      "description": "\"PDF/image/office export attacks: SSRF, HTML injection, local file read, RCE\"",
+      "related": [
+        "ssrf-cloud-deepdive",
+        "web-exploitation",
+        "rce-anything",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": [
+        "api-hacking",
+        "bug-bounty-reporting",
+        "cloud-sec",
+        "infra-pentest",
+        "password-attacks",
+        "rce-anything",
+        "ssrf-cloud-deepdive"
+      ]
+    },
+    {
+      "id": "prototype-pollution",
+      "description": "Prototype pollution: client/server, merge gadget chains to RCE",
+      "related": [
+        "xss-deepdive",
+        "rce-anything",
+        "api-hacking",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "proxychains-socks-mastery",
+      "description": "\"Socks/proxy chains: multi-hop, dynamic/reverse, DNS tunnels\"",
+      "related": [
+        "network-pivot",
+        "infra-pentest",
+        "ssh-misconfig"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "quantum-crypto-awareness",
+      "description": "Post-quantum: migration impact, harvest-now-decrypt-later",
+      "related": [
+        "ctf-playbook",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "race-condition",
+      "description": "\"Race conditions: TOCTOU, limit overrun in payments, coupons, API quotas\"",
+      "related": [
+        "api-hacking",
+        "web-exploitation",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "rag-pipeline-attacks",
+      "description": "\"Attack RAG pipelines: poisoning, retrieval hijack, tenant leakage.\"",
+      "related": [
+        "llm-app-pentest",
+        "api-hacking",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "rate-limit-bypass",
+      "description": "Rate limit bypass: headers, IP rotation, proof for triagers",
+      "related": [
+        "race-condition",
+        "api-hacking",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "rce-anything",
+      "description": "\"RCE hunting: injection, SSTI, webshell, deserialization, EL, upload chains\"",
+      "related": [
+        "web-exploitation",
+        "deserialization",
+        "ssrf-cloud-deepdive",
+        "infra-pentest"
+      ],
+      "handoffs": [
+        "bug-bounty-reporting",
+        "infra-pentest",
+        "network-pivot",
+        "password-attacks"
+      ]
+    },
+    {
+      "id": "react-native-flutter-deepdive",
+      "description": "\"RN/Flutter: Hermes/JSC bundle, snapshots, API extraction\"",
+      "related": [
+        "mobile-reversing",
+        "mobile-app-api",
+        "api-hacking"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "recon-passive",
+      "description": "\"Passive recon and attack-surface mapping.\"",
+      "related": [
+        "web-exploitation",
+        "infra-pentest"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "report-writing-mastery",
+      "description": "Severity craft, triage appeals, duplicate defense for bounty reports.",
+      "related": [
+        "bug-bounty-reporting",
+        "duplicate-triage",
+        "bug-bounty-recon"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "rop-techniques",
+      "description": "\"ROP: gadget hunting, chain building, ROPgadget workflow\"",
+      "related": [
+        "ctf-playbook",
+        "infra-pentest"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "rust-binary-analysis",
+      "description": "Rust binary analysis: monomorphization noise, decompile",
+      "related": [
+        "malware-analysis",
+        "ctf-playbook",
+        "firmware-iot"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "saml-oidc-deepdive",
+      "description": "\"SAML/OIDC attacks: signature wrapping, XXE, RelayState, SLO\"",
+      "related": [
+        "auth-bypass",
+        "api-hacking",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "serverless-abuse",
+      "description": "Serverless abuse: Lambda, event tampering, gateway flaws",
+      "related": [
+        "ssrf-cloud-deepdive",
+        "api-hacking",
+        "cloud-sec"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "session-management-deepdive",
+      "description": "\"Session security deepdive: token entropy, fixation, invalidation, rotation, cookies\"",
+      "related": [
+        "auth-bypass",
+        "api-hacking",
+        "web-exploitation",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": [
+        "api-hacking",
+        "auth-bypass",
+        "bug-bounty-reporting",
+        "password-attacks",
+        "web-exploitation"
+      ]
+    },
+    {
+      "id": "sqli-deepdive",
+      "description": "\"SQLi deep dive: blind/OOB, WAF bypass, second-order, NoSQL, sqlmap tamers\"",
+      "related": [
+        "web-exploitation",
+        "api-hacking",
+        "password-attacks",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": [
+        "api-hacking",
+        "bug-bounty-reporting",
+        "infra-pentest",
+        "password-attacks",
+        "rce-anything"
+      ]
+    },
+    {
+      "id": "ssh-misconfig",
+      "description": "\"SSH misconfig: weak algos, authorized_keys abuse, agent fwd\"",
+      "related": [
+        "infra-pentest",
+        "network-pivot",
+        "password-attacks"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "sso-token-confusion",
+      "description": "Cross-IdP SSO token confusion: replay, audience, SAML",
+      "related": [
+        "auth-bypass",
+        "saml-oidc-deepdive",
+        "api-hacking",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "ssrf-cloud-deepdive",
+      "description": "\"Deep SSRF: cloud metadata (169.254.169.254), filter bypass, RCE chaining\"",
+      "related": [
+        "web-exploitation",
+        "cloud-sec",
+        "api-hacking"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "subdomain-takeover",
+      "description": "\"Dangling CNAME/subdomain takeover: dig, fingerprints, nuclei, proof\"",
+      "related": [
+        "osint-deepdive",
+        "cloud-sec",
+        "bug-bounty-recon",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "swagger-openapi-automation",
+      "description": "OpenAPI automation: doc-driven test plans, schema fuzz",
+      "related": [
+        "api-hacking",
+        "graphql-deepdive",
+        "burp-automation"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "terraform-state-abuse",
+      "description": "Terraform abuse: state secrets, backend misconfig, plan injection",
+      "related": [
+        "dependency-supply-chain",
+        "cicd-pipeline-sec",
+        "cloud-sec"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "threat-modeling",
+      "description": "Threat modeling: STRIDE/LINDDUN, attack trees, gap analysis playbook",
+      "related": [
+        "bug-bounty-recon",
+        "bug-bounty-reporting",
+        "llm-app-pentest"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "voice-cloning-deepfake-attacks",
+      "description": "\"Voice/deepfake: cloning pipeline, detection, defense demo\"",
+      "related": [
+        "llm-app-pentest",
+        "malware-analysis"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "vpn-pivot-advanced",
+      "description": "VPN abuse: OpenVPN/WireGuard, split-tunnel, deeper pivoting",
+      "related": [
+        "network-pivot",
+        "infra-pentest",
+        "ssh-misconfig"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "waf-evasion-methodology",
+      "description": "General WAF/IPS evasion methodology fingerprint, obfuscation, parser abuse",
+      "related": [
+        "web-exploitation",
+        "sqli-deepdive",
+        "xss-deepdive"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "web-cache-deception",
+      "description": "Cache deception: path confusion, sensitive data caching",
+      "related": [
+        "cache-poisoning",
+        "host-header-attacks",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "web-exploitation",
+      "description": "\"Hands-on web vuln testing (XSS/SQLi/IDOR/SSRF) on target apps.\"",
+      "related": [
+        "recon-passive",
+        "infra-pentest"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "web3-smart-contract",
+      "description": "\"EVM smart contract auditing: reentrancy, overflow, access control, flash loans.\"",
+      "related": [
+        "web-exploitation",
+        "ctf-playbook"
+      ],
+      "handoffs": [
+        "api-hacking",
+        "bug-bounty-reporting",
+        "ctf-playbook"
+      ]
+    },
+    {
+      "id": "webauthn-passkey-attacks",
+      "description": "WebAuthn/passkey edge cases: origin binding, attestation, RP ID",
+      "related": [
+        "auth-bypass",
+        "session-management-deepdive",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "websocket-realtime",
+      "description": "\"WebSocket security: CSWSH, origin bypass, message tampering, pub/sub abuse\"",
+      "related": [
+        "api-hacking",
+        "web-exploitation",
+        "burp-automation",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": [
+        "api-hacking",
+        "bug-bounty-reporting",
+        "xss-deepdive"
+      ]
+    },
+    {
+      "id": "windows-privesc-deepdive",
+      "description": "Windows privilege escalation enumeration, service/UAC/token/DLL attacks",
+      "related": [
+        "infra-pentest",
+        "network-pivot",
+        "password-attacks"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "wireless-attacks",
+      "description": "\"WiFi lab attacks: monitor mode, handshakes, WPA cracking, evil twin.\"",
+      "related": [
+        "password-attacks",
+        "infra-pentest"
+      ],
+      "handoffs": [
+        "bug-bounty-reporting",
+        "network-pivot",
+        "password-attacks"
+      ]
+    },
+    {
+      "id": "xss-deepdive",
+      "description": "\"XSS deep dive: DOM clobbering, CSP bypass, mXSS, gadget hunting, sink tracing\"",
+      "related": [
+        "web-exploitation",
+        "api-hacking",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": [
+        "api-hacking",
+        "bug-bounty-reporting",
+        "infra-pentest",
+        "password-attacks"
+      ]
+    },
+    {
+      "id": "xxe-deepdive",
+      "description": "XXE exploitation: OOB exfil, blind, file read, php wrappers, DOCX/SVG",
+      "related": [
+        "ssrf-cloud-deepdive",
+        "pdf-export-attacks",
+        "rce-anything",
+        "bug-bounty-reporting"
+      ],
+      "handoffs": []
+    },
+    {
+      "id": "binary-cracking",
+      "description": "Crack desktop native binaries - license checks, keygens, patching",
+      "related": [
+        "heap-exploitation-basics",
+        "patch-diffing",
+        "dotnet-reversing",
+        "mobile-reversing"
+      ],
+      "handoffs": [
+        "andoff",
+        "emory-corruption",
+        "angle",
+        "on",
+        "the",
+        "same",
+        "binary",
+        "heap",
+        "smash",
+        "heap-exploitation-basics",
+        "ompare",
+        "patched",
+        "vs",
+        "vendor-fixed",
+        "builds",
+        "to",
+        "find",
+        "the",
+        "protection",
+        "change",
+        "patch-diffing"
+      ]
+    },
+    {
+      "id": "anti-reversing-bypass",
+      "description": "Bypass anti-debug, anti-dump, integrity and VM checks.",
+      "related": [],
+      "handoffs": [
+        "andoff",
+        "binary-cracking",
+        "after",
+        "unpacking",
+        "license",
+        "key",
+        "checks",
+        "and",
+        "keygen",
+        "targets",
+        "ghidra-decompiler-mastery",
+        "deep",
+        "static",
+        "analysis",
+        "of",
+        "the",
+        "now-clean",
+        "dump",
+        "virtualized",
+        "function",
+        "triage",
+        "mobile-reversing",
+        "deeper",
+        "ndroid",
+        "extraction",
+        "once",
+        "detection",
+        "is",
+        "neutralized"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "account-recovery-abuse",
+      "to": "auth-bypass",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "account-recovery-abuse",
+      "to": "osint-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "account-recovery-abuse",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "active-directory-lab",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "active-directory-lab",
+      "to": "password-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "active-directory-lab",
+      "to": "network-pivot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "active-directory-lab",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "adcs-attacks",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "adcs-attacks",
+      "to": "kerberos-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "adcs-attacks",
+      "to": "password-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "adversarial-ml-basics",
+      "to": "llm-app-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "adversarial-ml-basics",
+      "to": "dependency-supply-chain",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "adversarial-ml-basics",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "agent-tool-abuse",
+      "to": "llm-app-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "agent-tool-abuse",
+      "to": "dependency-supply-chain",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "agent-tool-abuse",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "android-keystore-abuse",
+      "to": "mobile-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "android-keystore-abuse",
+      "to": "mobile-app-api",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "android-keystore-abuse",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "api-hacking",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "api-hacking",
+      "to": "recon-passive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "auth-bypass",
+      "to": "api-hacking",
+      "type": "handoff",
+      "condition": "after completing auth-bypass on this surface"
+    },
+    {
+      "from": "auth-bypass",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing auth-bypass on this surface"
+    },
+    {
+      "from": "auth-bypass",
+      "to": "infra-pentest",
+      "type": "handoff",
+      "condition": "after completing auth-bypass on this surface"
+    },
+    {
+      "from": "auth-bypass",
+      "to": "password-attacks",
+      "type": "handoff",
+      "condition": "after completing auth-bypass on this surface"
+    },
+    {
+      "from": "auth-bypass",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "auth-bypass",
+      "to": "osint-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "aws-privilege-escalation",
+      "to": "cloud-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "aws-privilege-escalation",
+      "to": "ssrf-cloud-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "aws-privilege-escalation",
+      "to": "container-escape",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "aws-privilege-escalation",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "azure-privilege-escalation",
+      "to": "cloud-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "azure-privilege-escalation",
+      "to": "ssrf-cloud-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "azure-privilege-escalation",
+      "to": "container-escape",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "backup-artifacts-hunting",
+      "to": "osint-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "backup-artifacts-hunting",
+      "to": "cloud-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "backup-artifacts-hunting",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "backup-artifacts-hunting",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "browser-extension-hacking",
+      "to": "mobile-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "browser-extension-hacking",
+      "to": "xss-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "browser-extension-hacking",
+      "to": "osint-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "bug-bounty-recon",
+      "to": "recon-passive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "bug-bounty-recon",
+      "to": "osint-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "bug-bounty-recon",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "bug-bounty-reporting",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing bug-bounty-reporting on this surface"
+    },
+    {
+      "from": "bug-bounty-reporting",
+      "to": "duplicate-triage",
+      "type": "handoff",
+      "condition": "after completing bug-bounty-reporting on this surface"
+    },
+    {
+      "from": "bug-bounty-reporting",
+      "to": "report-writing-mastery",
+      "type": "handoff",
+      "condition": "after completing bug-bounty-reporting on this surface"
+    },
+    {
+      "from": "burp-automation",
+      "to": "api-hacking",
+      "type": "handoff",
+      "condition": "after completing burp-automation on this surface"
+    },
+    {
+      "from": "burp-automation",
+      "to": "auth-bypass",
+      "type": "handoff",
+      "condition": "after completing burp-automation on this surface"
+    },
+    {
+      "from": "burp-automation",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing burp-automation on this surface"
+    },
+    {
+      "from": "burp-automation",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cache-poisoning",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cache-poisoning",
+      "to": "host-header-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cache-poisoning",
+      "to": "xss-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cache-poisoning",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "captcha-bypass",
+      "to": "auth-bypass",
+      "type": "handoff",
+      "condition": "after completing captcha-bypass on this surface"
+    },
+    {
+      "from": "captcha-bypass",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing captcha-bypass on this surface"
+    },
+    {
+      "from": "captcha-bypass",
+      "to": "mfa-bypass-advanced",
+      "type": "handoff",
+      "condition": "after completing captcha-bypass on this surface"
+    },
+    {
+      "from": "captcha-bypass",
+      "to": "rate-limit-bypass",
+      "type": "handoff",
+      "condition": "after completing captcha-bypass on this surface"
+    },
+    {
+      "from": "captcha-bypass",
+      "to": "waf-evasion-methodology",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "captcha-bypass",
+      "to": "llm-app-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cicd-pipeline-sec",
+      "to": "dependency-supply-chain",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cicd-pipeline-sec",
+      "to": "cloud-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cicd-pipeline-sec",
+      "to": "osint-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cloud-metadata-deepdive",
+      "to": "ssrf-cloud-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cloud-metadata-deepdive",
+      "to": "aws-privilege-escalation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cloud-metadata-deepdive",
+      "to": "cloud-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cloud-sec",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cloud-sec",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cloud-sec",
+      "to": "osint-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cloud-storage-exploitation",
+      "to": "cloud-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cloud-storage-exploitation",
+      "to": "subdomain-takeover",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cloud-storage-exploitation",
+      "to": "osint-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cloud-storage-exploitation",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "container-escape",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing container-escape on this surface"
+    },
+    {
+      "from": "container-escape",
+      "to": "cloud-sec",
+      "type": "handoff",
+      "condition": "after completing container-escape on this surface"
+    },
+    {
+      "from": "container-escape",
+      "to": "infra-pentest",
+      "type": "handoff",
+      "condition": "after completing container-escape on this surface"
+    },
+    {
+      "from": "container-escape",
+      "to": "network-pivot",
+      "type": "handoff",
+      "condition": "after completing container-escape on this surface"
+    },
+    {
+      "from": "container-escape",
+      "to": "rce-anything",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cors-misconfig",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cors-misconfig",
+      "to": "xss-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cors-misconfig",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "cors-misconfig",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "crlf-injection",
+      "to": "host-header-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "crlf-injection",
+      "to": "cache-poisoning",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "crlf-injection",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "crypto-attacks",
+      "to": "password-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "crypto-attacks",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "crypto-attacks",
+      "to": "web3-smart-contract",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "csp-bypass-advanced",
+      "to": "xss-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "csp-bypass-advanced",
+      "to": "websocket-realtime",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "csp-bypass-advanced",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ctf-playbook",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ctf-playbook",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "database-exploitation",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "database-exploitation",
+      "to": "sqli-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "database-exploitation",
+      "to": "rce-anything",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "database-exploitation",
+      "to": "network-pivot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "dependency-supply-chain",
+      "to": "cicd-pipeline-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "dependency-supply-chain",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "deserialization",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "deserialization",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "deserialization",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "dotnet-reversing",
+      "to": "malware-analysis",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "dotnet-reversing",
+      "to": "deserialization",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "dotnet-reversing",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "duplicate-triage",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "duplicate-triage",
+      "to": "bug-bounty-recon",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "duplicate-triage",
+      "to": "osint-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "electron-app-hacking",
+      "to": "mobile-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "electron-app-hacking",
+      "to": "dependency-supply-chain",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "electron-app-hacking",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "file-upload-deepdive",
+      "to": "rce-anything",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "file-upload-deepdive",
+      "to": "pdf-export-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "file-upload-deepdive",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "file-upload-deepdive",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "firewall-evation-basics",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "firewall-evation-basics",
+      "to": "network-pivot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "firewall-evation-basics",
+      "to": "wireless-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "firmware-iot",
+      "to": "dependency-supply-chain",
+      "type": "handoff",
+      "condition": "after completing firmware-iot on this surface"
+    },
+    {
+      "from": "firmware-iot",
+      "to": "password-attacks",
+      "type": "handoff",
+      "condition": "after completing firmware-iot on this surface"
+    },
+    {
+      "from": "firmware-iot",
+      "to": "web-exploitation",
+      "type": "handoff",
+      "condition": "after completing firmware-iot on this surface"
+    },
+    {
+      "from": "firmware-iot",
+      "to": "mobile-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "firmware-iot",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "firmware-iot",
+      "to": "malware-analysis",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "fuzzing-methodology",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "fuzzing-methodology",
+      "to": "dotnet-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "fuzzing-methodology",
+      "to": "malware-analysis",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "gcp-misconfig",
+      "to": "cloud-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "gcp-misconfig",
+      "to": "ssrf-cloud-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "gcp-misconfig",
+      "to": "container-escape",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ghidra-decompiler-mastery",
+      "to": "malware-analysis",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ghidra-decompiler-mastery",
+      "to": "firmware-iot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ghidra-decompiler-mastery",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "go-binary-analysis",
+      "to": "malware-analysis",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "go-binary-analysis",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "go-binary-analysis",
+      "to": "firmware-iot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "graphql-deepdive",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "graphql-deepdive",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "graphql-deepdive",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "heap-exploitation-basics",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "heap-exploitation-basics",
+      "to": "rce-anything",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "heap-exploitation-basics",
+      "to": "malware-analysis",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "host-header-attacks",
+      "to": "auth-bypass",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "host-header-attacks",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "host-header-attacks",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "http-request-smuggling",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "http-request-smuggling",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "http-request-smuggling",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "idor-methodology",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "idor-methodology",
+      "to": "auth-bypass",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "idor-methodology",
+      "to": "websocket-realtime",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "infra-pentest",
+      "to": "recon-passive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "infra-pentest",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "infra-pentest",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ios-advanced-reversing",
+      "to": "mobile-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ios-advanced-reversing",
+      "to": "mobile-app-api",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ios-advanced-reversing",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "jailbreak-methodology",
+      "to": "llm-app-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "jailbreak-methodology",
+      "to": "rag-pipeline-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "jwt-deepdive",
+      "to": "auth-bypass",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "jwt-deepdive",
+      "to": "password-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "jwt-deepdive",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "jwt-deepdive",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "kerberos-attacks",
+      "to": "active-directory-lab",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "kerberos-attacks",
+      "to": "password-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "kerberos-attacks",
+      "to": "network-pivot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "kerberos-attacks",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "kubernetes-rbac-abuse",
+      "to": "container-escape",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "kubernetes-rbac-abuse",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "kubernetes-rbac-abuse",
+      "to": "network-pivot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "linux-privesc-deepdive",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "linux-privesc-deepdive",
+      "to": "rce-anything",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "linux-privesc-deepdive",
+      "to": "network-pivot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "llm-app-pentest",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "llm-app-pentest",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "llm-app-pentest",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "malware-analysis",
+      "to": "firmware-iot",
+      "type": "handoff",
+      "condition": "after completing malware-analysis on this surface"
+    },
+    {
+      "from": "malware-analysis",
+      "to": "osint-deepdive",
+      "type": "handoff",
+      "condition": "after completing malware-analysis on this surface"
+    },
+    {
+      "from": "malware-analysis",
+      "to": "patch-diffing",
+      "type": "handoff",
+      "condition": "after completing malware-analysis on this surface"
+    },
+    {
+      "from": "malware-analysis",
+      "to": "mobile-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "malware-analysis",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "mfa-bypass-advanced",
+      "to": "auth-bypass",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "mfa-bypass-advanced",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "mfa-bypass-advanced",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "mobile-app-api",
+      "to": "mobile-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "mobile-app-api",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "mobile-reversing",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "mobile-reversing",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "network-pivot",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "network-pivot",
+      "to": "password-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "network-sniffing-lab",
+      "to": "network-pivot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "network-sniffing-lab",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "network-sniffing-lab",
+      "to": "wireless-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "network-sniffing-lab",
+      "to": "password-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "oauth-device-flow-abuse",
+      "to": "auth-bypass",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "oauth-device-flow-abuse",
+      "to": "saml-oidc-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "oauth-device-flow-abuse",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "oauth-device-flow-abuse",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "oauth-pre-account-takeover",
+      "to": "auth-bypass",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "oauth-pre-account-takeover",
+      "to": "saml-oidc-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "oauth-pre-account-takeover",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "oauth-pre-account-takeover",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "osint-deepdive",
+      "to": "recon-passive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "password-attacks",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "password-attacks",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "password-reset-poisoning",
+      "to": "api-hacking",
+      "type": "handoff",
+      "condition": "after completing password-reset-poisoning on this surface"
+    },
+    {
+      "from": "password-reset-poisoning",
+      "to": "auth-bypass",
+      "type": "handoff",
+      "condition": "after completing password-reset-poisoning on this surface"
+    },
+    {
+      "from": "password-reset-poisoning",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing password-reset-poisoning on this surface"
+    },
+    {
+      "from": "password-reset-poisoning",
+      "to": "host-header-attacks",
+      "type": "handoff",
+      "condition": "after completing password-reset-poisoning on this surface"
+    },
+    {
+      "from": "patch-diffing",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "patch-diffing",
+      "to": "rce-anything",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "patch-diffing",
+      "to": "malware-analysis",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "pdf-export-attacks",
+      "to": "api-hacking",
+      "type": "handoff",
+      "condition": "after completing pdf-export-attacks on this surface"
+    },
+    {
+      "from": "pdf-export-attacks",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing pdf-export-attacks on this surface"
+    },
+    {
+      "from": "pdf-export-attacks",
+      "to": "cloud-sec",
+      "type": "handoff",
+      "condition": "after completing pdf-export-attacks on this surface"
+    },
+    {
+      "from": "pdf-export-attacks",
+      "to": "infra-pentest",
+      "type": "handoff",
+      "condition": "after completing pdf-export-attacks on this surface"
+    },
+    {
+      "from": "pdf-export-attacks",
+      "to": "password-attacks",
+      "type": "handoff",
+      "condition": "after completing pdf-export-attacks on this surface"
+    },
+    {
+      "from": "pdf-export-attacks",
+      "to": "rce-anything",
+      "type": "handoff",
+      "condition": "after completing pdf-export-attacks on this surface"
+    },
+    {
+      "from": "pdf-export-attacks",
+      "to": "ssrf-cloud-deepdive",
+      "type": "handoff",
+      "condition": "after completing pdf-export-attacks on this surface"
+    },
+    {
+      "from": "pdf-export-attacks",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "prototype-pollution",
+      "to": "xss-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "prototype-pollution",
+      "to": "rce-anything",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "prototype-pollution",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "prototype-pollution",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "proxychains-socks-mastery",
+      "to": "network-pivot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "proxychains-socks-mastery",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "proxychains-socks-mastery",
+      "to": "ssh-misconfig",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "quantum-crypto-awareness",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "quantum-crypto-awareness",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "race-condition",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "race-condition",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "race-condition",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rag-pipeline-attacks",
+      "to": "llm-app-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rag-pipeline-attacks",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rag-pipeline-attacks",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rate-limit-bypass",
+      "to": "race-condition",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rate-limit-bypass",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rate-limit-bypass",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rce-anything",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing rce-anything on this surface"
+    },
+    {
+      "from": "rce-anything",
+      "to": "infra-pentest",
+      "type": "handoff",
+      "condition": "after completing rce-anything on this surface"
+    },
+    {
+      "from": "rce-anything",
+      "to": "network-pivot",
+      "type": "handoff",
+      "condition": "after completing rce-anything on this surface"
+    },
+    {
+      "from": "rce-anything",
+      "to": "password-attacks",
+      "type": "handoff",
+      "condition": "after completing rce-anything on this surface"
+    },
+    {
+      "from": "rce-anything",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rce-anything",
+      "to": "deserialization",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rce-anything",
+      "to": "ssrf-cloud-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "react-native-flutter-deepdive",
+      "to": "mobile-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "react-native-flutter-deepdive",
+      "to": "mobile-app-api",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "react-native-flutter-deepdive",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "recon-passive",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "recon-passive",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "report-writing-mastery",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "report-writing-mastery",
+      "to": "duplicate-triage",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "report-writing-mastery",
+      "to": "bug-bounty-recon",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rop-techniques",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rop-techniques",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rust-binary-analysis",
+      "to": "malware-analysis",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rust-binary-analysis",
+      "to": "ctf-playbook",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "rust-binary-analysis",
+      "to": "firmware-iot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "saml-oidc-deepdive",
+      "to": "auth-bypass",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "saml-oidc-deepdive",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "saml-oidc-deepdive",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "serverless-abuse",
+      "to": "ssrf-cloud-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "serverless-abuse",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "serverless-abuse",
+      "to": "cloud-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "session-management-deepdive",
+      "to": "api-hacking",
+      "type": "handoff",
+      "condition": "after completing session-management-deepdive on this surface"
+    },
+    {
+      "from": "session-management-deepdive",
+      "to": "auth-bypass",
+      "type": "handoff",
+      "condition": "after completing session-management-deepdive on this surface"
+    },
+    {
+      "from": "session-management-deepdive",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing session-management-deepdive on this surface"
+    },
+    {
+      "from": "session-management-deepdive",
+      "to": "password-attacks",
+      "type": "handoff",
+      "condition": "after completing session-management-deepdive on this surface"
+    },
+    {
+      "from": "session-management-deepdive",
+      "to": "web-exploitation",
+      "type": "handoff",
+      "condition": "after completing session-management-deepdive on this surface"
+    },
+    {
+      "from": "sqli-deepdive",
+      "to": "api-hacking",
+      "type": "handoff",
+      "condition": "after completing sqli-deepdive on this surface"
+    },
+    {
+      "from": "sqli-deepdive",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing sqli-deepdive on this surface"
+    },
+    {
+      "from": "sqli-deepdive",
+      "to": "infra-pentest",
+      "type": "handoff",
+      "condition": "after completing sqli-deepdive on this surface"
+    },
+    {
+      "from": "sqli-deepdive",
+      "to": "password-attacks",
+      "type": "handoff",
+      "condition": "after completing sqli-deepdive on this surface"
+    },
+    {
+      "from": "sqli-deepdive",
+      "to": "rce-anything",
+      "type": "handoff",
+      "condition": "after completing sqli-deepdive on this surface"
+    },
+    {
+      "from": "sqli-deepdive",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ssh-misconfig",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ssh-misconfig",
+      "to": "network-pivot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ssh-misconfig",
+      "to": "password-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "sso-token-confusion",
+      "to": "auth-bypass",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "sso-token-confusion",
+      "to": "saml-oidc-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "sso-token-confusion",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "sso-token-confusion",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ssrf-cloud-deepdive",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ssrf-cloud-deepdive",
+      "to": "cloud-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "ssrf-cloud-deepdive",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "subdomain-takeover",
+      "to": "osint-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "subdomain-takeover",
+      "to": "cloud-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "subdomain-takeover",
+      "to": "bug-bounty-recon",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "subdomain-takeover",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "swagger-openapi-automation",
+      "to": "api-hacking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "swagger-openapi-automation",
+      "to": "graphql-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "swagger-openapi-automation",
+      "to": "burp-automation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "terraform-state-abuse",
+      "to": "dependency-supply-chain",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "terraform-state-abuse",
+      "to": "cicd-pipeline-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "terraform-state-abuse",
+      "to": "cloud-sec",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "threat-modeling",
+      "to": "bug-bounty-recon",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "threat-modeling",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "threat-modeling",
+      "to": "llm-app-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "voice-cloning-deepfake-attacks",
+      "to": "llm-app-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "voice-cloning-deepfake-attacks",
+      "to": "malware-analysis",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "vpn-pivot-advanced",
+      "to": "network-pivot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "vpn-pivot-advanced",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "vpn-pivot-advanced",
+      "to": "ssh-misconfig",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "waf-evasion-methodology",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "waf-evasion-methodology",
+      "to": "sqli-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "waf-evasion-methodology",
+      "to": "xss-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "web-cache-deception",
+      "to": "cache-poisoning",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "web-cache-deception",
+      "to": "host-header-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "web-cache-deception",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "web-exploitation",
+      "to": "recon-passive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "web-exploitation",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "web3-smart-contract",
+      "to": "api-hacking",
+      "type": "handoff",
+      "condition": "after completing web3-smart-contract on this surface"
+    },
+    {
+      "from": "web3-smart-contract",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing web3-smart-contract on this surface"
+    },
+    {
+      "from": "web3-smart-contract",
+      "to": "ctf-playbook",
+      "type": "handoff",
+      "condition": "after completing web3-smart-contract on this surface"
+    },
+    {
+      "from": "web3-smart-contract",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "webauthn-passkey-attacks",
+      "to": "auth-bypass",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "webauthn-passkey-attacks",
+      "to": "session-management-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "webauthn-passkey-attacks",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "websocket-realtime",
+      "to": "api-hacking",
+      "type": "handoff",
+      "condition": "after completing websocket-realtime on this surface"
+    },
+    {
+      "from": "websocket-realtime",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing websocket-realtime on this surface"
+    },
+    {
+      "from": "websocket-realtime",
+      "to": "xss-deepdive",
+      "type": "handoff",
+      "condition": "after completing websocket-realtime on this surface"
+    },
+    {
+      "from": "websocket-realtime",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "websocket-realtime",
+      "to": "burp-automation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "windows-privesc-deepdive",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "windows-privesc-deepdive",
+      "to": "network-pivot",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "windows-privesc-deepdive",
+      "to": "password-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "wireless-attacks",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing wireless-attacks on this surface"
+    },
+    {
+      "from": "wireless-attacks",
+      "to": "network-pivot",
+      "type": "handoff",
+      "condition": "after completing wireless-attacks on this surface"
+    },
+    {
+      "from": "wireless-attacks",
+      "to": "password-attacks",
+      "type": "handoff",
+      "condition": "after completing wireless-attacks on this surface"
+    },
+    {
+      "from": "wireless-attacks",
+      "to": "infra-pentest",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "xss-deepdive",
+      "to": "api-hacking",
+      "type": "handoff",
+      "condition": "after completing xss-deepdive on this surface"
+    },
+    {
+      "from": "xss-deepdive",
+      "to": "bug-bounty-reporting",
+      "type": "handoff",
+      "condition": "after completing xss-deepdive on this surface"
+    },
+    {
+      "from": "xss-deepdive",
+      "to": "infra-pentest",
+      "type": "handoff",
+      "condition": "after completing xss-deepdive on this surface"
+    },
+    {
+      "from": "xss-deepdive",
+      "to": "password-attacks",
+      "type": "handoff",
+      "condition": "after completing xss-deepdive on this surface"
+    },
+    {
+      "from": "xss-deepdive",
+      "to": "web-exploitation",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "xxe-deepdive",
+      "to": "ssrf-cloud-deepdive",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "xxe-deepdive",
+      "to": "pdf-export-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "xxe-deepdive",
+      "to": "rce-anything",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "xxe-deepdive",
+      "to": "bug-bounty-reporting",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "binary-cracking",
+      "to": "heap-exploitation-basics",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "binary-cracking",
+      "to": "patch-diffing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "binary-cracking",
+      "to": "dotnet-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "binary-cracking",
+      "to": "mobile-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "binary-cracking",
+      "to": "heap-exploitation-basics",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "binary-cracking",
+      "to": "patch-diffing",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "anti-reversing-bypass",
+      "to": "binary-cracking",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "anti-reversing-bypass",
+      "to": "ghidra-decompiler-mastery",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "anti-reversing-bypass",
+      "to": "mobile-reversing",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    }
+  ]
 }
