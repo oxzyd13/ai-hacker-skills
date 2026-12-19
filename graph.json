@@ -3,8 +3,8 @@
     "repo": "ai-hacker-skills",
     "author": "0xzyd",
     "note": "Auto-generated from Handoff sections + related_skills.",
-    "node_count": 103,
-    "edge_count": 349
+    "node_count": 106,
+    "edge_count": 368
   },
   "nodes": [
     {
@@ -1169,6 +1169,143 @@
         "detection",
         "is",
         "neutralized"
+      ]
+    },
+    {
+      "id": "license-keygen-logic",
+      "description": "Recover serial/license algorithms and write working keygens",
+      "related": [
+        "binary-cracking",
+        "ghidra-decompiler-mastery",
+        "crypto-attacks"
+      ],
+      "handoffs": [
+        "andoff",
+        "binary-cracking",
+        "generic",
+        "patching",
+        "unpacking",
+        "and",
+        "bypass",
+        "when",
+        "keygen",
+        "is",
+        "impossible",
+        "online",
+        "check",
+        "external",
+        "salt",
+        "or",
+        "unnecessary",
+        "ghidra-decompiler-mastery",
+        "deep",
+        "decompiler",
+        "workflow",
+        "for",
+        "opaque",
+        "validation",
+        "routines",
+        "crypto-attacks",
+        "custom",
+        "hashes",
+        "block",
+        "ciphers",
+        "or",
+        "signature",
+        "schemes",
+        "inside",
+        "the",
+        "license",
+        "format"
+      ]
+    },
+    {
+      "id": "game-cheat-reversing",
+      "description": "Game memory hacking, entity lists, ESP overlays, anticheat evasion",
+      "related": [
+        "heap-exploitation-basics",
+        "anti-reversing-bypass",
+        "binary-cracking"
+      ],
+      "handoffs": [
+        "andoff",
+        "anticheat",
+        "blocks",
+        "usermode",
+        "access",
+        "or",
+        "strips",
+        "handles",
+        "anti-reversing-bypass",
+        "for",
+        "anti-debug",
+        "integrity-check",
+        "neutralization",
+        "need",
+        "code",
+        "caves",
+        "or",
+        "deeper",
+        "memory-corruption",
+        "technique",
+        "heap-exploitation-basics",
+        "rop-techniques",
+        "goal",
+        "is",
+        "license",
+        "cracking",
+        "rather",
+        "than",
+        "game",
+        "internals",
+        "binary-cracking"
+      ]
+    },
+    {
+      "id": "mobile-crack-frida",
+      "description": "Frida runtime hooking to bypass Android license gates",
+      "related": [
+        "mobile-reversing",
+        "mobile-app-api",
+        "ios-advanced-reversing"
+      ],
+      "handoffs": [
+        "andoff",
+        "eed",
+        "the",
+        "app",
+        "to",
+        "also",
+        "accept",
+        "forged",
+        "server",
+        "entitlements",
+        "end-to-end",
+        "and",
+        "to",
+        "mobile-app-api",
+        "interception",
+        "and",
+        "replay",
+        "target",
+        "and",
+        "to",
+        "ios-advanced-reversing",
+        "rida",
+        "on",
+        "ydia",
+        "ubstrate",
+        "etection",
+        "was",
+        "the",
+        "blocker",
+        "anti-",
+        "rida",
+        "anti-root",
+        "obfuscation",
+        "and",
+        "to",
+        "anti-reversing-bypass"
       ]
     }
   ],
@@ -3264,6 +3401,120 @@
     {
       "from": "anti-reversing-bypass",
       "to": "mobile-reversing",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "license-keygen-logic",
+      "to": "binary-cracking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "license-keygen-logic",
+      "to": "ghidra-decompiler-mastery",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "license-keygen-logic",
+      "to": "crypto-attacks",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "license-keygen-logic",
+      "to": "binary-cracking",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "license-keygen-logic",
+      "to": "ghidra-decompiler-mastery",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "license-keygen-logic",
+      "to": "crypto-attacks",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "game-cheat-reversing",
+      "to": "heap-exploitation-basics",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "game-cheat-reversing",
+      "to": "anti-reversing-bypass",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "game-cheat-reversing",
+      "to": "binary-cracking",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "game-cheat-reversing",
+      "to": "anti-reversing-bypass",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "game-cheat-reversing",
+      "to": "heap-exploitation-basics",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "game-cheat-reversing",
+      "to": "rop-techniques",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "game-cheat-reversing",
+      "to": "binary-cracking",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "mobile-crack-frida",
+      "to": "mobile-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "mobile-crack-frida",
+      "to": "mobile-app-api",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "mobile-crack-frida",
+      "to": "ios-advanced-reversing",
+      "type": "related",
+      "condition": "same surface / supporting skill"
+    },
+    {
+      "from": "mobile-crack-frida",
+      "to": "mobile-app-api",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "mobile-crack-frida",
+      "to": "ios-advanced-reversing",
+      "type": "handoff",
+      "condition": "pipeline next step"
+    },
+    {
+      "from": "mobile-crack-frida",
+      "to": "anti-reversing-bypass",
       "type": "handoff",
       "condition": "pipeline next step"
     }
